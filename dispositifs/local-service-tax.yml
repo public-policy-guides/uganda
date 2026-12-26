@@ -23,7 +23,8 @@
 # écrit « “take-home salary” means gross » et calcule la LST sur le brut, puis le PAYE sur le brut
 # diminué de la LST. Wakiso (circulaire 2024/25) suit au contraire le texte : LST « levied on the
 # salaries/wages … left after deducting PAYE ». Pratique divergente selon les collectivités ; écart
-# texte/pratique à noter dans le guide et à trancher pour le modèle (décision (6) au backlog).
+# texte/pratique à noter dans le guide et à trancher pour le modèle (décision (6) du 26/12/2026 : modèle sur le
+# salaire net de PAYE par défaut, brut à la KCCA en variante).
 
 id: local-service-tax
 titre: Local Service Tax (salaried employees)

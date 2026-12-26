@@ -1,0 +1,39 @@
+---
+title: Uganda policy guide
+subtitle: History, texts, data and analysis of public policy
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+::: {.objet-precis}
+Uganda's income tax on employment income (PAYE) since 1997 and its pension contributions (National Social Security Fund since 1985, Public Service Pension Fund from 2025), each value dated and tied to the Act that set it.
+:::
+
+## Parts
+
+::: {.sommaire-parties}
+
+### IV. Secondary distribution of income {#partie-1}
+
+[Secondary distribution of income account]{.etiquette-compte}
+
+Current taxes on income and social contributions paid by employees and employers.
+
+- [Income tax on employment income (PAYE)](./income-tax/)
+
+  The annual schedule of the Income Tax Act withheld monthly by employers (PAYE), Act by Act since 1997, and the Local Service Tax deductible from it.
+
+- [Pension contributions](./pension-contributions/)
+
+  Employee and employer contributions to the National Social Security Fund since 1985 and to the Public Service Pension Fund created in 2025.
+
+:::
+
+## Other pages
+
+::: {.pages-generales}
+
+- [How this guide is verified](verification.html)
+
+:::

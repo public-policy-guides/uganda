@@ -1,0 +1,4 @@
+# Verification status of each chapter (SOC-11, ppg-verification ; docs/conventions/verification.md of the socle).
+# Keys: <volume>/<file>.qmd relative to site/<lang>/. Names of third parties only with a dated `consent`.
+version: 1
+chapters: {}

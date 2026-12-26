@@ -1,0 +1,59 @@
+# Manifeste de l'édition « en » (engendré par ppg-init, relu sur le modèle de ../ethiopia/structure-en.yml).
+# Volumes rangés par compte (gabarit sequence-comptes).
+site:
+  titre: Uganda policy guide
+  sous_titre: History, texts, data and analysis of public policy
+  auteur: ''
+  langue: en
+  langues:
+  - en
+  langue_defaut: en
+  glossaire: ../glossaire.yml
+  glossaire_annexe: par_volume
+  couleur_principale: '#1b6b4f'
+  repo_url: https://github.com/public-policy-guides/uganda
+  include_after_body:
+  - _glossaire.infobulles.html
+  bibliography:
+  - references.json
+  - ../references.json
+  objet: Uganda's income tax on employment income (PAYE) since 1997 and its pension contributions (National Social Security
+    Fund since 1985, Public Service Pension Fund from 2025), each value dated and tied to the Act that set it.
+  gabarit_parties: sequence-comptes
+  comptes_vides: masquer
+  volume_mono_chapitre: entree
+  parties_mono_volume: aplatir
+  pages_generales:
+  - index
+  - id: verification
+    menu: true
+  verification: true
+parties:
+- titre: IV. Secondary distribution of income
+  compte: distribution_secondaire
+  resume: Current taxes on income and social contributions paid by employees and employers.
+  volumes:
+  - slug: income-tax
+    titre: Income tax on employment income (PAYE)
+    resume: The annual schedule of the Income Tax Act withheld monthly by employers (PAYE), Act by Act since 1997, and
+      the Local Service Tax deductible from it.
+    chapitres:
+    - index.qmd
+    - _income_tax.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - topic: Pension contributions
+      volume: pension-contributions
+  - slug: pension-contributions
+    titre: Pension contributions
+    resume: Employee and employer contributions to the National Social Security Fund since 1985 and to the Public Service
+      Pension Fund created in 2025.
+    chapitres:
+    - index.qmd
+    - _pensions.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - topic: Income tax on employment income
+      volume: income-tax
