@@ -93,21 +93,33 @@ etapes:
   - id: act-2026
     date_effet: "2026-07-01"
     nature: >
-      Income Tax (Amendment) Act 2026, s. 20(a) du projet : Schedule 4, Part I remplacée. Résidents :
+      Income Tax (Amendment) Act 2026, s. 16(a) (cl. 20(a) du projet n° 6) : Schedule 4, Part I
+      remplacée en entier. Résidents :
       jusqu'à 4 020 000 UGX — nul ; de 4 020 000 à 4 920 000 — 20 % de l'excédent ; de 4 920 000 à
       5 820 000 — 180 000 plus 25 % ; de 5 820 000 à 120 000 000 — 405 000 plus 30 % ; au-delà,
-      10 % additionnels sur l'excédent sur 120 000 000. Effet au 1/07/2026 (clause du projet) ;
-      assentiment le 20/08/2026 après renvoi présidentiel et nouvel examen (4/08/2026), d'après un
-      cabinet d'avocats (KAA) ; l'URA annonce la même date d'effet. Texte sanctionné non lu : le
-      barème est celui du projet de loi n° 6, confirmé par KAA et par le discours du budget (seuil
-      mensuel 335 000). Le projet ne reprend que le para. 1 (résidents) : le sort du barème des
-      non-résidents (ancien para. 2) est à vérifier sur la loi sanctionnée.
+      10 % additionnels sur l'excédent sur 120 000 000. Effet au 1/07/2026 (s. 1) ; assentiment
+      le 20/08/2026 (date manuscrite sous la signature du Président) après renvoi présidentiel et
+      nouvel examen avec amendements (4/08/2026, mention du Clerk) ; exemplaire authentifié le
+      7/08/2026. Barème identique à celui du projet. NON-RÉSIDENTS : la nouvelle Part I ne
+      contient plus que le barème des résidents (« The income tax rates applicable to resident
+      individuals are— »), sans paragraphe pour les non-résidents, alors que la s. 6(1) du
+      Cap. 338 soumet « an individual » aux taux de la Part I. Le texte ne prescrit donc plus de
+      barème propre aux non-résidents (lecture littérale) ; la page « PAYE rates » de l'URA affiche
+      encore, pour les non-résidents, 10 % jusqu'à 335 000 UGX par mois, soit l'ancien para. 2
+      (vu en extrait de recherche le 26/12/2026, date de mise à jour inconnue). Indécidable sur
+      pièces : barème des non-résidents après le 1/07/2026 laissé à reconstituer (avis ou
+      pratique URA, Finance Act ultérieur, ou ULII consolidé).
     controle: >
       20 % × 900 000 = 180 000 ; 180 000 + 25 % × 900 000 = 405 000 : cohérent. Gain annuel au-delà
       de 5 820 000 : 570 000 (ancien barème) − 405 000 = 165 000, chiffre donné par KAA : cohérent.
     rupture: true
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: "Income Tax (Amendment) Act, 2026 (Act 21 of 2026)"
+        article: "s. 1 (commencement : 1er juillet 2026) ; s. 16(a) (Schedule 4, Part I) ; page d'assentiment (20/08/2026)"
+        jo: "numéro d'Act et date de 28/08/2026 d'après un extrait de recherche ULII (non consulté : bloqué) ; Acts Supplement non lu"
+        url: https://mrt.tax/wp-content/uploads/2026/08/The-Income-TaxAmendment-Act-2026.pdf
+        lecture: "scan (16 p.) de l'exemplaire authentifié par le Clerk to Parliament, hébergé par MRT Tax (tiers) ; OCR tesseract, barème relu sur l'image"
       - titre: "Income Tax (Amendment) Bill, 2026 (Bill No. 6)"
         article: "cl. 1 (commencement : 1er juillet 2026) ; cl. 20(a) (Schedule 4, Part I)"
         jo: "Bills Supplement n° 2 à la Uganda Gazette n° 33, vol. CXIX, 27 mars 2026"
@@ -133,7 +145,9 @@ parametres:
   - id: bareme_non_residents
     type: bareme
     libelle: Barème de l'impôt sur le revenu des non-résidents
-    champ: revenu imposable annuel ; état après le 1/07/2026 à vérifier
+    champ: >
+      revenu imposable annuel ; depuis le 1/07/2026, la Part I ne prescrit plus de barème des
+      non-résidents (Act 2026, s. 16(a)) : valeur postérieure à reconstituer (voir étape act-2026)
     unite: UGX
     etapes: {"2023-07-01": revision-2023}
     valeurs:
