@@ -13,14 +13,67 @@
 # partir des tranches inférieures ; résultat dans `controle`.
 # Numérotation : 7e édition révisée des lois (au 31/12/2023) ; l'ancienne « Third Schedule » du
 # Cap. 340 est devenue « Schedule 4 » du Cap. 338. Les Acts 2023 et 2024 citent encore « Cap. 340 ».
-# Série incomplète : la première date sourcée est l'état de l'édition révisée ; la date d'origine de
-# ce barème (antérieure à 2016 selon UGAMOD, qui le donne pour 2016–25) reste à sourcer (backlog).
+# Série : barème d'origine (projet de loi de 1997, Act 11 de 1997 non lu) ; barème actuel posé par
+# l'Income Tax (Amendment) Act 2012 (effet 1/07/2012), inchangé jusqu'au 30/06/2026. Les Acts lus
+# entre-temps (Bill Tracker du Parlement) : 2002, 2008, 2009, 2011, 2014, 2016, 2017, 2018, 2020,
+# 2021, 2023, 2023 (n° 2), 2024, 2025 ; projets 2004, 2007, 2019, 2022 (pas d'Act en ligne). Aucun
+# ne modifie la Part I, sauf 2002 (correction) et 2012. Lacunes : Acts de 1998–2001, 2003–2007,
+# 2010, 2013, 2015, 2019, 2022 non vus (aucun projet IR sur le Bill Tracker pour 2013 et 2015).
 # Recoupement : UNU-WIDER, SOUTHMOD Country Report UGAMOD v3.0 (mai 2026), tableau 2.4 « Income tax
 # rates for individuals, 2016–25 » : identique pour les résidents. Source secondaire.
 
 id: income-tax
 titre: Personal income tax (individuals) and PAYE
 etapes:
+  - id: origine-1997
+    date_effet: "1997-07-01"
+    nature: >
+      Income Tax Act 1997 (Act 11 de 1997, futur Cap. 340), s. 1(2) : réputé en vigueur au
+      1/07/1997 ; s. 7(1) et Third Schedule, Part I (projet de loi n° 8 de 1997). Résidents :
+      jusqu'à 1 560 000 Sh — nul ; de 1 560 000 à 2 820 000 — 10 % de l'excédent ; de 2 820 000
+      à 4 920 000 — 126 000 plus 20 % de l'excédent « sur 1 560 000 » (sic) ; au-delà de
+      4 920 000 — 546 000 plus 30 %. Non-résidents : jusqu'à 2 820 000 — 10 % ; de 2 820 000 à
+      4 920 000 — 282 000 plus 20 % ; au-delà — 702 000 plus 30 %. L'erreur de la tranche de
+      20 % (base 1 560 000 au lieu de 2 820 000) est corrigée par l'Income Tax (Amendment) Act
+      2002, s. 6 (« exceeds Shs 2,820,000 ») ; date d'effet de cette correction non lue (la page
+      portant la s. 1 manque au scan). Seul le projet de 1997 a été lu, pas la loi.
+    controle: >
+      10 % × 1 260 000 = 126 000 ; 126 000 + 20 % × 2 100 000 = 546 000 : cohérent avec la base
+      corrigée (2 820 000), pas avec la lettre du projet. Non-résidents : 10 % × 2 820 000 =
+      282 000 ; 282 000 + 20 % × 2 100 000 = 702 000 : cohérent.
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: "Income Tax Bill, 1997 (Bill No. 8)"
+        article: "cl. 1(2) (commencement) ; Third Schedule, Part I, para. 1 et 2 (p. 149)"
+        url: "https://bills.parliament.ug/uploads/0035THE_INCOME_TAX_BILL,_1997.pdf"
+        lecture: "projet de loi (161 p.), couche texte ; la loi sanctionnée n'a pas été lue"
+      - titre: "Income Tax (Amendment) Act, 2002"
+        article: "s. 6 (Third Schedule, Part I, para. 1)"
+        url: "https://bills.parliament.ug/attachments/Laws%20of%20Uganda%20%28Acts%29%20-%20THE%20INCOME%20%20TAX%20%28AMENDMENT%29%20ACT%202002.pdf"
+        lecture: "scan de l'exemplaire du Parlement (5 p., page de la s. 1 absente), couche texte"
+
+  - id: act-2012
+    date_effet: "2012-07-01"
+    nature: >
+      Income Tax (Amendment) Act 2012, s. 1 (effet 1/07/2012) et s. 3(a) : Third Schedule, Part I
+      remplacée. Résidents : seuil d'exonération porté de 1 560 000 à 2 820 000 Sh, nouvelle
+      tranche de 10 % jusqu'à 4 020 000, 20 % jusqu'à 4 920 000, 30 % au-delà, et 10 %
+      additionnels au-delà de 120 000 000 (barème repris à l'identique par l'édition révisée de
+      2023). Non-résidents : 10 % jusqu'à 4 020 000, 20 % jusqu'à 4 920 000, 30 % au-delà, 10 %
+      additionnels au-delà de 120 000 000. La s. 3(c) porte de 1 560 000 à 2 820 000 le montant
+      de la Part VI. Barème inchangé ensuite jusqu'au 30/06/2026 (voir l'en-tête).
+    controle: >
+      Résidents : 10 % × 1 200 000 = 120 000 ; 120 000 + 20 % × 900 000 = 300 000. Non-résidents :
+      10 % × 4 020 000 = 402 000 ; 402 000 + 20 % × 900 000 = 582 000 : cohérent.
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) Act, 2012"
+        article: "s. 1 (commencement) ; s. 3(a) (Third Schedule, Part I) ; s. 3(c) (Part VI)"
+        url: "https://bills.parliament.ug/attachments/Laws%20of%20Uganda%20%28Acts%29%20-%20THE%20INCOME%20TAX%20%28AMENDMENT%29%20ACT%202012.pdf"
+        lecture: "scan de l'exemplaire de la bibliothèque du Parlement (7 p.), couche texte"
+
   - id: revision-2023
     date_effet: "2023-07-01"
     periode: "au plus tard le 1er juillet 2023 — 30 juin 2024"
@@ -146,9 +199,10 @@ parametres:
     libelle: Barème de l'impôt sur le revenu des résidents
     champ: revenu imposable annuel (year of income au 30 juin) ; PAYE mensuel = barème / 12
     unite: UGX
-    etapes: {"2023-07-01": revision-2023, "2026-07-01": act-2026}
+    etapes: {"1997-07-01": origine-1997, "2012-07-01": act-2012, "2026-07-01": act-2026}
     valeurs:
-      "2023-07-01": [[0, 0.0], [2820000, 0.10], [4020000, 0.20], [4920000, 0.30], [120000000, 0.40]]
+      "1997-07-01": [[0, 0.0], [1560000, 0.10], [2820000, 0.20], [4920000, 0.30]]
+      "2012-07-01": [[0, 0.0], [2820000, 0.10], [4020000, 0.20], [4920000, 0.30], [120000000, 0.40]]
       "2026-07-01": [[0, 0.0], [4020000, 0.20], [4920000, 0.25], [5820000, 0.30], [120000000, 0.40]]
   - id: bareme_non_residents
     type: bareme
@@ -157,6 +211,7 @@ parametres:
       revenu imposable annuel ; depuis le 1/07/2026, la Part I ne prescrit plus de barème des
       non-résidents (Act 2026, s. 16(a)) : valeur postérieure à reconstituer (voir étape act-2026)
     unite: UGX
-    etapes: {"2023-07-01": revision-2023}
+    etapes: {"1997-07-01": origine-1997, "2012-07-01": act-2012}
     valeurs:
-      "2023-07-01": [[0, 0.10], [4020000, 0.20], [4920000, 0.30], [120000000, 0.40]]
+      "1997-07-01": [[0, 0.10], [2820000, 0.20], [4920000, 0.30]]
+      "2012-07-01": [[0, 0.10], [4020000, 0.20], [4920000, 0.30], [120000000, 0.40]]
