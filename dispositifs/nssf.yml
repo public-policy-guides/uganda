@@ -7,9 +7,9 @@
 # Lecture : copie de l'édition révisée diffusée par la NSSF (scan sans couche texte), lue par OCR
 # (tesseract, 200 dpi) ; pages imprimées citées.
 # Série : la loi date de 1985 (commencement : 1er décembre 1985, « appointed day ») ; d'après la
-# NSSF elle-même (source secondaire), elle porte la cotisation à 15 % (10 % employeur, 5 % salarié),
-# contre 10 % (5 + 5) sous le Social Security Act 1967. Le texte de 1985 n'est pas lu (ULII bloqué,
-# absent du Bill Tracker) : étape `loi-1985` en `annonce`. Aucun changement de taux connu depuis.
+# Cap. 222 (édition révisée 2000, History : Act 8/1985), elle fixe la cotisation à 15 % (dont 5 %
+# salarié) et une cotisation spéciale de 10 % ; contre 10 % (5 + 5) sous le Social Security Act 1967
+# (NSSF, source secondaire). Étape `loi-1985` en `verifie` (Cap. 222 lu le 26/12/2026, via Wayback).
 # Recoupement avec un rapport de modèle tiers (non citable) : docs/notes/comparaison-sources-secondaires.md.
 # Point à instruire : la cotisation salariale est-elle déductible de l'impôt sur le revenu ?
 # L'Income Tax Act, Cap. 338, s. 22(3)(h) refuse toute déduction pour
@@ -25,11 +25,20 @@ etapes:
       National Social Security Fund Act 1985 (Act 8 de 1985, futur Cap. 222), qui abroge le Social
       Security Act 1967 (Act 21) et le Social Security Amendment Decree n° 33 de 1972 : cotisation
       portée à 15 % du salaire (10 % employeur, 5 % salarié), contre 10 % partagés à parts égales
-      sous le Fonds de 1967. Taux et date de commencement d'après des sources secondaires (pages
-      historiques de la NSSF) ; le texte de 1985 n'a pas été lu.
+      sous le Fonds de 1967 (taux de 1967 d'après les pages historiques de la NSSF, source
+      secondaire). Lu dans l'édition révisée de 2000 (Cap. 222), dont l'historique ne mentionne que
+      l'Act 8/1985 (aucune modification jusqu'en 2000) : commencement et « appointed day » au
+      1/12/1985 (s. 1(b)) ; cotisation standard de 15 % du total des salaires du mois (s. 11(1)),
+      dont une part salariale de 5 % retenue sur le salaire (s. 12(1)) ; cotisation spéciale de
+      10 % (s. 13) pour les salariés non résidents non éligibles et ceux de 55 ans et plus désignés
+      par ordonnance, non cumulable avec la cotisation standard. Texte de la publication de 1985 non lu.
     rupture: true
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: "National Social Security Fund Act, Cap. 222 (édition révisée 2000 ; History : Act 8/1985)"
+        article: "s. 1(b), 11(1), 12(1), 13 ; note « History: Act 8/1985 »"
+        url: "https://ulii.org/akn/ug/act/1985/8"
+        fichier: sources/tiers/ulii-nssf-act-cap222-2000.pdf
       - titre: "NSSF Uganda, « 40 Years of National Social Security Fund (1985–2025) »"
         article: "1985 : « Contribution rate revised to 15% (10% employer, 5% employee) » (source secondaire)"
         url: https://www.nssfug.org/savings-digest/40-years-of-national-social-security-fund-1985-2025/
@@ -79,4 +88,4 @@ parametres:
     libelle: Cotisation spéciale (salariés non éligibles)
     champ: total des salaires du mois, à la charge de l'employeur
     unite: "%"
-    valeurs: {"2022-01-07": 0.10}
+    valeurs: {"1985-12-01": 0.10, "2022-01-07": 0.10}
