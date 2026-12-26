@@ -1,0 +1,64 @@
+# Dispositif « cotisations au National Social Security Fund » (Ouganda) : fonds de prévoyance
+# (provident fund) des salariés, versements en capital.
+# RÈGLE : aucune valeur sans lecture directe d'un texte ouvert ; source secondaire marquée comme telle.
+# Statuts (ppg_core.dispositif) : verifie | annonce | a_reconstituer.
+# Numérotation : 7e édition révisée des lois (au 31/12/2023), Cap. 230 (ex-Cap. 222). Les sections
+# ont été renumérotées (l'Act de 2022 cite encore le Cap. 222 ; UGAMOD aussi).
+# Lecture : copie de l'édition révisée diffusée par la NSSF (scan sans couche texte), lue par OCR
+# (tesseract, 200 dpi) ; pages imprimées citées.
+# Série incomplète : la loi date de 1985 (commencement : 1er décembre 1985, « appointed day ») ; les
+# taux d'origine n'ont pas été lus dans le texte de 1985 (backlog). Première date sourcée : la
+# publication de l'Act de 2022, qui ne touche pas aux taux.
+# Recoupement : UGAMOD v3.0 (mai 2026), § 2.5.1 : « The employee and employer contribute 5 per cent
+# and 10 per cent of gross earnings per month » : cohérent (source secondaire).
+# Divergence à instruire : UGAMOD traite la cotisation salariale comme déductible de l'impôt sur le
+# revenu (« tax allowance ») ; or l'Income Tax Act, Cap. 338, s. 22(3)(h) refuse toute déduction pour
+# « a contribution … made to a retirement fund by the employee », et la NSSF est un « provident
+# fund » au sens de la définition de « retirement fund » (s. 2). Voir dispositifs/income-tax.yml.
+
+id: nssf
+titre: National Social Security Fund contributions
+etapes:
+  - id: act-2022
+    date_effet: "2022-01-07"
+    nature: >
+      National Social Security Fund Act, Cap. 230 (état au 31/12/2023), tel que modifié par le
+      NSSF (Amendment) Act 2022 (Act 1 de 2022, entré en vigueur à sa publication à la Gazette le
+      7/01/2022, s. 1(1)). Cotisation standard (s. 10) : 15 % du total des salaires du mois, payée
+      par l'employeur dans les quinze jours ; part salariale (s. 11) : l'employeur peut retenir
+      5 % du salaire (la charge nette de l'employeur est donc de 10 %). Cotisation spéciale de
+      10 % (s. 12) pour les salariés non éligibles (non-résidents non éligibles, salariés de 55
+      ans et plus…), non cumulable avec la cotisation standard. Salarié éligible (s. 6) : de 16 à
+      55 ans, hors emploi exclu, non-résidents et emploi hors d'Ouganda (sauf décision du
+      ministre). L'Act 2022 impose l'affiliation de tout employeur « irrespective of the number of
+      employees » (s. 4, modifiant l'ancienne s. 7), abroge l'ancienne s. 10, ouvre les cotisations
+      volontaires et l'accès à mi-parcours (« midterm access ») ; il ne modifie pas les taux.
+    controle: "5 % + 10 % = 15 % : cohérent avec UGAMOD v3.0 (§ 2.5.1)."
+    rupture: false
+    statut: verifie
+    textes:
+      - titre: "National Social Security Fund Act, Cap. 230 (Laws of Uganda, Revised Edition 2023)"
+        article: "s. 6 (p. 8213) ; s. 10 (pp. 8214–8215) ; s. 11 (pp. 8215–8216) ; s. 12 (pp. 8217–8218)"
+        url: https://www.nssfug.org/site/assets/files/1501/nssf_act_cap_230.pdf
+        lecture: "scan diffusé par la NSSF, OCR tesseract ; à recouper avec ULII ou l'exemplaire ULRC"
+      - titre: "National Social Security Fund (Amendment) Act, 2022 (Act 1 of 2022)"
+        article: "s. 1 (commencement), s. 4 (section 7), s. 6 (abrogation de la section 10) ; assentiment le 2 janvier 2022"
+        jo: "Acts Supplement n° 1 à la Uganda Gazette n° 1, vol. CXV, 7 janvier 2022"
+        url: https://www.nssfug.org/site/assets/files/1508/thenssfamendmentact2021.pdf
+
+parametres:
+  - id: taux_cotisation_standard
+    libelle: Cotisation standard au NSSF (totale)
+    champ: total des salaires du mois, salariés éligibles
+    unite: "%"
+    valeurs: {"2022-01-07": 0.15}
+  - id: taux_part_salariale
+    libelle: Part salariale de la cotisation standard
+    champ: retenue sur le salaire du mois (comprise dans les 15 %)
+    unite: "%"
+    valeurs: {"2022-01-07": 0.05}
+  - id: taux_cotisation_speciale
+    libelle: Cotisation spéciale (salariés non éligibles)
+    champ: total des salaires du mois, à la charge de l'employeur
+    unite: "%"
+    valeurs: {"2022-01-07": 0.10}

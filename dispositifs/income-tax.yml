@@ -1,0 +1,140 @@
+# Dispositif « impôt sur le revenu des personnes physiques » (Ouganda), barème des résidents et des
+# non-résidents, retenu à la source sur les salaires (PAYE, Income Tax Act, Cap. 338, s. 126, p. 11687).
+# RÈGLE : aucune valeur sans lecture directe d'un texte ouvert. Ce qui vient d'une source secondaire
+# est marqué comme tel ; rien n'est tiré de mémoire.
+# Statuts (ppg_core.dispositif) : verifie (texte primaire lu) | annonce (texte primaire non lu ou
+# seulement son projet ; source secondaire) | a_reconstituer.
+# Datation : l'année de revenu (« year of income ») est la période de douze mois finissant le 30 juin
+# (Cap. 338, s. 2, p. 11591) ; les lois fiscales annuelles prennent effet le 1er juillet par une
+# clause de commencement (vérifié sur les Acts 2023 et 2024 et sur le projet de 2026).
+# Barèmes : montants annuels en shillings ougandais (UGX), taux marginaux ; la « tranche » au-delà de
+# 120 000 000 UGX cumule le taux de 30 % et l'« additional 10% » de la loi (40 % marginal).
+# Contrôle arithmétique : chaque montant forfaitaire de la loi (« Ushs. X plus … ») est recalculé à
+# partir des tranches inférieures ; résultat dans `controle`.
+# Numérotation : 7e édition révisée des lois (au 31/12/2023) ; l'ancienne « Third Schedule » du
+# Cap. 340 est devenue « Schedule 4 » du Cap. 338. Les Acts 2023 et 2024 citent encore « Cap. 340 ».
+# Série incomplète : la première date sourcée est l'état de l'édition révisée ; la date d'origine de
+# ce barème (antérieure à 2016 selon UGAMOD, qui le donne pour 2016–25) reste à sourcer (backlog).
+# Recoupement : UNU-WIDER, SOUTHMOD Country Report UGAMOD v3.0 (mai 2026), tableau 2.4 « Income tax
+# rates for individuals, 2016–25 » : identique pour les résidents. Source secondaire.
+
+id: income-tax
+titre: Personal income tax (individuals) and PAYE
+etapes:
+  - id: revision-2023
+    date_effet: "2023-07-01"
+    periode: "au plus tard le 1er juillet 2023 — 30 juin 2024"
+    free_period: true
+    nature: >
+      Income Tax Act, Cap. 338 (7e édition révisée, état au 31 décembre 2023), s. 6(1) et
+      Schedule 4, Part I. Résidents (para. 1) : jusqu'à 2 820 000 UGX — nul ; de 2 820 000 à
+      4 020 000 — 10 % de l'excédent sur 2 820 000 ; de 4 020 000 à 4 920 000 — 120 000 plus
+      20 % de l'excédent sur 4 020 000 ; au-delà de 4 920 000 — 300 000 plus 30 % de l'excédent
+      sur 4 920 000, et, au-delà de 120 000 000, 10 % additionnels sur l'excédent sur 120 000 000.
+      Non-résidents (para. 2) : jusqu'à 4 020 000 — 10 % ; de 4 020 000 à 4 920 000 — 402 000
+      plus 20 % ; au-delà — 582 000 plus 30 %, et 10 % additionnels au-delà de 120 000 000.
+      L'Income Tax (Amendment) Act 2023 (effet 1/07/2023) ne touche que les Parts IV et X de la
+      Third Schedule : le barème était donc déjà celui-ci au 1/07/2023.
+      Les cotisations salariales à un fonds de retraite (NSSF compris, « provident fund ») ne sont
+      pas déductibles (s. 22(3)(h)).
+    controle: >
+      Résidents : 10 % × 1 200 000 = 120 000 ; 120 000 + 20 % × 900 000 = 300 000 : cohérent.
+      Non-résidents : 10 % × 4 020 000 = 402 000 ; 402 000 + 20 % × 900 000 = 582 000 : cohérent.
+      Mensualisé par l'URA : 235 000 / 335 000 / 410 000 / 10 000 000 (= annuel / 12).
+    rupture: false
+    statut: verifie
+    textes:
+      - titre: "Income Tax Act, Cap. 338 (Laws of Uganda, Revised Edition 2023)"
+        article: "s. 6(1) ; Schedule 4, Part I, para. 1 et 2 ; s. 2 (year of income, retirement fund) ; s. 22(3)(h)"
+        jo: "Revised Edition 2023, pp. 11707–11708 (barème), 11610 (s. 22(3)(h))"
+        url: https://legalreports.ug/wp-content/uploads/2026/10/Income-Tax-Act-Cap-338.pdf
+        lecture: "copie numérisée de l'édition révisée hébergée par legalreports.ug (tiers), couche texte ; à recouper avec ULII ou l'exemplaire ULRC"
+      - titre: "Income Tax (Amendment) Act, 2023"
+        article: "s. 1 (commencement : 1er juillet 2023) ; s. 13 (Third Schedule, Parts IV et X)"
+        url: https://cmis.parliament.go.ug/cmis/views/26614456-d3bf-42da-a144-56d3bf32da28;1.0
+        lecture: "scan de l'exemplaire de la bibliothèque du Parlement, couche texte"
+
+  - id: act-2024
+    date_effet: "2024-07-01"
+    nature: >
+      Income Tax (Amendment) Act 2024 (effet 1/07/2024, s. 1) : ne modifie pas Schedule 4, Part I
+      (sa s. 12 ajoute à la Third Schedule une Part XIV, retenue de 10 % sur les commissions des
+      prestataires de paiement). Barème inchangé.
+    rupture: false
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) Act, 2024"
+        article: "s. 1 (commencement) ; s. 12 (Third Schedule, Part XIV)"
+        url: "https://bills.parliament.ug/attachments/Income%20Tax%20(Amendment)%20Act,%202024.pdf"
+        lecture: "scan de l'exemplaire de la bibliothèque du Parlement (14 p.), couche texte"
+
+  - id: acts-2025
+    date_effet: "2025-07-01"
+    nature: >
+      Income Tax (Amendment) Acts 2025, n° 1 et n° 2 (sanctionnés le 30/06/2025, effet 1/07/2025) :
+      barème inchangé. Le projet n° 2 (Bills Supplement n° 5 du 25/03/2025, lu) ne touche que la
+      Schedule 2 ; la loi n° 1 (exonération de trois ans des entreprises nouvelles de citoyens) n'a
+      pas été lue. UGAMOD v3.0 indique « From 1 July 2025, the PIT schedule is unchanged » (source
+      secondaire) ; le discours du budget 2026/27 confirme un seuil PAYE de 235 000 UGX/mois jusqu'en
+      2026.
+    rupture: false
+    statut: annonce
+    textes:
+      - titre: "Income Tax (Amendment) (No. 2) Bill, 2025"
+        article: "Bills Supplement n° 5, 25 mars 2025 ; cl. 5 (Schedule 2)"
+        url: "https://bills.parliament.ug/uploads/5439Income_Tax_(Amendment)(No.2)Bill,2025.pdf"
+      - titre: "UNU-WIDER, SOUTHMOD Country Report Uganda, UGAMOD v3.0, 2018–2025 (mai 2026)"
+        article: "§ 2.6.1, tableau 2.4 (source secondaire)"
+        url: https://www.wider.unu.edu/publication/southmod-country-report-uganda-ugamod-v30
+      - titre: "Budget Speech, Financial Year 2026/27 (MoFPED, 11 juin 2026)"
+        article: "par. 141 et suiv., mesure ii) (« from Shs 235,000 to Shs 335,000 per month »)"
+        url: "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Budget%20Speech%20FY%202026-27.pdf"
+
+  - id: act-2026
+    date_effet: "2026-07-01"
+    nature: >
+      Income Tax (Amendment) Act 2026, s. 20(a) du projet : Schedule 4, Part I remplacée. Résidents :
+      jusqu'à 4 020 000 UGX — nul ; de 4 020 000 à 4 920 000 — 20 % de l'excédent ; de 4 920 000 à
+      5 820 000 — 180 000 plus 25 % ; de 5 820 000 à 120 000 000 — 405 000 plus 30 % ; au-delà,
+      10 % additionnels sur l'excédent sur 120 000 000. Effet au 1/07/2026 (clause du projet) ;
+      assentiment le 20/08/2026 après renvoi présidentiel et nouvel examen (4/08/2026), d'après un
+      cabinet d'avocats (KAA) ; l'URA annonce la même date d'effet. Texte sanctionné non lu : le
+      barème est celui du projet de loi n° 6, confirmé par KAA et par le discours du budget (seuil
+      mensuel 335 000). Le projet ne reprend que le para. 1 (résidents) : le sort du barème des
+      non-résidents (ancien para. 2) est à vérifier sur la loi sanctionnée.
+    controle: >
+      20 % × 900 000 = 180 000 ; 180 000 + 25 % × 900 000 = 405 000 : cohérent. Gain annuel au-delà
+      de 5 820 000 : 570 000 (ancien barème) − 405 000 = 165 000, chiffre donné par KAA : cohérent.
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: "Income Tax (Amendment) Bill, 2026 (Bill No. 6)"
+        article: "cl. 1 (commencement : 1er juillet 2026) ; cl. 20(a) (Schedule 4, Part I)"
+        jo: "Bills Supplement n° 2 à la Uganda Gazette n° 33, vol. CXIX, 27 mars 2026"
+        url: https://pwatch-backend-production.up.railway.app/media/bill_documents/Income_Tax_Amendment_Bill_2026_1.pdf
+        lecture: "copie Parliament Watch du Bills Supplement (l'original parliament.go.ug ne répondait pas)"
+      - titre: "Kampala Associated Advocates, Tax alert : Income Tax (Amendment) Act 2026 (août 2026)"
+        article: "PAYE : Higher Threshold, New 25% Band (source secondaire)"
+        url: https://www.kaa.co.ug/wp-content/uploads/2026/08/KAA-TAX-ALERT-INCOME-TAX-AMENDMENT-ACT-2026.pdf
+      - titre: "Budget Speech, Financial Year 2026/27 (MoFPED, 11 juin 2026)"
+        article: "mesure ii) (seuil PAYE porté à 335 000 UGX par mois, coût estimé 96 Md UGX)"
+        url: "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Budget%20Speech%20FY%202026-27.pdf"
+
+parametres:
+  - id: bareme_residents
+    type: bareme
+    libelle: Barème de l'impôt sur le revenu des résidents
+    champ: revenu imposable annuel (year of income au 30 juin) ; PAYE mensuel = barème / 12
+    unite: UGX
+    etapes: {"2023-07-01": revision-2023, "2026-07-01": act-2026}
+    valeurs:
+      "2023-07-01": [[0, 0.0], [2820000, 0.10], [4020000, 0.20], [4920000, 0.30], [120000000, 0.40]]
+      "2026-07-01": [[0, 0.0], [4020000, 0.20], [4920000, 0.25], [5820000, 0.30], [120000000, 0.40]]
+  - id: bareme_non_residents
+    type: bareme
+    libelle: Barème de l'impôt sur le revenu des non-résidents
+    champ: revenu imposable annuel ; état après le 1/07/2026 à vérifier
+    unite: UGX
+    etapes: {"2023-07-01": revision-2023}
+    valeurs:
+      "2023-07-01": [[0, 0.10], [4020000, 0.20], [4920000, 0.30], [120000000, 0.40]]
