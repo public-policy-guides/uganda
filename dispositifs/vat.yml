@@ -93,20 +93,29 @@ etapes:
         url: "https://bills.parliament.ug/attachments/The%20Value%20Added%20Tax%20%28Amendment%29%20Act%2C%202014.pdf"
         fichier: sources/tiers/parl-vat-act-2014.pdf
 
-  - id: seuil-2015
-    periode: "1er juillet 2015 — 30 juin 2026"
-    date_effet: "2015-07-01 (source secondaire ; texte modificatif non lu)"
+  - id: act-2015
+    periode: "1er juillet 2015 — 30 juin 2026 pour le seuil"
+    date_effet: "2015-07-01 (s. 11 : 1er janvier 2015)"
     nature: >
-      Seuil annuel d'immatriculation porté de 50 à 150 millions de shillings. Texte modificatif non
-      trouvé : le Bill Tracker ne liste aucun projet de TVA pour 2015 (projets 2014 et 2016 lus :
-      ni l'un ni l'autre ne touche la s. 7(2)). Établi indirectement : (1) le projet de 2026 modifie
-      la s. 7(2) en substituant « two hundred fifty » à « one hundred fifty » ; (2) le ministère des
-      Finances déclare à la commission FPED que le seuil « has not changed since 2015 » (rapport
-      FPED 2026, § 4.2) ; (3) WIDER WP 2021/17 : « After 1 July 2015, the annual sales threshold
-      rose to UGX150 million ». Cap. 344 s. 7(2) (compilation H&G) : « one hundred fifty million ».
+      Value Added Tax (Amendment) Act, 2015 (Act 5 ; assentiment le 31/05/2015 ; Acts Supplement
+      n° 4 à la Gazette n° 30 du 5/06/2015). S. 1 : en vigueur le 1er juillet 2015, sauf s. 11
+      (Troisième annexe), réputée en vigueur au 1er janvier 2015. S. 3(a) : la s. 7(2) devient « The
+      annual registration threshold is one hundred and fifty million shillings » (seuil porté de 50
+      à 150 millions de shillings). S. 3(b) : nouvelle s. 7(4A), immatriculation volontaire des
+      titulaires de licences minières et pétrolières, des constructeurs de raffinerie ou d'oléoduc et
+      des exploitants agricoles commerciaux. Titre long : traitement des secteurs pétrolier et minier,
+      ampoules fluocompactes retirées des exonérations, Global Fund et Croix-Rouge ougandaise ajoutés
+      aux organisations internationales publiques, taux zéro des céréales cultivées et moulues en
+      Ouganda. Seuil inchangé jusqu'en 2026 (ministère des Finances devant la commission FPED : « has
+      not changed since 2015 », rapport FPED 2026, § 4.2 ; Cap. 344 s. 7(2) : « one hundred fifty
+      million »).
     portee: ajustement
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: "Value Added Tax (Amendment) Act, 2015 (Act 5)"
+        article: "titre long, s. 1, s. 3"
+        url: "https://ulii.org/akn/ug/act/2015/5/eng@2015-06-05"
+        fichier: sources/tiers/lawsafrica-vat-amendment-act-2015.pdf
       - titre: "Report of the Committee on Finance, Planning and Economic Development on the Value Added Tax (Amendment) Bill, 2026"
         article: "§ 4.2"
         fichier: sources/tiers/parl-vat-fped-report-2026.pdf
@@ -114,9 +123,6 @@ etapes:
         article: "s. 7(2)"
         page: "p. 14 de la compilation"
         fichier: sources/tiers/hg-domestic-tax-laws-2025-26.pdf
-      - titre: "UNU-WIDER Working Paper 2021/17 (tax administrative interventions targeted at small businesses, Uganda)"
-        url: https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2021-17-tax-administrative-interventions-small-businesses-Uganda.pdf
-        note: source secondaire académique ; non conservée
 
   - id: act-2022
     periode: "1er juillet 2022"
