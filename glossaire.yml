@@ -1,2 +1,83 @@
 # Glossaire du recueil (socle.glossaire) : source des annexes `_glossaire.qmd` et des infobulles.
-entries: []
+# Une entrée par notion, bloc `en:` (édition anglaise). `source_definition` : une clé d'un
+# site/en/*/references.json, avec localisation.
+entries:
+  - id: paye
+    acronyme: PAYE
+    statut: valide
+    source_definition: {ref: ug-ita-cap338, locator: "s. 126"}
+    references: []
+    voir_aussi: [year-of-income]
+    en:
+      terme: Pay as you earn
+      definition: >-
+        The withholding of income tax by the employer from each payment of employment income, under
+        section 126 of the Income Tax Act.
+      synonymes: [PAYE]
+
+  - id: year-of-income
+    acronyme: null
+    statut: valide
+    source_definition: {ref: ug-ita-cap338, locator: "s. 2"}
+    references: []
+    voir_aussi: [paye]
+    en:
+      terme: Year of income
+      definition: >-
+        The period of twelve months ending on 30 June for which income tax is assessed; the finance
+        Acts take effect on its first day, 1 July.
+      synonymes: []
+
+  - id: local-service-tax
+    acronyme: LST
+    statut: valide
+    source_definition: {ref: ug-lga-amend-2008, locator: "s. 1 and 2"}
+    references: [ug-lga-cap138]
+    voir_aussi: [paye]
+    en:
+      terme: Local Service Tax
+      definition: >-
+        A local tax levied by district and urban councils on persons in gainful employment, the
+        self-employed and traders; for employees, a fixed annual amount by bracket of monthly income,
+        withheld by the employer in four instalments from July to October.
+      synonymes: [LST]
+
+  - id: retirement-fund
+    acronyme: null
+    statut: valide
+    source_definition: {ref: ug-ita-cap338, locator: "s. 2"}
+    references: []
+    voir_aussi: [nssf]
+    en:
+      terme: Retirement fund
+      definition: >-
+        In the Income Tax Act, a pension or provident fund; the employee's contributions to it are not
+        deductible from chargeable income.
+      synonymes: [Provident fund]
+
+  - id: nssf
+    acronyme: NSSF
+    statut: valide
+    source_definition: {ref: ug-nssf-cap230, locator: "s. 10 and 11"}
+    references: [ug-nssf-cap222]
+    voir_aussi: [retirement-fund]
+    en:
+      terme: National Social Security Fund
+      definition: >-
+        The provident fund of Ugandan employees, created in 1985, financed by a standard contribution
+        of 15% of monthly wages, of which the employer may deduct 5% from the employee.
+      synonymes: [NSSF]
+
+  - id: pensionable-office
+    acronyme: null
+    statut: valide
+    source_definition: {ref: ug-pensions-cap286, locator: "First Schedule, reg. 4"}
+    references: [ug-pspf-act-2025]
+    voir_aussi: []
+    en:
+      terme: Pensionable office
+      definition: >-
+        A public service post whose holder earns a pension under the Pensions Act, paid by the
+        Government without contribution, until the Public Service Pension Fund Act 2025 replaces it
+        with a contributory fund.
+      synonymes: []

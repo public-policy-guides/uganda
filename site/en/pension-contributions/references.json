@@ -1,1 +1,161 @@
-[]
+[
+  {
+    "id": "ug-nssf-cap222",
+    "type": "legislation",
+    "title": "National Social Security Fund Act, Chapter 222",
+    "publisher": "Laws of Uganda, Revised Edition 2000",
+    "issued": {
+      "date-parts": [
+        [
+          2000,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://ulii.org/akn/ug/act/1985/8",
+    "note": "Act 8 of 1985 as revised at 31 December 2000 (history: Act 8/1985 only). s. 1(b) (appointed day, 1 December 1985), s. 11(1), s. 12(1), s. 13."
+  },
+  {
+    "id": "ug-nssf-cap230",
+    "type": "legislation",
+    "title": "National Social Security Fund Act, Chapter 230",
+    "publisher": "Laws of Uganda, Revised Edition 2023",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://www.nssfug.org/site/assets/files/1501/nssf_act_cap_230.pdf",
+    "note": "s. 6 (p. 8213), s. 10 (pp. 8214–8215), s. 11 (pp. 8215–8216), s. 12 (pp. 8217–8218). Read by OCR on the scan published by the Fund."
+  },
+  {
+    "id": "ug-nssf-amend-2022",
+    "type": "legislation",
+    "title": "National Social Security Fund (Amendment) Act, 2022 (Act 1 of 2022)",
+    "publisher": "Uganda Gazette No. 1, Acts Supplement No. 1",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          7
+        ]
+      ]
+    },
+    "URL": "https://www.nssfug.org/site/assets/files/1508/thenssfamendmentact2021.pdf",
+    "note": "Assented to on 2 January 2022, in force on publication (s. 1). s. 4 (registration of every employer), s. 6 (repeal of former s. 10)."
+  },
+  {
+    "id": "ug-nssf-history",
+    "type": "webpage",
+    "title": "A history of Social Security in Uganda",
+    "publisher": "National Social Security Fund",
+    "URL": "https://www.nssfug.org/savings-digest/a-history-of-social-security-in-uganda/",
+    "note": "The Fund's own account of the Social Security Act 1967 and the 1985 Act; with its page 40 Years of National Social Security Fund (1985–2025), the source for the 1967 contribution rate (not read in the 1967 Act)."
+  },
+  {
+    "id": "ug-ita-cap338",
+    "type": "legislation",
+    "title": "Income Tax Act, Chapter 338",
+    "publisher": "Laws of Uganda, Revised Edition 2023",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://legalreports.ug/wp-content/uploads/2026/10/Income-Tax-Act-Cap-338.pdf",
+    "note": "Revised edition as at 31 December 2023 (formerly Cap. 340). s. 2 (year of income, retirement fund), s. 6(1), s. 21(1)(m), s. 22(1)(d), s. 22(3)(h), s. 126; Schedule 4, Part I (pp. 11707–11708). Read on a scan of the revised edition hosted by a third party (legalreports.ug)."
+  },
+  {
+    "id": "ug-ita-cap340",
+    "type": "legislation",
+    "title": "Income Tax Act, Chapter 340",
+    "publisher": "Laws of Uganda, Revised Edition 2000",
+    "issued": {
+      "date-parts": [
+        [
+          2000,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://media.ulii.org/files/legislation/akn-ug-act-1997-11-eng-2000-12-31.pdf",
+    "note": "Income Tax Act 1997 (Act 11 of 1997) as revised at 31 December 2000: s. 19(2)(g), s. 22(2)(i), Third Schedule, Part I. Read on the Laws.Africa consolidation (ULII), through the Internet Archive."
+  },
+  {
+    "id": "ug-ita-amend-2005",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2005 (Act 3 of 2005)",
+    "publisher": "Uganda Gazette, Acts Supplement, 25 February 2005",
+    "issued": {
+      "date-parts": [
+        [
+          2005,
+          2,
+          25
+        ]
+      ]
+    },
+    "URL": "https://media.ulii.org/media/legislation/17942/source_file/3e9babac6ff80a13/income-tax-amendment-act-2005.pdf",
+    "note": "Effective 1 July 2004. s. 3 (new s. 22(2)(i): no deduction for a contribution made to a retirement fund by the employee). Read by OCR on the ULII gazette, through the Internet Archive."
+  },
+  {
+    "id": "ug-pensions-cap286",
+    "type": "legislation",
+    "title": "Pensions Act, Chapter 286",
+    "publisher": "Laws of Uganda, Revised Edition 2000",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          6,
+          28
+        ]
+      ]
+    },
+    "URL": "https://ulii.org/akn/ug/act/ord/1951/13/eng@2018-06-28",
+    "note": "Consolidation by Laws.Africa (ULII) as at 28 June 2018, including the Pensions Act (Amendment of First Schedule) Instrument, 2018 (S.I. 33 of 2018). s. 10(2), 12(1), 13(1); First Schedule, regs. 4, 4A, 4B, 23, 30. Cap. 89 in the 2023 revised edition."
+  },
+  {
+    "id": "ug-pspf-act-2025",
+    "type": "legislation",
+    "title": "Public Service Pension Fund Act, 2025",
+    "publisher": "Ministry of Public Service",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.publicservice.go.ug/download/the-public-service-pension-fund-act-2025/",
+    "note": "Copy published by the Ministry of Public Service, with the Act number and dates left blank. ss. 1, 24, 27, 34, 36, 40–42, 62, 68–70."
+  },
+  {
+    "id": "ug-galaxyfm-2026",
+    "type": "article-newspaper",
+    "title": "Public servants to surrender 5% of salaries as government rolls out new pension scheme",
+    "container-title": "Galaxy FM",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "URL": "https://www.galaxyfm.co.ug/2026/12/10/public-servants-to-surrender-5-of-salaries-as-government-rolls-out-new-pension-scheme/",
+    "note": "Press report of the Ministry of Public Service timetable."
+  }
+]

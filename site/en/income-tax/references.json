@@ -1,1 +1,280 @@
-[]
+[
+  {
+    "id": "ug-ita-cap338",
+    "type": "legislation",
+    "title": "Income Tax Act, Chapter 338",
+    "publisher": "Laws of Uganda, Revised Edition 2023",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://legalreports.ug/wp-content/uploads/2026/10/Income-Tax-Act-Cap-338.pdf",
+    "note": "Revised edition as at 31 December 2023 (formerly Cap. 340). s. 2 (year of income, retirement fund), s. 6(1), s. 21(1)(m), s. 22(1)(d), s. 22(3)(h), s. 126; Schedule 4, Part I (pp. 11707–11708). Read on a scan of the revised edition hosted by a third party (legalreports.ug)."
+  },
+  {
+    "id": "ug-ita-cap340",
+    "type": "legislation",
+    "title": "Income Tax Act, Chapter 340",
+    "publisher": "Laws of Uganda, Revised Edition 2000",
+    "issued": {
+      "date-parts": [
+        [
+          2000,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://media.ulii.org/files/legislation/akn-ug-act-1997-11-eng-2000-12-31.pdf",
+    "note": "Income Tax Act 1997 (Act 11 of 1997) as revised at 31 December 2000: s. 19(2)(g), s. 22(2)(i), Third Schedule, Part I. Read on the Laws.Africa consolidation (ULII), through the Internet Archive."
+  },
+  {
+    "id": "ug-ita-bill-1997",
+    "type": "legislation",
+    "title": "Income Tax Bill, 1997 (Bill No. 8)",
+    "publisher": "Parliament of Uganda",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "URL": "https://bills.parliament.ug/uploads/0035THE_INCOME_TAX_BILL,_1997.pdf",
+    "note": "cl. 1(2) (deemed commencement on 1 July 1997); Third Schedule, Part I (p. 149). The Act as assented (Acts Supplement) was not read."
+  },
+  {
+    "id": "ug-ita-amend-2002",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2002",
+    "publisher": "Parliament of Uganda",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "URL": "https://bills.parliament.ug/attachments/Laws%20of%20Uganda%20%28Acts%29%20-%20THE%20INCOME%20%20TAX%20%28AMENDMENT%29%20ACT%202002.pdf",
+    "note": "s. 6 (Third Schedule, Part I, para. 1). Scan of the Parliament library copy; the page bearing s. 1 (commencement) is missing."
+  },
+  {
+    "id": "ug-ita-amend-2012",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2012",
+    "publisher": "Parliament of Uganda",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "URL": "https://bills.parliament.ug/attachments/Laws%20of%20Uganda%20%28Acts%29%20-%20THE%20INCOME%20TAX%20%28AMENDMENT%29%20ACT%202012.pdf",
+    "note": "s. 1 (commencement, 1 July 2012); s. 3(a) (Third Schedule, Part I replaced); s. 3(c) (Part VI). Scan of the Parliament library copy."
+  },
+  {
+    "id": "ug-ita-amend-2023",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2023",
+    "publisher": "Parliament of Uganda",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "URL": "https://cmis.parliament.go.ug/cmis/views/26614456-d3bf-42da-a144-56d3bf32da28;1.0",
+    "note": "s. 1 (commencement, 1 July 2023); s. 13 (Third Schedule, Parts IV and X only)."
+  },
+  {
+    "id": "ug-ita-amend-2024",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2024",
+    "publisher": "Parliament of Uganda",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://bills.parliament.ug/attachments/Income%20Tax%20(Amendment)%20Act,%202024.pdf",
+    "note": "s. 1 (commencement, 1 July 2024); s. 12 (new Part XIV of the Third Schedule). Schedule 4, Part I not amended."
+  },
+  {
+    "id": "ug-ita-amend-2025",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2025 (Act 13 of 2025)",
+    "publisher": "Uganda Gazette No. 54, Acts Supplement No. 9",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          4
+        ]
+      ]
+    },
+    "URL": "https://bills.parliament.ug/attachments/The%20Income%20Tax%20(Amendment)%20Act,%202025.pdf",
+    "note": "Assented to on 30 June 2025, in force 1 July 2025. ss. 2–5 amend ss. 21, 76, 86 and Schedule 2; Schedule 4 not amended."
+  },
+  {
+    "id": "ug-ita-amend-2026",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2026",
+    "publisher": "Parliament of Uganda",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          20
+        ]
+      ]
+    },
+    "URL": "https://mrt.tax/wp-content/uploads/2026/08/The-Income-TaxAmendment-Act-2026.pdf",
+    "note": "s. 1 (commencement, 1 July 2026); s. 16(a) (Schedule 4, Part I replaced). Assented to on 20 August 2026 after a presidential referral and reconsideration (4 August 2026). Read on a scan of the copy authenticated by the Clerk to Parliament, hosted by a third party (MRT Tax); the Acts Supplement was not read."
+  },
+  {
+    "id": "ug-ita-bill-2026",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Bill, 2026 (Bill No. 6)",
+    "publisher": "Uganda Gazette No. 33, Bills Supplement No. 2",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          27
+        ]
+      ]
+    },
+    "URL": "https://pwatch-backend-production.up.railway.app/media/bill_documents/Income_Tax_Amendment_Bill_2026_1.pdf",
+    "note": "cl. 1 (commencement); cl. 20(a) (Schedule 4, Part I). Copy held by Parliament Watch."
+  },
+  {
+    "id": "ug-budget-speech-2026",
+    "type": "speech",
+    "title": "Budget Speech, Financial Year 2026/27",
+    "publisher": "Ministry of Finance, Planning and Economic Development",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          11
+        ]
+      ]
+    },
+    "URL": "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Budget%20Speech%20FY%202026-27.pdf",
+    "note": "Measure ii) on PAYE: monthly threshold raised from Shs 235,000 to Shs 335,000."
+  },
+  {
+    "id": "ug-lga-amend-2008",
+    "type": "legislation",
+    "title": "Local Governments (Amendment) (No. 2) Act, 2008 (Act 8 of 2008)",
+    "publisher": "Uganda Gazette No. 35, Acts Supplement No. 5",
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          7,
+          7
+        ]
+      ]
+    },
+    "URL": "https://faolex.fao.org/docs/pdf/uga151713.pdf",
+    "note": "Assented to on 24 June 2008, in force 7 July 2008. s. 1 (s. 80(1a)–(1d) of the Local Governments Act); s. 2 (Fifth Schedule, Part II, para. 2, 3 and 9). Read on the FAOLEX copy of the printed Acts Supplement."
+  },
+  {
+    "id": "ug-lga-cap138",
+    "type": "legislation",
+    "title": "Local Governments Act, Chapter 138",
+    "publisher": "Laws of Uganda, Revised Edition 2023",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://media.ulii.org/media/legislation/120257/source_file/558bd636254a631b/1997-5.pdf",
+    "note": "Act 5 of 1997, formerly Cap. 243; consolidation as at 31 December 2023 (Laws.Africa, ULII), read through the Internet Archive: s. 83(2)(b), (4), (5) and list of amending Acts. The copy read stops at Schedule 2; Schedule 7 (the former Fifth Schedule) was not read."
+  },
+  {
+    "id": "ug-wakiso-lst-2024",
+    "type": "report",
+    "title": "Local Service Tax circular for financial year 2024/2025",
+    "publisher": "Wakiso District Local Government",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          2
+        ]
+      ]
+    },
+    "URL": "https://wakiso.go.ug/wp-content/uploads/2025/12/LOCAL-SERVICE-TAX-CIRCULAR-FOR-FINANCIAL-YEAR-2024-2025.pdf",
+    "note": "Administrative circular reproducing the 2008 schedule, levied on monthly income net of PAYE."
+  },
+  {
+    "id": "ug-kcca-lst-2017",
+    "type": "report",
+    "title": "Local Service Tax (LST) (Assessment & Payment)",
+    "publisher": "Kampala Capital City Authority",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          2
+        ]
+      ]
+    },
+    "URL": "https://www.kcca.go.ug/uDocs/Local_Service_Tax_FAQs.pdf",
+    "note": "Administrative guide, tables 1 and 2: LST computed on gross salary, PAYE on gross salary less LST."
+  },
+  {
+    "id": "ug-nssf-cap222",
+    "type": "legislation",
+    "title": "National Social Security Fund Act, Chapter 222",
+    "publisher": "Laws of Uganda, Revised Edition 2000",
+    "issued": {
+      "date-parts": [
+        [
+          2000,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://ulii.org/akn/ug/act/1985/8",
+    "note": "Act 8 of 1985 as revised at 31 December 2000 (history: Act 8/1985 only). s. 1(b) (appointed day, 1 December 1985), s. 11(1), s. 12(1), s. 13."
+  },
+  {
+    "id": "ug-nssf-cap230",
+    "type": "legislation",
+    "title": "National Social Security Fund Act, Chapter 230",
+    "publisher": "Laws of Uganda, Revised Edition 2023",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://www.nssfug.org/site/assets/files/1501/nssf_act_cap_230.pdf",
+    "note": "s. 6 (p. 8213), s. 10 (pp. 8214–8215), s. 11 (pp. 8215–8216), s. 12 (pp. 8217–8218). Read by OCR on the scan published by the Fund."
+  }
+]

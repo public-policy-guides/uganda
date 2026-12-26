@@ -1,0 +1,95 @@
+"""Garde-fous minimaux du contenu publié (sans rendu, sans réseau)."""
+
+import json
+import re
+from pathlib import Path
+
+import yaml
+
+RACINE = Path(__file__).resolve().parents[1]
+PUBLIC = [p for p in (RACINE / "site").rglob("*")
+          if p.suffix in {".qmd", ".json"} and "_site" not in p.parts and ".quarto" not in p.parts
+          and "_gen" not in p.parts]
+SECONDAIRES = re.compile(r"southmod|ugamod|unu-wider|taxdev|\bey\b|@ey-|kaa\.co\.ug|mrt\.tax/insights", re.I)
+
+
+def _yml(nom):
+    return yaml.safe_load((RACINE / "dispositifs" / nom).read_text(encoding="utf-8"))
+
+
+def _texte(volume, fichier):
+    return (RACINE / "site" / "en" / volume / fichier).read_text(encoding="utf-8")
+
+
+def test_dispositifs_lisibles():
+    for p in sorted((RACINE / "dispositifs").glob("*.yml")):
+        assert isinstance(yaml.safe_load(p.read_text(encoding="utf-8")), dict), p.name
+
+
+def test_references_valides_et_uniques():
+    for p in sorted((RACINE / "site").glob("*/*/references.json")):
+        ids = [r["id"] for r in json.loads(p.read_text(encoding="utf-8"))]
+        assert len(ids) == len(set(ids)), p
+
+
+def test_citations_resolues():
+    for p in sorted((RACINE / "site").glob("*/*/references.json")):
+        ids = {r["id"] for r in json.loads(p.read_text(encoding="utf-8"))}
+        for qmd in p.parent.glob("_*.qmd"):
+            cles = set(re.findall(r"@(ug-[a-z0-9-]+[a-z0-9])", qmd.read_text(encoding="utf-8")))
+            assert cles <= ids, (qmd.name, cles - ids)
+
+
+def test_pas_de_source_secondaire_publique():
+    fautifs = [str(p.relative_to(RACINE)) for p in PUBLIC if SECONDAIRES.search(p.read_text(encoding="utf-8"))]
+    assert not fautifs, fautifs
+
+
+def _impot(revenu, bareme):
+    total = 0.0
+    for i, (seuil, taux) in enumerate(bareme):
+        haut = bareme[i + 1][0] if i + 1 < len(bareme) else float("inf")
+        if revenu > seuil:
+            total += (min(revenu, haut) - seuil) * taux
+    return total
+
+
+def _lst(mensuel):
+    d = _yml("local-service-tax.yml")["parametres"][0]["valeurs"]["2008-07-07"]
+    bornes = [200_000, 300_000, 400_000, 500_000, 600_000, 700_000, 800_000, 900_000, 1_000_000]
+    if mensuel <= 100_000:
+        return 0
+    for i, haut in enumerate(bornes, start=1):
+        if mensuel <= haut:
+            return d[f"t{i:02d}"]
+    return d["t10"]
+
+
+def test_cas_types_conformes_aux_dispositifs():
+    """Le tableau des cas-types suit les barèmes de income-tax.yml et local-service-tax.yml."""
+    v = _yml("income-tax.yml")["parametres"][0]["valeurs"]
+    texte = _texte("income-tax", "_income_tax.qmd")
+    for salaire in (300_000, 500_000, 1_000_000, 5_000_000):
+        avant = _impot(12 * salaire, v["2012-07-01"]) / 12
+        apres = _impot(12 * salaire, v["2026-07-01"]) / 12
+        ligne = (f"| {salaire:,} | {avant:,.0f} | {avant / salaire:.1%} | {apres:,.0f} | {apres / salaire:.1%} "
+                 f"| {_lst(salaire):,} | {_lst(salaire - avant):,} | {_lst(salaire - apres):,} |")
+        assert ligne in texte, ligne
+
+
+def test_bareme_mensuel_conforme_au_dispositif():
+    v = _yml("income-tax.yml")["parametres"][0]["valeurs"]
+    texte = _texte("income-tax", "_income_tax.qmd")
+    for date in ("2012-07-01", "2026-07-01"):
+        for seuil, _ in v[date][1:]:
+            assert f"{seuil // 12:,}" in texte, (date, seuil)
+
+
+def test_cotisations_nssf_conformes_au_dispositif():
+    p = {x["id"]: x["valeurs"]["2022-01-07"] for x in _yml("nssf.yml")["parametres"]}
+    total, salarie = p["taux_cotisation_standard"], p["taux_part_salariale"]
+    texte = _texte("pension-contributions", "_pensions.qmd")
+    for salaire in (500_000, 1_000_000, 5_000_000):
+        ligne = (f"| {salaire:,} | {salaire * salarie:,.0f} | {salaire * (total - salarie):,.0f} "
+                 f"| {salaire * total:,.0f} |")
+        assert ligne in texte, ligne

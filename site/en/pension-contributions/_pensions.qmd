@@ -1,3 +1,106 @@
-# Overview
+# Pension contributions {#sec-pensions}
 
-<!-- TODO : chapitre à rédiger depuis dispositifs/nssf.yml et dispositifs/public-service-pension.yml. -->
+<!-- Deux régimes : le National Social Security Fund (salariés, fonds de prévoyance) et les pensions de
+la fonction publique (Pensions Act non contributif, puis Public Service Pension Fund). Chaque valeur est
+reliée à un texte et à un statut : voir dispositifs/nssf.yml et dispositifs/public-service-pension.yml. -->
+
+Two schemes cover Ugandan employees. Employees in general belong to the [National Social Security Fund](#g-nssf), a
+[provident fund](#g-retirement-fund) that pays its members a lump sum; public servants in [pensionable offices](#g-pensionable-office) have had a
+non-contributory pension paid by the Government, which the Public Service Pension Fund Act 2025 replaces
+with a contributory fund. This chapter follows the contribution rates of both and the treatment of
+contributions under income tax.
+
+## Overview {#sec-pen-overview}
+
+The rates of the National Social Security Fund have not changed since 1985: a standard contribution of
+15% of the month's wages, of which the employer may recover 5% from the employee (@tbl-pen-rates). Public
+servants contributed nothing under the Pensions Act; the 2025 Act sets 5% for the employee and 10% for
+the employer, on basic salary, from a date that the Government announced but that is not yet established
+in the texts read.
+
+| Scheme | Text | Employer | Employee | Total |
+|---|---|---|---|---|
+| National Social Security Fund | Act of 1985, in force 1 Dec 1985 | 10% | 5% | 15% |
+| Pensions Act (public service) | Revised edition 2000 | none | none | none |
+| Public Service Pension Fund | Act of 2025, contributions announced from 1 Jul 2027 | 10% | 5% | 15% |
+
+: Contribution rates by scheme {#tbl-pen-rates}
+
+## The National Social Security Fund {#sec-pen-nssf}
+
+The National Social Security Fund Act 1985 came into force on 1 December 1985, its appointed day
+[@ug-nssf-cap222, s. 1(b)]. It set a standard contribution of 15% of the total wages paid in the month
+[@ug-nssf-cap222, s. 11(1)], of which 5% is deducted from the employee's wages [@ug-nssf-cap222,
+s. 12(1)]. A special contribution of 10% applies instead to employees who are not eligible, such as
+non-resident employees and some employees aged 55 and over; the two contributions are not cumulative
+[@ug-nssf-cap222, s. 13]. According to the Fund, the Social Security Act 1967 that it replaced had a
+contribution of 10% shared equally between employer and employee [@ug-nssf-history].
+
+The rates are unchanged in the 2023 revised edition, where the Act is now Chapter 230: the employer pays
+15% within fifteen days [@ug-nssf-cap230, s. 10] and may deduct 5% from the employee's wages
+[@ug-nssf-cap230, s. 11], so that the employer bears a net 10%. The special contribution remains 10%
+[@ug-nssf-cap230, s. 12]. An eligible employee is aged between 16 and 55 [@ug-nssf-cap230, s. 6]. The
+National Social Security Fund (Amendment) Act 2022, in force on its publication on 7 January 2022,
+requires every employer to register "irrespective of the number of employees" [@ug-nssf-amend-2022,
+s. 1 and 4] and opened voluntary contributions and midterm access to savings; it did not change the rates
+[@ug-nssf-amend-2022].
+
+| Monthly wage (shillings) | Employee, 5% | Employer, net 10% | Standard contribution, 15% |
+|---|---|---|---|
+| 500,000 | 25,000 | 50,000 | 75,000 |
+| 1,000,000 | 50,000 | 100,000 | 150,000 |
+| 5,000,000 | 250,000 | 500,000 | 750,000 |
+
+: Standard contribution to the National Social Security Fund for a few monthly wages {#tbl-pen-nssf}
+
+## Contributions and income tax {#sec-pen-tax}
+
+The employee's contribution is not deductible from chargeable income. The Income Tax Act denies any
+deduction for "a contribution … made to a retirement fund by the employee" [@ug-ita-cap338,
+s. 22(3)(h)], and a provident fund is a retirement fund [@ug-ita-cap338, s. 2]. The rule in this form
+dates from the Income Tax (Amendment) Act 2005, effective 1 July 2004 [@ug-ita-amend-2005, s. 3]. Before,
+the Act of 1997 denied the deduction of any contribution to a retirement fund, whether made for the
+benefit of the person paying it or of any other person, the employer's included [@ug-ita-cap340,
+s. 22(2)(i)]; the employer's contribution was not, in turn, a taxable benefit of the employee
+[@ug-ita-cap340, s. 19(2)(g)]. On the way out, pensions are exempt income, and so is a lump sum paid by a resident retirement fund to
+a member or a member's dependant [@ug-ita-cap338, s. 21(1)(m) and (n)]: contributions are taxed when
+paid, benefits are not.
+
+## Public service pensions {#sec-pen-public}
+
+Under the Pensions Act, a public servant in a pensionable office earns a pension after ten years of
+service, at one five-hundredth of annual pensionable emoluments for each complete month of service
+[@ug-pensions-cap286, First Schedule, reg. 4], on the full emoluments received just before leaving
+[@ug-pensions-cap286, First Schedule, reg. 23], up to 87% of the highest emoluments
+[@ug-pensions-cap286, s. 13(1)]. Retirement is compulsory at 60 [@ug-pensions-cap286, s. 12(1)] and
+possible with a pension from 45 after ten years of continuous service [@ug-pensions-cap286, s. 10(2)]. A
+pensioner may take a reduced pension, at least two thirds of the full one, and a gratuity of fifteen
+times the annual reduction [@ug-pensions-cap286, First Schedule, reg. 30(1)]. The scheme is paid from the
+Consolidated Fund; the employee pays nothing. Since an instrument of 2018, pensions are revised in line
+with the annual inflation rate published by the Uganda Bureau of Statistics at the end of the previous
+financial year [@ug-pensions-cap286, First Schedule, regs. 4A and 4B].
+
+The Public Service Pension Fund Act 2025 replaces this scheme with a contributory fund managed by an
+autonomous board. Members contribute 5% of basic salary and public employers 10% [@ug-pspf-act-2025,
+s. 27(3)–(4)], remitted before the fifteenth of the following month [@ug-pspf-act-2025, s. 27(2)].
+Membership is compulsory for public servants more than five years from the compulsory retirement age
+[@ug-pspf-act-2025, s. 24(2)(a)]; those aged 55 or over may opt in [@ug-pspf-act-2025, s. 69(2)], and
+rights earned under the old scheme are converted into a retirement bond [@ug-pspf-act-2025, s. 51 and
+70(3)(b)]. The pension, due after ten years of service [@ug-pspf-act-2025, s. 34], equals the length of
+service times the last annual basic salary times one six-hundredth [@ug-pspf-act-2025, s. 40], with a
+minimum of a quarter of the last emolument [@ug-pspf-act-2025, s. 36(3)]. Contributions, investment
+income and benefits are exempt from income tax [@ug-pspf-act-2025, s. 62]. The Act repeals the Pensions
+Act [@ug-pspf-act-2025, s. 68], whose scheme stops admitting new members within twelve months
+[@ug-pspf-act-2025, s. 69(1)].
+
+The Act comes into force on a date set by statutory instrument of the Minister [@ug-pspf-act-2025, s. 1],
+which was not found. The copy published by the Ministry of Public Service leaves the Act number and the
+dates of assent blank. The timetable reported in the press, announced and not verified in a text, is a
+fund in operation on 1 July 2026 and contributions collected from 1 July 2027 [@ug-galaxyfm-2026].
+
+## Not covered {#sec-pen-limits}
+
+This chapter does not yet cover the Social Security Act 1967 and the 1985 Act as published; the benefits
+of the National Social Security Fund; the commencement instrument of the Public Service Pension Fund Act;
+the pensions of the armed forces, the police and the judiciary; or occupational schemes regulated by the
+Uganda Retirement Benefits Regulatory Authority.

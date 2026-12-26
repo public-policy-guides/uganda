@@ -2,5 +2,5 @@
 
 | Volume | Chapter | Status |
 |---|---|---|
-| income-tax | [Overview](income-tax/_income_tax.html) | first draft |
-| pension-contributions | [Overview](pension-contributions/_pensions.html) | first draft |
+| income-tax | [Income tax on employment income (PAYE)](income-tax/_income_tax.html) | first draft |
+| pension-contributions | [Pension contributions](pension-contributions/_pensions.html) | first draft |

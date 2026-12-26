@@ -1,3 +1,162 @@
-# Overview
+# Income tax on employment income (PAYE) {#sec-income-tax}
 
-<!-- TODO : chapitre à rédiger depuis dispositifs/income-tax.yml et dispositifs/local-service-tax.yml. -->
+<!-- Deux dispositifs : le barème de l'impôt sur le revenu des personnes physiques, retenu chaque mois
+par l'employeur (PAYE), et la Local Service Tax des salariés. Chaque valeur est reliée à un texte et à
+un statut : voir dispositifs/income-tax.yml et dispositifs/local-service-tax.yml. -->
+
+This chapter follows the schedule of rates that the Income Tax Act applies to individuals, from the Act of
+1997 to its amendment of 2026, and the Local Service Tax that district and urban councils levy on the
+same wages since 2008. Each value is tied to the text that set it and to its date of effect.
+
+## Overview {#sec-pit-overview}
+
+Income tax is charged on the chargeable income of a [year of income](#g-year-of-income), the twelve months ending on 30 June
+[@ug-ita-cap338, s. 2]. An individual pays tax at the rates of Schedule 4, Part I [@ug-ita-cap338, s. 6(1);
+Schedule 4, Part I]; on employment income, the employer withholds it from each payment of wages
+[@ug-ita-cap338, s. 126], a system known as [pay as you earn](#g-paye) (PAYE). The schedule is written in annual
+amounts; divided by twelve, it gives the monthly thresholds that the Government itself quotes, such as a
+tax-free band of 235,000 shillings a month [@ug-budget-speech-2026, measure ii)].
+
+The finance Acts take effect on 1 July, the first day of the year of income. Of the many amending Acts
+since 1997, only three changed the schedule for residents: a correction in 2002, the Act of 2012 and the
+Act of 2026 (@tbl-pit-texts).
+
+| Text | In force from | Tax-free up to (shillings a year) | Top rate | Top rate above (shillings a year) |
+|---|---|---|---|---|
+| Income Tax Act 1997 | 1 Jul 1997 | 1,560,000 | 30% | 4,920,000 |
+| Income Tax (Amendment) Act 2012 | 1 Jul 2012 | 2,820,000 | 40% | 120,000,000 |
+| Income Tax (Amendment) Act 2026 | 1 Jul 2026 | 4,020,000 | 40% | 120,000,000 |
+
+: Successive schedules of income tax for resident individuals {#tbl-pit-texts}
+
+## 1997–2012: the Income Tax Act 1997 {#sec-pit-1997}
+
+The Income Tax Act 1997 is deemed to have come into force on 1 July 1997 [@ug-ita-bill-1997, cl. 1(2)].
+For residents, its Third Schedule exempted the first 1,560,000 shillings a year, taxed the next slice at
+10% up to 2,820,000, then at 20% up to 4,920,000 and at 30% above. Non-residents paid 10% from the first
+shilling up to 2,820,000, then 20% and 30% on the same brackets [@ug-ita-cap340, Third Schedule, Part I,
+para. 1 and 2].
+
+The Act as printed carried an error. The 20% band was charged on the income that "exceeds shs. 1,560,000", whereas the fixed amount of 126,000 shillings that opens the band is the
+tax on the 10% bracket: the band only adds up if it starts at 2,820,000. The revised edition of
+31 December 2000 still reproduces the error [@ug-ita-cap340, Third Schedule, Part I, para. 1]. The Income
+Tax (Amendment) Act 2002 corrected it to "exceeds Shs 2,820,000" [@ug-ita-amend-2002, s. 6]. The date from
+which the correction applies is not established: the page of the copy read that bears its commencement
+clause is missing.
+
+## 2012–2026: a higher threshold and an additional 10% {#sec-pit-2012}
+
+The Income Tax (Amendment) Act 2012 replaced Part I of the Third Schedule with effect from 1 July 2012
+[@ug-ita-amend-2012, s. 1 and 3(a)]. For residents, it raised the tax-free band from 1,560,000 to
+2,820,000 shillings, kept a 10% slice up to 4,020,000, 20% up to 4,920,000 and 30% above, and added a
+further 10% on income above 120,000,000 shillings, a top marginal rate of 40%. The schedule for
+non-residents moved the same way: 10% up to 4,020,000, 20% up to 4,920,000, 30% above and the additional
+10% above 120,000,000.
+
+This schedule lasted fourteen years. The 2023 revised edition of the laws renumbered the Act as
+Chapter 338 and its Third Schedule as Schedule 4, and reproduced the 2012 rates unchanged
+[@ug-ita-cap338, Schedule 4, Part I]. The Acts of 2023, 2024 and 2025 amended other parts of the Act
+[@ug-ita-amend-2023, s. 13; @ug-ita-amend-2024, s. 12; @ug-ita-amend-2025, ss. 2–5], and the Budget Speech
+of June 2026 still gave the monthly tax-free band as 235,000 shillings [@ug-budget-speech-2026, measure
+ii)].
+
+## Since 1 July 2026: a 25% band {#sec-pit-2026}
+
+The Income Tax (Amendment) Act 2026 replaced Part I of Schedule 4 in full with effect from 1 July 2026
+[@ug-ita-amend-2026, s. 1 and 16(a)], as proposed in the Bill published in March [@ug-ita-bill-2026,
+cl. 20(a)]. The tax-free band rose to 4,020,000 shillings a year (335,000 a month); the 10% slice
+disappeared; the first rate became 20% up to 4,920,000, followed by a new 25% band up to 5,820,000, 30%
+above and the additional 10% above 120,000,000 (@tbl-pit-monthly). The President assented to the Act on
+20 August 2026, after it had been referred back to Parliament and passed again with amendments: the new
+schedule applied to wages paid before the law existed.
+
+The new Part I opens with "The income tax rates applicable to resident individuals are" and contains no
+schedule for non-residents, while section 6(1) still charges "an individual" at the rates of Part I. Read
+literally, the Act no longer sets separate rates for non-resident individuals. How the Uganda Revenue
+Authority taxes them since 1 July 2026 is not established from the texts read for this chapter.
+
+| Rate | 1 Jul 2012 – 30 Jun 2026 | From 1 Jul 2026 |
+|---|---|---|
+| 0% | 0–235,000 | 0–335,000 |
+| 10% | 235,001–335,000 | — |
+| 20% | 335,001–410,000 | 335,001–410,000 |
+| 25% | — | 410,001–485,000 |
+| 30% | above 410,000 | above 485,000 |
+| additional 10% | above 10,000,000 | above 10,000,000 |
+
+: Schedule for resident individuals, in monthly amounts (shillings a month; the annual brackets of
+Schedule 4, Part I divided by twelve; each rate applies to the part of income within the bracket)
+{#tbl-pit-monthly}
+
+## Pension contributions in the tax base {#sec-pit-pensions}
+
+An employee cannot deduct a contribution made to a [retirement fund](#g-retirement-fund), the [National Social Security Fund](#g-nssf)
+included [@ug-ita-cap338, s. 2 and 22(3)(h)]: income tax is withheld on the wage before the employee's
+contribution. The history of this rule and the exemption of public service pensions are set out in the
+pension contributions volume.
+
+## The Local Service Tax {#sec-lst}
+
+The [Local Service Tax](#g-local-service-tax) is a local tax on persons in gainful employment, the self-employed and traders,
+created by the Local Governments (Amendment) (No. 2) Act 2008 with effect from 7 July 2008
+[@ug-lga-amend-2008, s. 1 and 2]. For an employee, it is a fixed annual amount set by the bracket of
+monthly income (@tbl-lst). The employer deducts it in four equal instalments in the first four months of
+the financial year, July to October, and pays it to the council where the employee lives
+[@ug-lga-amend-2008, Fifth Schedule, Part II, para. 9]. Soldiers, police and prison officers, members of
+diplomatic missions, the unemployed and peasants, among others, are exempt [@ug-lga-amend-2008, Fifth
+Schedule, Part II, para. 2].
+
+| Monthly income (shillings) | Annual tax (shillings) |
+|---|---|
+| 100,000 or less | 0 |
+| above 100,000 up to 200,000 | 5,000 |
+| above 200,000 up to 300,000 | 10,000 |
+| above 300,000 up to 400,000 | 20,000 |
+| above 400,000 up to 500,000 | 30,000 |
+| above 500,000 up to 600,000 | 40,000 |
+| above 600,000 up to 700,000 | 60,000 |
+| above 700,000 up to 800,000 | 70,000 |
+| above 800,000 up to 900,000 | 80,000 |
+| above 900,000 up to 1,000,000 | 90,000 |
+| above 1,000,000 | 100,000 |
+
+: Local Service Tax on employees, since 7 July 2008 {#tbl-lst}
+
+The schedule has not changed since 2008. The Local Governments Act, now Chapter 138, still founds the tax
+and refers to its schedule [@ug-lga-cap138, s. 83(2)(b) and (5)]; none of the amending Acts listed in its
+2023 consolidation touches the schedule, and a district circular for 2024/25 reproduces the 2008 amounts
+unchanged [@ug-wakiso-lst-2024]. The consolidated schedule itself was not read.
+
+Two texts point at each other. The tax paid by an individual is deductible from chargeable income for
+income tax [@ug-ita-cap338, s. 22(1)(d)], while the 2008 Act defines the monthly income on which the Local
+Service Tax is assessed as gross salary after deduction of PAYE [@ug-lga-amend-2008, Fifth Schedule,
+Part II, para. 3(2)]. Councils resolve the circle in opposite ways. Kampala Capital City Authority
+computes the tax on gross salary, then PAYE on gross salary less the tax [@ug-kcca-lst-2017]; Wakiso
+District follows the letter of the Act and levies it on the salary left after PAYE
+[@ug-wakiso-lst-2024].
+
+## What the 2026 change means for a monthly wage {#sec-pit-cases}
+
+@tbl-pit-cases applies the two schedules to a few monthly wages. The wage is taken as the whole
+chargeable income of the month, without the deduction of the Local Service Tax; the last three columns
+give the annual Local Service Tax on gross salary and on salary net of PAYE, under each schedule.
+
+| Monthly wage (shillings) | PAYE, 2012 schedule | Average rate | PAYE, 2026 schedule | Average rate | LST, gross basis | LST, net basis (2012) | LST, net basis (2026) |
+|---|---|---|---|---|---|---|---|
+| 300,000 | 6,500 | 2.2% | 0 | 0.0% | 10,000 | 10,000 | 10,000 |
+| 500,000 | 52,000 | 10.4% | 38,250 | 7.6% | 30,000 | 30,000 | 30,000 |
+| 1,000,000 | 202,000 | 20.2% | 188,250 | 18.8% | 90,000 | 70,000 | 80,000 |
+| 5,000,000 | 1,402,000 | 28.0% | 1,388,250 | 27.8% | 100,000 | 100,000 | 100,000 |
+
+: Monthly PAYE before and after 1 July 2026, and annual Local Service Tax (shillings) {#tbl-pit-cases}
+
+The 2026 schedule removes the tax on a wage of 300,000 shillings and lowers it by 13,750 shillings a month
+on every wage above 485,000. Where the Local Service Tax is assessed net of PAYE, a lower PAYE can move the
+wage into a higher bracket of the local tax, as at 1,000,000 shillings.
+
+## Not covered {#sec-pit-limits}
+
+This chapter does not yet cover the Act of 1997 as published in the Acts Supplement (the schedule is read
+in the Bill and in the 2000 revised edition); the date from which the 2002 correction applies; the
+schedule for non-residents after 1 July 2026; exempt income and the valuation of benefits in kind; or the
+Local Service Tax on the self-employed, professionals and traders.
