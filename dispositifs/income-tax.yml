@@ -17,8 +17,11 @@
 # l'Income Tax (Amendment) Act 2012 (effet 1/07/2012), inchangé jusqu'au 30/06/2026. Les Acts lus
 # entre-temps (Bill Tracker du Parlement) : 2002, 2008, 2009, 2011, 2014, 2016, 2017, 2018, 2020,
 # 2021, 2023, 2023 (n° 2), 2024, 2025 ; projets 2004, 2007, 2019, 2022 (pas d'Act en ligne). Aucun
-# ne modifie la Part I, sauf 2002 (correction) et 2012. Lacunes : Acts de 1998–2001, 2003–2007,
-# 2010, 2013, 2015, 2019, 2022 non vus (aucun projet IR sur le Bill Tracker pour 2013 et 2015).
+# ne modifie la Part I, sauf 2002 (correction) et 2012. Lus le 26/12/2026 (publications UPPC via
+# Laws.Africa/Wayback) : Act 10 of 2002 (assentiment 24/12/2001, effet 1/07/2001), Act 24 of 2010,
+# Act 15 of 2013, Act 11 of 2015, Act 13 of 2019 : aucun ne touche la Part I. Liste ULII des Acts
+# modificatifs : aucun Act IR pour 1998–2001, 2004, 2007, 2020–2022 (ULII). Non lus : Act 3 of 2003,
+# Acts 3 et 13 of 2005, Act 30 of 2006 (non archivés).
 # Recoupement avec un rapport de modèle tiers (non citable) : voir
 # docs/notes/comparaison-sources-secondaires.md.
 
@@ -36,7 +39,12 @@ etapes:
       4 920 000 — 282 000 plus 20 % ; au-delà — 702 000 plus 30 %. L'erreur de la tranche de
       20 % (base 1 560 000 au lieu de 2 820 000) est corrigée par l'Income Tax (Amendment) Act
       2002, s. 6 (« exceeds Shs 2,820,000 ») ; date d'effet de cette correction non lue (la page
-      portant la s. 1 manque au scan). Seul le projet de 1997 a été lu, pas la loi.
+      portant la s. 1 manque au scan). Ce n'est pas l'Act 10 of 2002 (lu : aucune modification de la
+      Third Schedule) ; identification probable avec l'Act 3 of 2003, intitulé « Income Tax
+      (Amendment) Act, 2003 » par ULII, publié le 17/01/2003, en vigueur le 1/07/2002 (s. 1(2)) et,
+      pour partie, réputé en vigueur le 1/07/1997 (s. 1(3)) d'après la notice ULII (capture Wayback)
+      — la correction rétroactive du barème cadrerait avec cette s. 1(3) ; texte non lu. Seul le
+      projet de 1997 a été lu, pas la loi.
     controle: >
       10 % × 1 260 000 = 126 000 ; 126 000 + 20 % × 2 100 000 = 546 000 : cohérent avec la base
       corrigée (2 820 000), pas avec la lettre du projet. Non-résidents : 10 % × 2 820 000 =
