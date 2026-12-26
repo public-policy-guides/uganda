@@ -44,6 +44,7 @@ having been read (@tbl-vat-texts).
 | Value Added Tax (Rate of Tax) Order 2005, confirmed by the Order of 2006 | [1 July 2005]{.insecable} | rate | 18% | unchanged |
 | Value Added Tax (Amendment) Act 2014 | [1 July 2014]{.insecable} | narrows the exemptions | 18% | unchanged |
 | Value Added Tax (Amendment) Act 2015 | [1 July 2015]{.insecable} | threshold; mining and petroleum | 18% | 150,000,000 |
+| Value Added Tax (Amendment) Act 2018 | [1 July 2018]{.insecable} | withholding by designated persons | 18% | unchanged |
 | Value Added Tax (Amendment) Acts 2022, 2023 and 2024 | 1 July of each year | cash basis, electronic services, input tax, schedules | 18% | unchanged |
 | Value Added Tax Act, Cap. 344 (2023 revised edition) | [31 December 2023]{.insecable} | renumbering, no change of substance | 18% | 150,000,000 |
 | Value Added Tax (Amendment) Act 2025 | [1 July 2025]{.insecable} | zero rate for aircraft; other measures proposed by the Bill | 18% | unchanged |
@@ -215,9 +216,13 @@ Act [@ug-vat-cap344, s. 5(4)]. It applies where the supplier is registered, or r
 makes a supply of an amount equal to one-quarter of the annual registration threshold
 [@ug-vat-cap344, s. 5(6)], that is 37.5 million shillings while the threshold is 150 million.
 
-The withholding rate of 6% is read in the 2025 consolidation of Chapter 344; the date at which the
-withholding was introduced and the list of designated persons are not established.
-<!-- RECHERCHE vat-retenue-6 : date d'introduction de la retenue de 6 % (s. 5(2)-(6)) et avis de désignation (voir docs/notes/backlog.md) -->
+The withholding was introduced by the Value Added Tax (Amendment) Act 2018, which replaced section 5
+of the Act with effect from 1 July 2018: it empowered the Minister to designate withholding persons by
+notice in the Gazette and set the quarter-of-the-threshold condition [@ug-vat-amend-2018, s. 3]. Before
+2018, section 5 provided for no withholding. The 2018 text does not state the rate of 6%, which is read
+in the 2025 consolidation of Chapter 344; the instrument that set that rate and the list of designated
+persons are not established.
+<!-- RECHERCHE vat-retenue-6 : instrument fixant le taux de 6 % (s. 5(2)-(6)) et avis de désignation (voir docs/notes/backlog.md) -->
 
 ## Other amendments, 2022–2024 {#sec-vat-2022}
 
