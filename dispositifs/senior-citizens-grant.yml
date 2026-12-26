@@ -1,0 +1,97 @@
+# Dispositif « Senior Citizens' Grant » (SCG) du programme SAGE (Social Assistance Grants for
+# Empowerment), Ouganda : transfert monétaire inconditionnel aux personnes âgées, versé par le
+# ministère du Genre, du Travail et du Développement social (MGLSD), par paiements bimestriels.
+# RÈGLE : aucune valeur sans lecture directe d'un texte ouvert ; source secondaire marquée comme telle.
+# Statuts (ppg_core.dispositif) : verifie | annonce | a_reconstituer.
+# Base juridique : aucune loi propre repérée ; le programme relève de la politique nationale de
+# protection sociale et de décisions du Conseil des ministres, exécutées par le budget annuel. Il n'y
+# a donc pas de « texte primaire » au sens d'une loi : les sources officielles sont les discours du
+# budget (MoFPED), les déclarations ministérielles au Parlement et les documents du programme ESP
+# (MGLSD). Faute de loi, le statut le plus fort retenu est « annonce » ; les dates d'effet sont des
+# exercices budgétaires (1er juillet).
+# Champ : citoyens ougandais d'au moins l'âge d'éligibilité, dans les districts couverts ; pas de
+# condition de ressources. Montant uniforme par personne (non par ménage).
+
+id: senior-citizens-grant
+titre: Senior Citizens' Grant (SAGE)
+etapes:
+  - id: pilote-2010
+    periode: "pilote (districts pilotes, 15 en 2020) — 30 juin 2019 pour la règle d'âge générale"
+    date_effet: "non établie (lancement du pilote vers 2010 : non vérifié)"
+    nature: >
+      Phase pilote : citoyens de plus de 65 ans, 60 ans dans la région de Karamoja (pauvreté et
+      insécurité plus fortes) ; transfert de 25 000 Sh par mois (« 2013 value »), versé tous les
+      deux mois (50 000 Sh). Couverture : 61 districts avant 2019/20 d'après le programme ESP
+      (extrait de recherche, page non lue : site socialprotection.go.ug en erreur 500).
+    portee: rupture
+    rupture: true
+    statut: a_reconstituer
+    textes:
+      - titre: "UNICEF Uganda, Investing in Social Protection in Uganda: The case for the expansion of the Senior Citizens' Grant (2017)"
+        article: "§ 4 (« limited to citizens above 65 … Karamoja … 60 years ») ; montant 25 000 UGX (valeur 2013)"
+        url: https://www.unicef.org/uganda/media/1726/file/The%20case%20for%20the%20senior%20citizens%20grant.pdf
+        fichier: sources/tiers/unicef-case-senior-citizens-grant-2017.pdf
+        note: source secondaire (agence partenaire du programme)
+      - titre: "ESP (MGLSD), Uganda's Senior Citizens Grant: disability response (juillet 2018)"
+        article: "« older persons receive Shs. 25,000 every month … paid out every two months »"
+        url: https://socialprotection.go.ug/wp-content/uploads/2018/07/Disability-response-in-the-Senior-Citizens-Grant-1.pdf
+        fichier: sources/tiers/esp-disability-response-scg-2018.pdf
+        note: document du programme Expanding Social Protection (MGLSD)
+
+  - id: extension-2019
+    periode: "exercice 2019/20 (décision de novembre 2018) — en vigueur"
+    date_effet: "2019-07-01 (exercice 2019/20 ; date administrative non vérifiée)"
+    nature: >
+      Extension nationale décidée en novembre 2018 : à partir de l'exercice 2019/20, le SCG est
+      étendu de 61 districts à tous les districts (135), pour les personnes de 80 ans et plus (ESP,
+      extrait de recherche). Le discours du budget 2020/21 (§ 37, ii) : « Roll out the Social
+      Assistance Grant for the Elderly (SAGE) nationwide to persons aged 80 years and above,
+      including the elderly aged 65 years and above in the piloted 15 districts », 107 Md Sh.
+      Montant inchangé à 25 000 Sh par mois : déclaration de la ministre d'État (personnes âgées)
+      au Parlement le 30/09/2026 (« a monthly cash grant of Shs25,000 per person »), qui chiffre
+      2025/26 à 99,64 Md Sh pour 318 649 bénéficiaires.
+    controle: >
+      99,64 Md Sh / 318 649 bénéficiaires / 12 mois ≈ 26 060 Sh par mois et par bénéficiaire :
+      cohérent avec 25 000 Sh (écart de 4 % : frais, arriérés ou effectif moyen inférieur à
+      l'effectif cumulé de l'année — non tranché).
+    portee: rupture
+    statut: annonce
+    textes:
+      - titre: "Budget Speech FY 2020/21 (MoFPED)"
+        article: "§ 37, ii"
+        url: "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/National%20Budget%20Speech%20FY%202020-21.pdf"
+        fichier: sources/tiers/mofped-budget-speech-2020-21.pdf
+      - titre: "Parlement de l'Ouganda, communiqué « SAGE expansion stalls over Shs252 billion funding gap » (30/09/2026), diffusé par APO Group"
+        url: https://www.africa-newsroom.com/press/uganda-social-assistance-grants-for-empowerment-sage-expansion-stalls-over-shs252-billion-funding-gap?lang=en
+        note: "communiqué officiel du Parlement (copie APO ; parliament.go.ug injoignable) ; non conservé"
+
+  - id: reforme-65-35000
+    periode: "approuvée par le Conseil des ministres (date non établie ; annonce de presse du 20/11/2025) ; non financée au budget 2026/27"
+    date_effet: "non entrée en vigueur au 30/09/2026"
+    nature: >
+      Le Conseil des ministres a approuvé l'abaissement progressif de l'âge d'éligibilité de 80 à
+      65 ans et la hausse du transfert de 25 000 à 35 000 Sh par mois ; faute de crédits
+      (252 Md Sh) dans le budget 2026/27, la mesure n'est pas appliquée (ministre d'État,
+      Parlement, 30/09/2026). Le discours du budget 2026/27 ne mentionne que les montants cumulés
+      (489 673 bénéficiaires, 836,1 Md Sh).
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: "Parlement de l'Ouganda, communiqué du 30/09/2026 (APO Group)"
+        url: https://www.africa-newsroom.com/press/uganda-social-assistance-grants-for-empowerment-sage-expansion-stalls-over-shs252-billion-funding-gap?lang=en
+      - titre: "Budget Speech FY 2026/27 (MoFPED, 11/06/2026)"
+        article: "réalisations, protection sociale, i)"
+        fichier: sources/tiers/mofped-budget-speech-2026-27.pdf
+
+parametres:
+  - id: montant_mensuel
+    libelle: Montant mensuel du Senior Citizens' Grant, par bénéficiaire
+    champ: personne éligible ; versé tous les deux mois
+    unite: UGX
+    # 25 000 depuis le pilote (date de départ non établie : la valeur est datée de l'extension).
+    valeurs: {"2019-07-01": 25000}
+  - id: age_eligibilite
+    libelle: Âge minimal d'éligibilité (règle nationale)
+    champ: citoyens ougandais ; 65 ans maintenus dans les 15 districts pilotes, 60 ans au Karamoja pendant le pilote
+    unite: ans
+    valeurs: {"2019-07-01": 80}
