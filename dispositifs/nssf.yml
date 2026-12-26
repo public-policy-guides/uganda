@@ -3,17 +3,16 @@
 # RÈGLE : aucune valeur sans lecture directe d'un texte ouvert ; source secondaire marquée comme telle.
 # Statuts (ppg_core.dispositif) : verifie | annonce | a_reconstituer.
 # Numérotation : 7e édition révisée des lois (au 31/12/2023), Cap. 230 (ex-Cap. 222). Les sections
-# ont été renumérotées (l'Act de 2022 cite encore le Cap. 222 ; UGAMOD aussi).
+# ont été renumérotées (l'Act de 2022 cite encore le Cap. 222).
 # Lecture : copie de l'édition révisée diffusée par la NSSF (scan sans couche texte), lue par OCR
 # (tesseract, 200 dpi) ; pages imprimées citées.
 # Série : la loi date de 1985 (commencement : 1er décembre 1985, « appointed day ») ; d'après la
 # NSSF elle-même (source secondaire), elle porte la cotisation à 15 % (10 % employeur, 5 % salarié),
 # contre 10 % (5 + 5) sous le Social Security Act 1967. Le texte de 1985 n'est pas lu (ULII bloqué,
 # absent du Bill Tracker) : étape `loi-1985` en `annonce`. Aucun changement de taux connu depuis.
-# Recoupement : UGAMOD v3.0 (mai 2026), § 2.5.1 : « The employee and employer contribute 5 per cent
-# and 10 per cent of gross earnings per month » : cohérent (source secondaire).
-# Divergence à instruire : UGAMOD traite la cotisation salariale comme déductible de l'impôt sur le
-# revenu (« tax allowance ») ; or l'Income Tax Act, Cap. 338, s. 22(3)(h) refuse toute déduction pour
+# Recoupement avec un rapport de modèle tiers (non citable) : docs/notes/comparaison-sources-secondaires.md.
+# Point à instruire : la cotisation salariale est-elle déductible de l'impôt sur le revenu ?
+# L'Income Tax Act, Cap. 338, s. 22(3)(h) refuse toute déduction pour
 # « a contribution … made to a retirement fund by the employee », et la NSSF est un « provident
 # fund » au sens de la définition de « retirement fund » (s. 2). Voir dispositifs/income-tax.yml.
 
@@ -52,7 +51,7 @@ etapes:
       ministre). L'Act 2022 impose l'affiliation de tout employeur « irrespective of the number of
       employees » (s. 4, modifiant l'ancienne s. 7), abroge l'ancienne s. 10, ouvre les cotisations
       volontaires et l'accès à mi-parcours (« midterm access ») ; il ne modifie pas les taux.
-    controle: "5 % + 10 % = 15 % : cohérent avec UGAMOD v3.0 (§ 2.5.1)."
+    controle: "5 % + 10 % = 15 %."
     rupture: false
     statut: verifie
     textes:

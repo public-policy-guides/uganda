@@ -1,3 +1,4 @@
 .claude/
-sources/tiers/
+/sources/tiers/*
+!/sources/tiers/provenance.yml
 .pi/ghost-autocomplete/

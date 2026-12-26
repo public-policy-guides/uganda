@@ -19,8 +19,8 @@
 # 2021, 2023, 2023 (n° 2), 2024, 2025 ; projets 2004, 2007, 2019, 2022 (pas d'Act en ligne). Aucun
 # ne modifie la Part I, sauf 2002 (correction) et 2012. Lacunes : Acts de 1998–2001, 2003–2007,
 # 2010, 2013, 2015, 2019, 2022 non vus (aucun projet IR sur le Bill Tracker pour 2013 et 2015).
-# Recoupement : UNU-WIDER, SOUTHMOD Country Report UGAMOD v3.0 (mai 2026), tableau 2.4 « Income tax
-# rates for individuals, 2016–25 » : identique pour les résidents. Source secondaire.
+# Recoupement avec un rapport de modèle tiers (non citable) : voir
+# docs/notes/comparaison-sources-secondaires.md.
 
 id: income-tax
 titre: Personal income tax (individuals) and PAYE
@@ -130,8 +130,7 @@ etapes:
       Schedule 2 (AIEA) ; ne touche pas la Schedule 4 : barème inchangé. Il reprend, amendé, le
       projet n° 2 (Bills Supplement n° 5 du 25/03/2025 : s. 21, Schedule 2). Le Bill Tracker ne
       donne pas d'autre loi de l'année ; EY parle de deux Acts 2025 : l'existence d'une seconde loi
-      n'est pas établie, mais aucun des deux projets ne touchait la Schedule 4. UGAMOD v3.0 indique « From 1 July 2025, the PIT schedule is unchanged » (source
-      secondaire) ; le discours du budget 2026/27 confirme un seuil PAYE de 235 000 UGX/mois jusqu'en
+      n'est pas établie, mais aucun des deux projets ne touchait la Schedule 4. Le discours du budget 2026/27 confirme un seuil PAYE de 235 000 UGX/mois jusqu'en
       2026.
     rupture: false
     statut: verifie
@@ -144,9 +143,6 @@ etapes:
       - titre: "Income Tax (Amendment) (No. 2) Bill, 2025"
         article: "Bills Supplement n° 5, 25 mars 2025 ; cl. 2 (s. 21), cl. 5 (Schedule 2)"
         url: "https://bills.parliament.ug/uploads/5439Income_Tax_(Amendment)(No.2)Bill,2025.pdf"
-      - titre: "UNU-WIDER, SOUTHMOD Country Report Uganda, UGAMOD v3.0, 2018–2025 (mai 2026)"
-        article: "§ 2.6.1, tableau 2.4 (source secondaire)"
-        url: https://www.wider.unu.edu/publication/southmod-country-report-uganda-ugamod-v30
       - titre: "Budget Speech, Financial Year 2026/27 (MoFPED, 11 juin 2026)"
         article: "par. 141 et suiv., mesure ii) (« from Shs 235,000 to Shs 335,000 per month »)"
         url: "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Budget%20Speech%20FY%202026-27.pdf"
