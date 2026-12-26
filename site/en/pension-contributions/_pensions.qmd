@@ -42,8 +42,8 @@ The rates are unchanged in the 2023 revised edition, where the Act is now Chapte
 [@ug-nssf-cap230, s. 12]. An eligible employee is aged between 16 and 55 [@ug-nssf-cap230, s. 6]. The
 National Social Security Fund (Amendment) Act 2022, in force on its publication on 7 January 2022,
 requires every employer to register "irrespective of the number of employees" [@ug-nssf-amend-2022,
-s. 1 and 4] and opened voluntary contributions and midterm access to savings; it did not change the rates
-[@ug-nssf-amend-2022].
+s. 1 and 4] and opened voluntary contributions and midterm access to savings [@ug-nssf-amend-2022, s. 7
+and 10, new s. 13A and 20A]; it did not change the rates.
 
 | Monthly wage (shillings) | Employee, 5% | Employer, net 10% | Standard contribution, 15% |
 |---|---|---|---|
@@ -77,8 +77,8 @@ service, at one five-hundredth of annual pensionable emoluments for each complet
 [@ug-pensions-cap286, s. 13(1)]. Retirement is compulsory at 60 [@ug-pensions-cap286, s. 12(1)] and
 possible with a pension from 45 after ten years of continuous service [@ug-pensions-cap286, s. 10(2)]. A
 pensioner may take a reduced pension, at least two thirds of the full one, and a gratuity of fifteen
-times the annual reduction [@ug-pensions-cap286, First Schedule, reg. 30(1)]. The scheme is paid from the
-Consolidated Fund; the employee pays nothing. Since an instrument of 2018, pensions are revised in line
+times the annual reduction [@ug-pensions-cap286, First Schedule, reg. 30(1)]. Pensions are charged on and paid out of the
+Consolidated Fund [@ug-pensions-cap286, s. 7(1)]; the employee pays nothing. Since an instrument of 2018, pensions are revised in line
 with the annual inflation rate published by the Uganda Bureau of Statistics at the end of the previous
 financial year [@ug-pensions-cap286, First Schedule, regs. 4A and 4B].
 
@@ -98,7 +98,9 @@ Act [@ug-pspf-act-2025, s. 68], whose scheme stops admitting new members within 
 The Act comes into force on a date set by statutory instrument of the Minister [@ug-pspf-act-2025, s. 1],
 which was not found. The copy published by the Ministry of Public Service leaves the Act number and the
 dates of assent blank. The timetable reported in the press, announced and not verified in a text, is a
-fund in operation on 1 July 2026 and contributions collected from 1 July 2027 [@ug-galaxyfm-2026].
+fund in operation on 1 July 2026 and contributions collected from 1 July 2027 [@ug-galaxyfm-2026]; another
+press report dates the start of implementation to 1 February 2026 [@ug-ugstandard-2026], so that the
+press accounts disagree.
 
 ## Not covered {#sec-pen-limits}
 

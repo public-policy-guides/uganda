@@ -65,6 +65,12 @@ def _lst(mensuel):
     return d["t10"]
 
 
+def _pct(x):
+    """Pourcentage à une décimale, arrondi au plus proche (moitié vers le haut), comme une publication."""
+    from decimal import ROUND_HALF_UP, Decimal
+    return f"{(Decimal(str(round(x, 10))) * 100).quantize(Decimal('0.1'), ROUND_HALF_UP)}%"
+
+
 def test_cas_types_conformes_aux_dispositifs():
     """Le tableau des cas-types suit les barèmes de income-tax.yml et local-service-tax.yml."""
     v = _yml("income-tax.yml")["parametres"][0]["valeurs"]
@@ -72,7 +78,7 @@ def test_cas_types_conformes_aux_dispositifs():
     for salaire in (300_000, 500_000, 1_000_000, 5_000_000):
         avant = _impot(12 * salaire, v["2012-07-01"]) / 12
         apres = _impot(12 * salaire, v["2026-07-01"]) / 12
-        ligne = (f"| {salaire:,} | {avant:,.0f} | {avant / salaire:.1%} | {apres:,.0f} | {apres / salaire:.1%} "
+        ligne = (f"| {salaire:,} | {avant:,.0f} | {_pct(avant / salaire)} | {apres:,.0f} | {_pct(apres / salaire)} "
                  f"| {_lst(salaire):,} | {_lst(salaire - avant):,} | {_lst(salaire - apres):,} |")
         assert ligne in texte, ligne
 

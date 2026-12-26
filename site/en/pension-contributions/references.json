@@ -48,7 +48,7 @@
       ]
     },
     "URL": "https://www.nssfug.org/site/assets/files/1508/thenssfamendmentact2021.pdf",
-    "note": "Assented to on 2 January 2022, in force on publication (s. 1). s. 4 (registration of every employer), s. 6 (repeal of former s. 10)."
+    "note": "Assented to on 2 January 2022, in force on publication (s. 1). s. 4 (registration of every employer), s. 6 (repeal of former s. 10), s. 7 (new s. 13A, voluntary contributions), s. 10 (new s. 20A, midterm access)."
   },
   {
     "id": "ug-nssf-history",
@@ -73,7 +73,7 @@
       ]
     },
     "URL": "https://legalreports.ug/wp-content/uploads/2026/10/Income-Tax-Act-Cap-338.pdf",
-    "note": "Revised edition as at 31 December 2023 (formerly Cap. 340). s. 2 (year of income, retirement fund), s. 6(1), s. 21(1)(m), s. 22(1)(d), s. 22(3)(h), s. 126; Schedule 4, Part I (pp. 11707–11708). Read on a scan of the revised edition hosted by a third party (legalreports.ug)."
+    "note": "Revised edition as at 31 December 2023 (formerly Cap. 340). s. 2 (year of income, retirement fund), s. 6(1), s. 21(1)(m) and (n), s. 22(1)(d), s. 22(3)(h), s. 126; Schedule 4, Part I (pp. 11707–11708). Read on a scan of the revised edition hosted by a third party (legalreports.ug)."
   },
   {
     "id": "ug-ita-cap340",
@@ -124,7 +124,7 @@
       ]
     },
     "URL": "https://ulii.org/akn/ug/act/ord/1951/13/eng@2018-06-28",
-    "note": "Consolidation by Laws.Africa (ULII) as at 28 June 2018, including the Pensions Act (Amendment of First Schedule) Instrument, 2018 (S.I. 33 of 2018). s. 10(2), 12(1), 13(1); First Schedule, regs. 4, 4A, 4B, 23, 30. Cap. 89 in the 2023 revised edition."
+    "note": "Consolidation by Laws.Africa (ULII) as at 28 June 2018, including the Pensions Act (Amendment of First Schedule) Instrument, 2018 (S.I. 33 of 2018). s. 7(1), 10(2), 12(1), 13(1); First Schedule, regs. 4, 4A, 4B, 23, 30. Cap. 89 in the 2023 revised edition."
   },
   {
     "id": "ug-pspf-act-2025",
@@ -139,7 +139,7 @@
       ]
     },
     "URL": "https://www.publicservice.go.ug/download/the-public-service-pension-fund-act-2025/",
-    "note": "Copy published by the Ministry of Public Service, with the Act number and dates left blank. ss. 1, 24, 27, 34, 36, 40–42, 62, 68–70."
+    "note": "Copy published by the Ministry of Public Service, with the Act number and dates left blank. ss. 1, 24, 27, 34, 36, 40–42, 51, 62, 68–70."
   },
   {
     "id": "ug-galaxyfm-2026",
@@ -179,5 +179,22 @@
     },
     "URL": "https://web.archive.org/web/2026id_/https://ura.go.ug/en/ask-ura-commissioner-general-12/",
     "note": "Question 7, Treatment of NSSF contributions in PAYE: PAYE on the gross salary (600,000: 25,000 + 30% × 190,000 = 82,000), the 5% NSSF contribution deducted afterwards. Answers of the Authority to readers, not a practice note. Archived copy (ura.go.ug unreachable)."
+  },
+  {
+    "id": "ug-ugstandard-2026",
+    "type": "article-newspaper",
+    "title": "Government introduces minimum monthly pay in landmark pension overhaul",
+    "container-title": "UG Standard",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          7
+        ]
+      ]
+    },
+    "URL": "https://www.ugstandard.com/government-introduces-minimum-monthly-pay-in-landmark-pension-overhaul/",
+    "note": "Press report; implementation of the Public Service Pension Fund Act from 1 February 2026."
   }
 ]

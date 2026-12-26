@@ -27,8 +27,7 @@ the input tax borne on its costs [@ug-vat-cap344, s. 24(4); Schedule 4]. An
 [exempt supply](#g-exempt-supply) lies outside the tax: no tax is charged on it, and the input tax
 borne to make it is not credited [@ug-vat-cap344, s. 19(1) and 28(1); Schedule 3]. Finally, only a
 trader whose taxable sales exceed the [registration threshold](#g-registration-threshold), an annual
-amount written in the Act itself, must register and become a taxable person [@ug-vat-cap344, s. 6
-and 7(1)-(2)].
+amount written in the Act itself, must register and become a taxable person [@ug-vat-cap344, s. 7(1)-(2)].
 
 The Act does not state the rate. It provides that the rate is the one the Minister specifies by
 statutory order, an order that lapses unless Parliament confirms it within three months
@@ -47,8 +46,8 @@ having been read (@tbl-vat-texts).
 | Value Added Tax (Amendment) Act 2018 | [1 July 2018]{.insecable} | withholding by designated persons | 18% | unchanged |
 | Value Added Tax (Amendment) Acts 2022, 2023 and 2024 | 1 July of each year | cash basis, electronic services, input tax, schedules | 18% | unchanged |
 | Value Added Tax Act, Cap. 344 (2023 revised edition) | [31 December 2023]{.insecable} | renumbering, no change of substance | 18% | 150,000,000 |
-| Value Added Tax (Amendment) Act 2025 | [1 July 2025]{.insecable} | zero rate for aircraft; other measures proposed by the Bill | 18% | unchanged |
-| Value Added Tax (Amendment) Act 2026 | [1 July 2026]{.insecable} | threshold, withholding, refunds | 18% | 300,000,000 (announced) |
+| Value Added Tax (Amendment) Act 2025 | [1 July 2025]{.insecable} (per the Bill; Act not read) | zero rate for aircraft; other measures proposed by the Bill | 18% | unchanged |
+| Value Added Tax (Amendment) Act 2026 | [1 July 2026]{.insecable} | threshold (announced); other measures proposed by the Bill | 18% | 300,000,000 (announced) |
 
 : Successive texts of the value added tax and their main values. "Announced": value given by the
 Budget Speech of June 2026, the Act as assented not having been read. {#tbl-vat-texts}
@@ -65,8 +64,9 @@ The value added tax was created by the Value Added Tax Statute of 1996 (Statute 
 into force on 1 July 1996. In the revised edition of the laws as at 31 December 2000 it became the
 Value Added Tax Act, Chapter 349 [@ug-vat-cap349]. Its architecture is the one still in force. Tax is
 charged on taxable supplies, imports and imported services; it is calculated by applying the rate to
-the taxable value; supplies listed in the Third Schedule are charged at zero, and those listed in the
-Second Schedule are exempt [@ug-vat-cap349, s. 24(3)-(4)].
+the taxable value; supplies listed in the Third Schedule are charged at zero [@ug-vat-cap349, s. 24(3)-(4)], and those
+listed in the Second Schedule are exempt; the exemption section of Chapter 349 was not read, but the
+2023 edition keeps a schedule of exempt supplies [@ug-vat-cap344, Schedule 3, para. 1].
 <!-- TODO (rédacteur) : l'impôt que la TVA remplace en 1996 (antécédent) n'est pas documenté par la
 fiche dispositifs/vat.yml ; à sourcer avant d'écrire le paragraphe « ce qui existait avant ». -->
 
@@ -100,10 +100,10 @@ terms, published on 30 June 2006, whose commencement is fixed retroactively at 1
 The rate of 18% has not changed since. The 2023 revised edition, which renumbers the Act as Chapter 344,
 keeps the same mechanism: the rate is "as specified in section 51(2)", which empowers the Minister to
 fix it by order subject to confirmation by Parliament within three months [@ug-vat-cap344, s. 24(3)
-and 51(2)]. No rate order later than that of 2006 is identified, and none of the amending Acts of 2014
-to 2026 touches the rate [@ug-vat-amend-2014; @ug-vat-amend-2015; @ug-vat-amend-2022;
-@ug-vat-amend-2023; @ug-vat-amend-2024; @ug-vat-bill-2025; @ug-vat-bill-2026]. In July 2025, the
-standard rate is 18%.
+and 51(2)]. No rate order later than that of 2006 is identified, and neither the amending Acts read
+(2014, 2015, 2022 to 2024) nor the Bills of 2025 and 2026 touch the rate [@ug-vat-amend-2014;
+@ug-vat-amend-2015; @ug-vat-amend-2022; @ug-vat-amend-2023; @ug-vat-amend-2024; @ug-vat-bill-2025;
+@ug-vat-bill-2026]. The standard rate is still 18% in July 2026.
 
 ## Taxable, zero-rated and exempt supplies {#sec-vat-scope}
 
@@ -151,7 +151,8 @@ equipment [@ug-vat-amend-2014, s. 2]. The threshold itself does not change.
 are deemed in force from 1 January 2015, six months before the rest of the Act. Its long title
 announces the treatment of the petroleum and mining sectors, the removal of compact fluorescent bulbs
 from the exemptions, the addition of the Global Fund and the Uganda Red Cross Society to the public
-international organisations, and the zero rate for cereals grown and milled in Uganda
+international organisations, and the zero rate for cereals grown and milled in Uganda, which the long
+title of the 2014 Act already announced; which of the two Acts first enacted it is not established
 [@ug-vat-amend-2015, long title and s. 1].
 
 The Act of 2022 exempts assistive devices for persons with disabilities and the airport service charge

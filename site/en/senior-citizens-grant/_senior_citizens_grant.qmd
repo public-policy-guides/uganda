@@ -26,21 +26,21 @@ those not read in an official document are marked as such. The Government's fina
 The grant has had one amount and, so far, two rules of eligibility (@tbl-scg-steps). During the pilot,
 it was paid to citizens above 65, or above 60 in the Karamoja region, in a limited number of districts.
 The national roll-out extended it to every district for persons aged 80 and above, while keeping the
-lower age in the districts of the pilot. The amount has stayed at 25,000 shillings a month throughout.
-A lowering of the age to 65 and a rise of the amount to 35,000 shillings were announced in 2026 as
-approved or pending, and had not taken effect on 30 September 2026.
+lower age in the districts of the pilot. The amount has stayed at 25,000 shillings a month since at least 2013, the earliest dated figure read.
+A lowering of the age to 65, approved by Cabinet, and a rise of the amount to 35,000 shillings, still
+proposed, were reported to Parliament on 30 September 2026; neither had taken effect on that date.
 
 | Step | Date of effect | Age of eligibility | Monthly amount (shillings) | Districts covered | Status of the source |
 |---|---|---|---|---|---|
 | Pilot | first payments September–October 2011 | above 65; above 60 in Karamoja | 25,000 | 14, then 15 | programme and partner documents |
 | National roll-out | financial year 2019/20, announced | 80 and above; 65 and above in the 15 pilot districts | 25,000 | all | budget speech, ministerial statement |
-| Approved reform | not in force on 30 Sep 2026 | from 80 down to 65, progressively | 35,000, announced | all | ministerial statement |
+| Reform (age approved, amount proposed) | not in force on 30 Sep 2026 | from 80 down to 65, progressively | 35,000, announced | all | ministerial statement |
 
 : Successive steps of the Senior Citizens' Grant {#tbl-scg-steps}
 
 Three points frame the chapter. **No statute** sets the grant: its age and amount are policy decisions,
-funded or not by each year's budget. **The amount is nominal**: 25,000 shillings a month since the
-pilot, with no rule of revision identified. **The age of 80 replaced a phased plan**: in 2015 the
+funded or not by each year's budget. **The amount is nominal**: 25,000 shillings a month since at
+least 2013, with no rule of revision identified. **The age of 80 replaced a phased plan**: in 2015 the
 Government had planned to reach everyone over 65 district by district, and the national roll-out
 extended the grant instead to every district at a higher age (@sec-scg-rollout). The pilot is set out in @sec-scg-pilot, the national roll-out in
 @sec-scg-rollout, the approved reform in @sec-scg-reform, and the place of the grant beside the
@@ -125,9 +125,10 @@ state the date to which they are counted.
 bénéficiaires et des dépenses par exercice (part de la dépense de l'État, puis du PIB) — aucune série
 datée dans les sources lues ; à construire. -->
 
-## The approved reform: age 65 and 35,000 shillings {#sec-scg-reform}
+## The approved reform of the age, and a proposed rise to 35,000 shillings {#sec-scg-reform}
 
-In September 2026, the Government announced a reform of the grant that it had not funded. The Minister
+On 30 September 2026, the Government reported to Parliament a reform of the grant that it had not
+funded. The Minister
 of State told Parliament that "Cabinet approved the progressive reduction of the programme's
 eligibility age from 80 to 65 years", but that "the expansion cannot take effect without the required
 funding", which the 2026/27 budget did not provide; the funding gap is 252 billion shillings
