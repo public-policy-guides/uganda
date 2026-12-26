@@ -15,6 +15,14 @@
 # L'Income Tax Act, Cap. 338, s. 22(3)(h) refuse toute déduction pour
 # « a contribution … made to a retirement fund by the employee », et la NSSF est un « provident
 # fund » au sens de la définition de « retirement fund » (s. 2). Voir dispositifs/income-tax.yml.
+# Origine de cette règle : Income Tax (Amendment) Act 2005 (Act 3 of 2005, effet 1/07/2004), s. 3, qui
+# substitue à l'ex-s. 22(2)(i) du Cap. 340 « a contribution or similar payment made to a retirement fund
+# by the employee either for the benefit of the employee or for the benefit of any other person »
+# (lu par OCR sur la gazette ULII, 26/12/2026). Avant : Cap. 340 (éd. 2000), s. 22(2)(i) refusait la
+# déduction de toute cotisation « made to a retirement fund either for the benefit of the person making the
+# payment or for the benefit of any other person », employeur compris ; l'Act de 2005 limite le refus aux
+# cotisations du salarié (la part patronale devient déductible pour l'employeur). La part patronale n'est pas
+# un avantage imposable du salarié (s. 19(2)(g) du Cap. 340).
 
 id: nssf
 titre: National Social Security Fund contributions

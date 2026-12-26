@@ -20,8 +20,11 @@
 # ne modifie la Part I, sauf 2002 (correction) et 2012. Lus le 26/12/2026 (publications UPPC via
 # Laws.Africa/Wayback) : Act 10 of 2002 (assentiment 24/12/2001, effet 1/07/2001), Act 24 of 2010,
 # Act 15 of 2013, Act 11 of 2015, Act 13 of 2019 : aucun ne touche la Part I. Liste ULII des Acts
-# modificatifs : aucun Act IR pour 1998–2001, 2004, 2007, 2020–2022 (ULII). Non lus : Act 3 of 2003,
-# Acts 3 et 13 of 2005, Act 30 of 2006 (non archivés).
+# modificatifs : aucun Act IR pour 1998–2001, 2004, 2007, 2020–2022 (ULII). Lus ensuite (gazettes ULII via
+# Wayback, pages en image passées à l'OCR) : Act 3 of 2005 (assentiment 11/12/2004, effet 1/07/2004 ;
+# s. 21, 22(2)(i), 26, Part VIII), Act 13 of 2005 (assentiment 2/11/2005, effet 1/07/2005 ; s. 2, 21),
+# Act 30 of 2006 (assentiment 2/12/2006, effet 1/07/2006 ; s. 21, 22, 83–151, Part V) : aucun ne touche
+# la Part I. Seul reste non lu l'Act 3 of 2003 (non archivé).
 # Recoupement avec un rapport de modèle tiers (non citable) : voir
 # docs/notes/comparaison-sources-secondaires.md.
 
@@ -43,15 +46,22 @@ etapes:
       Third Schedule) ; identification probable avec l'Act 3 of 2003, intitulé « Income Tax
       (Amendment) Act, 2003 » par ULII, publié le 17/01/2003, en vigueur le 1/07/2002 (s. 1(2)) et,
       pour partie, réputé en vigueur le 1/07/1997 (s. 1(3)) d'après la notice ULII (capture Wayback)
-      — la correction rétroactive du barème cadrerait avec cette s. 1(3) ; texte non lu. Seul le
-      projet de 1997 a été lu, pas la loi.
+      — la correction rétroactive du barème cadrerait avec cette s. 1(3) ; texte non lu. Le barème
+      est lu dans l'édition révisée Cap. 340 (au 31/12/2000, Third Schedule, Part I, renvoi à la
+      s. 6(1)) : montants identiques au projet, coquille « exceeds shs. 1,560,000 » comprise — la
+      correction est donc postérieure au 31/12/2000 (cohérent avec 2002 ou 2003). La loi de 1997
+      elle-même (Acts Supplement) n'est pas lue.
     controle: >
       10 % × 1 260 000 = 126 000 ; 126 000 + 20 % × 2 100 000 = 546 000 : cohérent avec la base
       corrigée (2 820 000), pas avec la lettre du projet. Non-résidents : 10 % × 2 820 000 =
       282 000 ; 282 000 + 20 % × 2 100 000 = 702 000 : cohérent.
     rupture: true
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: "Income Tax Act, Chapter 340 (Laws of Uganda, édition révisée 2000)"
+        article: "Third Schedule, Part I, para. 1 et 2 (s. 6(1)) ; Part VI (bail : 20 % au-delà de 1 560 000)"
+        url: "https://media.ulii.org/files/legislation/akn-ug-act-1997-11-eng-2000-12-31.pdf"
+        lecture: "consolidation Laws.Africa « as at 31 December 2000 » (PDF du 20/04/2022), via Wayback"
       - titre: "Income Tax Bill, 1997 (Bill No. 8)"
         article: "cl. 1(2) (commencement) ; Third Schedule, Part I, para. 1 et 2 (p. 149)"
         url: "https://bills.parliament.ug/uploads/0035THE_INCOME_TAX_BILL,_1997.pdf"
