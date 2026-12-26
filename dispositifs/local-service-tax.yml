@@ -5,18 +5,25 @@
 # octobre). Seul le volet « salariés » est saisi ici (Fifth Schedule, Part II, para. 3).
 # RÈGLE : aucune valeur sans lecture directe d'un texte ouvert ; source secondaire marquée comme telle.
 # Statuts (ppg_core.dispositif) : verifie | annonce | a_reconstituer.
-# Numérotation : Local Governments Act, ex-Cap. 243, devenu Cap. 138 dans la 7e édition révisée
-# (2023) d'après ULII (extrait de recherche ; ULII bloqué, non consulté) ; l'état consolidé de 2023
-# n'a pas été lu.
-# Série : barème créé par le Local Governments (Amendment) (No. 2) Act 2008 (effet 7/07/2008) ; les
-# Local Governments (Amendment) Acts lus depuis (2010, 2013, 2015, 2020) n'y touchent pas. Acts
-# 2016–2017 (projets sur le Bill Tracker) non vus.
+# Numérotation : Local Governments Act = Act 5 of 1997, ex-Cap. 243, devenu Cap. 138 dans l'édition
+# révisée de 2023. Consolidation ULII « as at 31 December 2023 » lue (PDF Laws.Africa, via Wayback) :
+# s. 83(2)(b) (ex-s. 80(1a)) fonde la LST, s. 83(5) renvoie à l'Annexe 7 (ex-Fifth Schedule) ; le PDF
+# s'arrête à l'Annexe 2, l'Annexe 7 consolidée n'est donc pas lue. Liste des modificatifs de la
+# consolidation : après l'Act 8 of 2008, Acts 16/2010, 5/2013, 16/2015, 1/2017 et S.I. 73/2020.
+# Série : barème créé par le Local Governments (Amendment) (No. 2) Act 2008 (effet 7/07/2008) ; aucun
+# modificatif postérieur n'y touche : Acts 2010, 2013, 2015 lus (FAOLEX), Act 1/2017 lu (électoral :
+# s. 159A et 161), S.I. 73/2020 lu (Part III A « Park user fees » insérée au Fifth Schedule).
+# Confirmation administrative : circulaire de Wakiso pour 2024/25 (2/07/2024) reproduisant le barème
+# 2008 à l'identique, sur le revenu mensuel « Net of PAYE ».
+# Rien après le 31/12/2023 n'a été trouvé (recherche web, déc. 2026) ; non exhaustif.
 # Articulation avec l'impôt sur le revenu : la LST payée par un individu est déductible du revenu
 # imposable (Income Tax Act, Cap. 338, s. 22(1)(d), p. 11610). La loi de 2008 définit pourtant la
 # base de la LST, « take-home salary », comme le salaire brut APRÈS déduction du PAYE (para. 3(2)) :
 # les deux bases se renvoient l'une à l'autre. La KCCA (guide de février 2017, source administrative)
 # écrit « “take-home salary” means gross » et calcule la LST sur le brut, puis le PAYE sur le brut
-# diminué de la LST. Écart texte/pratique à noter dans le guide et à trancher pour le modèle.
+# diminué de la LST. Wakiso (circulaire 2024/25) suit au contraire le texte : LST « levied on the
+# salaries/wages … left after deducting PAYE ». Pratique divergente selon les collectivités ; écart
+# texte/pratique à noter dans le guide et à trancher pour le modèle (décision (6) au backlog).
 
 id: local-service-tax
 titre: Local Service Tax (salaried employees)
@@ -53,6 +60,13 @@ etapes:
       - titre: "Income Tax Act, Cap. 338 (Revised Edition 2023)"
         article: "s. 22(1)(d) (déduction de la LST payée par un individu)"
         url: https://legalreports.ug/wp-content/uploads/2026/10/Income-Tax-Act-Cap-338.pdf
+      - titre: "Local Governments Act, Chapter 138 (consolidation au 31/12/2023)"
+        article: "s. 83(2)(b), (4), (5) ; s. 193(2) ; liste des modificatifs"
+        url: https://media.ulii.org/media/legislation/120257/source_file/558bd636254a631b/1997-5.pdf
+        lecture: "PDF Laws.Africa via Wayback (capture du 27/03/2026) ; s'arrête à l'Annexe 2"
+      - titre: "Wakiso District Local Government, circulaire LST 2024/2025 (2/07/2024)"
+        article: "barème reproduit (source administrative secondaire), base nette de PAYE"
+        url: https://wakiso.go.ug/wp-content/uploads/2025/12/LOCAL-SERVICE-TAX-CIRCULAR-FOR-FINANCIAL-YEAR-2024-2025.pdf
       - titre: "KCCA, Local Service Tax (LST) (Assessment & Payment), février 2017"
         article: "tableaux 1 et 2 (source administrative secondaire)"
         url: https://www.kcca.go.ug/uDocs/Local_Service_Tax_FAQs.pdf
