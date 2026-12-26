@@ -1,0 +1,272 @@
+# Dispositif « taxe sur la valeur ajoutée » (Ouganda).
+# Établi à partir des textes lus le 26/12/2026.
+# RÈGLE : aucune valeur sans lecture directe d'un texte ouvert ; ce qui vient d'une source
+# secondaire ou d'une inférence est marqué comme tel ; rien n'est tiré de mémoire.
+# Statuts (ppg_core.dispositif) : verifie (texte primaire lu) | annonce (mesure attestée par une
+# source officielle autre que la loi, ou par des sources secondaires concordantes) | a_reconstituer.
+# Texte de base : Value Added Tax Act (Statute 8 de 1996, commencement 1/07/1996), Cap. 349 dans
+# l'édition révisée de 2000, devenu Cap. 344 dans l'édition révisée de 2023 (Laws of Uganda au
+# 31/12/2023, publiées mi-2024) ; la renumérotation change les renvois : le taux est fixé par
+# ordonnance du ministre (Cap. 349 s. 78(2) = Cap. 344 s. 51(2)) ; les exonérations passent de la
+# Second Schedule à la Schedule 3, le taux zéro de la Third Schedule à la Schedule 4.
+# Le texte consolidé de 2023 (ULII) n'a PAS été lu (ULII bloqué, non contourné) : Cap. 344 est lu
+# dans la compilation privée de H&G Advocates (Domestic Tax Laws of Uganda 2025/2026, à jour des
+# Acts de 2024 et 2025), qui reproduit aussi les ordonnances de taux de 2005 et 2006.
+# Paramètres suivis : taux normal ; seuil annuel d'immatriculation ; principaux taux zéro et
+# exonérations (listes, non exhaustives) ; retenue de TVA par les personnes désignées (6 %).
+# Date d'effet : les Acts de finances fixent eux-mêmes leur commencement (1er juillet, début de
+# l'exercice budgétaire) ; c'est cette date qui est retenue.
+
+id: vat
+titre: Value added tax
+etapes:
+  - id: cap349-2000
+    periode: "1er juillet 1996 — 30 juin 2015 pour le seuil"
+    date_effet: "1996-07-01 (commencement de l'Act) ; texte lu dans l'état de l'édition révisée 2000"
+    nature: >
+      Value Added Tax Act, Cap. 349 (Statute 8 de 1996, commencement 1/07/1996), édition révisée
+      2000. Taux : « the rate of tax shall be as specified in section 78(2) » (s. 24(3)), c'est-à-
+      dire par ordonnance du ministre, caduque si le Parlement ne la confirme pas dans les trois
+      mois (s. 78(2)) ; taux zéro pour les livraisons de la Third Schedule (s. 24(4)) ; exonérations
+      de la Second Schedule. Immatriculation obligatoire quand les livraisons taxables d'un trimestre
+      dépassent le quart du seuil annuel, ou sont attendues au-delà (s. 7(1)) ; « The annual
+      registration threshold is fifty million shillings » (s. 7(2)). Le taux initial de 1996 et le
+      seuil d'origine (avant l'édition 2000) ne sont pas établis : l'ordonnance de taux de 1996 et
+      le Statute 8 de 1996 n'ont pas été lus.
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax Act, Cap. 349 (Revised Edition 2000)"
+        article: "s. 7(1)-(2), s. 24(3)-(4), s. 78(2)"
+        url: https://businesslicences.go.ug/kcfinder/upload/files/V_A_T_act_chapter_349.pdf
+        fichier: sources/tiers/businesslicences-vat-act-cap349.pdf
+        note: "copie sur le portail public des licences ; même seuil (50 M) dans la compilation « Domestic Tax Laws as amended to July 2005 » (cof.org, non conservée)"
+
+  - id: si-2005-51
+    periode: "1er juillet 2005 — en vigueur"
+    date_effet: "2005-07-01"
+    nature: >
+      Value Added Tax (Rate of Tax) Order, 2005 (S.I. 2005 n° 51, pris le 8/06/2005 en vertu de la
+      s. 78(2) du Cap. 349), para. 2-3 : à compter du 1er juillet 2005, le taux de la taxe sur toute
+      livraison taxable faite en Ouganda par un assujetti, toute importation non exonérée et toute
+      fourniture de services importés « is 18% of the taxable value » ; para. 4 : ne s'applique pas
+      aux livraisons à taux zéro. La Value Added Tax (Rate of Tax) Order, 2006 (S.I. 2006 n° 29, prise
+      le 15/06/2006, Statutory Instruments Supplement n° 16 à la Gazette n° 39 du 30/06/2006) reprend
+      les mêmes termes, avec un commencement rétroactif au 1er juillet 2005 (para. 2) ; motif non
+      écrit (vraisemblablement la caducité de l'ordonnance de 2005 faute de confirmation dans les
+      trois mois : inférence, non vérifiée). Le taux de 18 % est toujours celui que vise la Cap. 344
+      (s. 24(3) → s. 51(2)) ; aucune ordonnance postérieure n'est reproduite dans la compilation.
+    controle: >
+      Taux antérieur (1996-2005) non établi ; sa valeur n'est pas saisie.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Rate of Tax) Order, 2005 (S.I. 2005 No. 51)"
+        article: "para. 2-4"
+        page: "p. 92-93 de la compilation"
+        url: https://assets.ctfassets.net/j3e6q038l6io/475MCkjyShCJR0Xi1LZRE3/9c5c0c3f649b7296482805f23ae668d9/eBook_Domestic_tax_Laws_of_Uganda_20252026_H_G_Advocates.pdf
+        fichier: sources/tiers/hg-domestic-tax-laws-2025-26.pdf
+        note: "reproduction intégrale dans la compilation H&G Advocates ; Gazette de 2005 non vue"
+      - titre: "Value Added Tax (Rate of Tax) Order, 2006 (S.I. 2006 No. 29)"
+        article: "para. 2-4"
+        page: "p. 93-94 de la compilation"
+        fichier: sources/tiers/hg-domestic-tax-laws-2025-26.pdf
+
+  - id: act-2014
+    periode: "1er juillet 2014"
+    date_effet: "2014-07-01 (rétroactif ; certaines dispositions à la publication)"
+    nature: >
+      Value Added Tax (Amendment) Act, 2014, s. 1 : réputé en vigueur au 1er juillet 2014, sauf
+      s. 4(a)(iii)-(iv) et 4(c), en vigueur à la publication. Élargit la base : retire des
+      exonérations les aliments pour volaille et bétail, les machines de transformation agricole et
+      laitière, l'hébergement en lodges et hôtels touristiques, les ordinateurs neufs, imprimantes,
+      pièces et logiciels, le GPL, le sel, certains emballages, l'assurance (hors vie, santé, micro-
+      assurance et réassurance) ; soumet l'impression de matériel éducatif ; met au taux zéro les
+      céréales cultivées et moulues en Ouganda (titre long). S. 2 : immatriculation anticipée
+      (s. 7(1)(c)) pour l'accès au différé de paiement sur les équipements. Seuil inchangé.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2014"
+        article: "titre long, s. 1-2"
+        url: "https://bills.parliament.ug/attachments/The%20Value%20Added%20Tax%20%28Amendment%29%20Act%2C%202014.pdf"
+        fichier: sources/tiers/parl-vat-act-2014.pdf
+
+  - id: seuil-2015
+    periode: "1er juillet 2015 — 30 juin 2026"
+    date_effet: "2015-07-01 (source secondaire ; texte modificatif non lu)"
+    nature: >
+      Seuil annuel d'immatriculation porté de 50 à 150 millions de shillings. Texte modificatif non
+      trouvé : le Bill Tracker ne liste aucun projet de TVA pour 2015 (projets 2014 et 2016 lus :
+      ni l'un ni l'autre ne touche la s. 7(2)). Établi indirectement : (1) le projet de 2026 modifie
+      la s. 7(2) en substituant « two hundred fifty » à « one hundred fifty » ; (2) le ministère des
+      Finances déclare à la commission FPED que le seuil « has not changed since 2015 » (rapport
+      FPED 2026, § 4.2) ; (3) WIDER WP 2021/17 : « After 1 July 2015, the annual sales threshold
+      rose to UGX150 million ». Cap. 344 s. 7(2) (compilation H&G) : « one hundred fifty million ».
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: "Report of the Committee on Finance, Planning and Economic Development on the Value Added Tax (Amendment) Bill, 2026"
+        article: "§ 4.2"
+        fichier: sources/tiers/parl-vat-fped-report-2026.pdf
+      - titre: "Value Added Tax Act, Cap. 344, consolidated (H&G Advocates, Domestic Tax Laws of Uganda 2025/2026)"
+        article: "s. 7(2)"
+        page: "p. 14 de la compilation"
+        fichier: sources/tiers/hg-domestic-tax-laws-2025-26.pdf
+      - titre: "UNU-WIDER Working Paper 2021/17 (tax administrative interventions targeted at small businesses, Uganda)"
+        url: https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2021-17-tax-administrative-interventions-small-businesses-Uganda.pdf
+        note: source secondaire académique ; non conservée
+
+  - id: act-2022
+    periode: "1er juillet 2022"
+    date_effet: "2022-07-01"
+    nature: >
+      Value Added Tax (Amendment) Act, 2022 (s. 1 : en vigueur au 1/07/2022). s. 3 : comptabilité
+      de caisse (s. 26) ouverte aux assujettis dont les livraisons taxables annuelles n'excèdent pas
+      500 millions de shillings et aux fournisseurs de l'État. s. 5 : exonère les appareils
+      d'assistance pour personnes handicapées et la redevance aéroportuaire de la CAA ; abroge
+      l'exonération du tourteau de coton. s. 6 : taux zéro pour le matériel éducatif fabriqué dans
+      un État partenaire de la CAE, et pour serviettes hygiéniques, coupes menstruelles, tampons et
+      intrants. Taux et seuil inchangés.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2022"
+        article: "s. 1, 3, 5, 6"
+        url: "https://bills.parliament.ug/attachments/The%20Value%20Added%20Tax%20%28Amendment%29%20Act%2C%202022.pdf"
+        fichier: sources/tiers/parl-vat-act-2022.pdf
+
+  - id: act-2023
+    periode: "1er juillet 2023"
+    date_effet: "2023-07-01"
+    nature: >
+      Value Added Tax (Amendment) Act, 2023 (s. 1 : en vigueur au 1/07/2023). Élargit la définition
+      des services électroniques fournis par des non-résidents (s. 16) ; autoliquidation des services
+      importés par les grands non-immatriculés et les entités publiques non immatriculées ; limite
+      le crédit de taxe d'amont aux activités taxables (s. 28) ; ventes aux enchères (s. 10).
+      Taux et seuil inchangés.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2023"
+        article: "titre long, s. 1-4"
+        url: "https://bills.parliament.ug/attachments/Value%20Added%20Tax%28Amendment%29Act%2C2023.pdf"
+        fichier: sources/tiers/parl-vat-act-2023.pdf
+
+  - id: act-2024
+    periode: "1er juillet 2024"
+    date_effet: "2024-07-01"
+    nature: >
+      Value Added Tax (Amendment) Act, 2024 (s. 1 : en vigueur au 1/07/2024). s. 4 : la fourniture
+      gratuite de biens ou services par un employeur assujetti à un salarié est une livraison
+      taxable (s. 18(10)). s. 5 : seuil de compensation des trop-perçus porté de 5 à 10 millions
+      (s. 42(2)). s. 7 : réforme des exonérations (Second Schedule) : abrogation du para. 1(b),
+      exonération des véhicules électriques fabriqués localement, des équipements de recharge et
+      des réchauds à éthanol assemblés en Ouganda jusqu'au 30/06/2028. Taux et seuil inchangés.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2024"
+        article: "s. 1, 4, 5, 7"
+        url: "https://bills.parliament.ug/attachments/Value%20Added%20Tax%20%28Amendment%29%20Act%2C%202024.pdf"
+        fichier: sources/tiers/parl-vat-act-2024.pdf
+
+  - id: cap344-2023
+    periode: "Laws of Uganda, édition révisée 2023 (état au 31/12/2023) ; lu à jour au 1/07/2025"
+    date_effet: "renumérotation : édition révisée 2023 (publiée mi-2024) ; pas de changement de fond"
+    nature: >
+      Value Added Tax Act, Cap. 344, lu dans la compilation H&G (à jour des Acts 2024 et 2025).
+      s. 24(3) : taux « as specified in section 51(2) » (ordonnance du ministre) ; s. 24(4) : taux zéro
+      pour la Schedule 4 ; s. 7(2) : seuil annuel 150 millions ; s. 5(2)-(6) : les personnes désignées
+      par le ministre retiennent et versent à l'URA 6 % de la valeur taxable (sauf fournisseurs
+      réputés en règle), dès qu'une livraison atteint le quart du seuil annuel. Schedule 3
+      (exonérations), para. 1, entre autres : bétail, denrées et produits agricoles non transformés
+      (sauf blé en grain) ; services financiers ; assurance santé, vie, micro-assurance, réassurance ;
+      terrain nu ; location résidentielle (hors locaux commerciaux, hôtels, courte durée) ;
+      éducation ; services médicaux, dentaires, vétérinaires, infirmiers ; action sociale ; jeux ;
+      transport de passagers (hors voyagistes). Schedule 4 (taux zéro), para. 1 : exportations ;
+      transport international ; médicaments fabriqués en Ouganda ; matériel éducatif (y compris CAE) ;
+      semences, engrais, pesticides et houes ; protections hygiéniques ; aéronefs loués et pièces ;
+      céréales cultivées et moulues en Ouganda ; manutention de la National Medical Stores ;
+      aéronefs (ajout de 2025).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax Act, Cap. 344 (H&G Advocates, Domestic Tax Laws of Uganda 2025/2026)"
+        article: "s. 5(2)-(6), 7(2), 24(3)-(4), 51(2) ; Schedule 3 para. 1 ; Schedule 4 para. 1"
+        page: "p. 12-14, 31, 56, 59-61, 73-74 de la compilation"
+        url: https://assets.ctfassets.net/j3e6q038l6io/475MCkjyShCJR0Xi1LZRE3/9c5c0c3f649b7296482805f23ae668d9/eBook_Domestic_tax_Laws_of_Uganda_20252026_H_G_Advocates.pdf
+        fichier: sources/tiers/hg-domestic-tax-laws-2025-26.pdf
+        note: "compilation privée (consolidation par un cabinet) ; l'édition officielle 2023 n'a pas été lue"
+
+  - id: act-2025
+    periode: "1er juillet 2025"
+    date_effet: "2025-07-01 (selon le projet ; Act sanctionné non lu)"
+    nature: >
+      Value Added Tax (Amendment) Bill, 2025 (Bill n° 8, Bills Supplement n° 5 du 28/03/2025) :
+      règle anti-fractionnement des importations (s. 47) ; exonère granulés de biomasse et lanternes
+      solaires ; taux zéro pour la fourniture d'aéronefs (Schedule 4, para. 1(j)) ; agences des
+      Nations unies au rang d'institutions listées. La compilation H&G porte l'ajout de 2025 au
+      para. 1(j) de la Schedule 4, ce qui atteste l'adoption ; l'Act lui-même n'est pas sur le
+      Bill Tracker (billid 548). Taux et seuil inchangés.
+    portee: ajustement
+    statut: a_reconstituer
+    textes:
+      - titre: "Value Added Tax (Amendment) Bill, 2025 (Bill No. 8)"
+        article: "cl. 1-5"
+        url: "https://bills.parliament.ug/uploads/1824Value_Added_Tax%28Amendment%29_Bill%2C2025.pdf"
+        fichier: sources/tiers/parl-vat-bill-2025.pdf
+
+  - id: act-2026
+    periode: "1er juillet 2026 — en vigueur"
+    date_effet: "2026-07-01"
+    nature: >
+      Value Added Tax (Amendment) Act, 2026. Le projet (Bill n° 8, Bills Supplement n° 2 du
+      27/03/2026, cl. 3) portait le seuil annuel d'immatriculation de 150 à 250 millions ; la
+      commission FPED en recommande l'adoption telle quelle (§ 4.2). Le Parlement a voté 300
+      millions : discours du budget 2026/27 du ministre des Finances (11/06/2026, § 143 : « Increase
+      in the annual VAT threshold from Shs 150 million to Shs 300 million », rendement estimé à
+      349 Md Sh), confirmé par EY (assentiment le 18/05/2026, effet le 1/07/2026) et Onyango
+      Advocates. Autres mesures du projet : pas de retenue de TVA par les personnes désignées sur
+      les achats avec facture électronique (s. 5(7)) ; crédit d'amont pour les promoteurs hôteliers
+      (s. 28(3a)) ; seuil du remboursement de 5 % aux acheteurs non assujettis munis de reçus
+      électroniques abaissé de 5 à 2 millions par 30 jours (s. 38) ; exonération de la filière
+      nucléaire (Schedule 3). L'Act sanctionné n'a pas été lu (absent du Bill Tracker, billid 562).
+    controle: >
+      Écart projet (250 M) / loi votée (300 M) : la valeur retenue suit le discours du budget
+      (source officielle postérieure au vote) et deux sources secondaires concordantes ; à confirmer
+      sur l'Act sanctionné ou la Gazette.
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: "Value Added Tax (Amendment) Bill, 2026 (Bill No. 8)"
+        article: "cl. 1-9"
+        url: "https://bills.parliament.ug/uploads/0109Value_Added_Tax_%28Amendment%29_Bill%2C_2026.pdf"
+        fichier: sources/tiers/parl-vat-bill-2026.pdf
+      - titre: "Report of the FPED Committee on the Value Added Tax (Amendment) Bill, 2026"
+        article: "§ 4.1-4.6"
+        fichier: sources/tiers/parl-vat-fped-report-2026.pdf
+      - titre: "Budget Speech FY 2026/27 (MoFPED, 11/06/2026)"
+        article: "§ 143"
+        fichier: sources/tiers/mofped-budget-speech-2026-27.pdf
+      - titre: "EY Global Tax Alert 2026-1253, Uganda issues Tax Amendment Acts for 2026 (11/06/2026)"
+        url: https://globaltaxnews.ey.com/news/2026-1253-uganda-issues-tax-amendment-acts-for-2026
+        note: source secondaire ; non conservée
+      - titre: "Onyango & Co. Advocates, Inside Uganda's 2026 tax amendment Acts (13/05/2026)"
+        article: "§ 2.1"
+        fichier: sources/tiers/onyango-tax-alert-2026-acts.pdf
+        note: source secondaire
+
+parametres:
+  - id: taux_normal
+    libelle: Taux normal de la TVA
+    champ: livraisons taxables, importations non exonérées, services importés
+    unite: "%"
+    valeurs: {"2005-07-01": 0.18}
+  - id: seuil_immatriculation
+    libelle: Seuil annuel d'immatriculation (livraisons taxables hors taxe)
+    champ: chiffre d'affaires taxable annuel ; obligation dès qu'un trimestre dépasse le quart du seuil
+    unite: UGX
+    # 50 M : valeur lue dans l'édition révisée 2000 (date de départ réelle non établie).
+    valeurs: {"2000-12-31": 50000000, "2015-07-01": 150000000, "2026-07-01": 300000000}
