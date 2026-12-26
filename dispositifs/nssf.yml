@@ -6,9 +6,10 @@
 # ont été renumérotées (l'Act de 2022 cite encore le Cap. 222 ; UGAMOD aussi).
 # Lecture : copie de l'édition révisée diffusée par la NSSF (scan sans couche texte), lue par OCR
 # (tesseract, 200 dpi) ; pages imprimées citées.
-# Série incomplète : la loi date de 1985 (commencement : 1er décembre 1985, « appointed day ») ; les
-# taux d'origine n'ont pas été lus dans le texte de 1985 (backlog). Première date sourcée : la
-# publication de l'Act de 2022, qui ne touche pas aux taux.
+# Série : la loi date de 1985 (commencement : 1er décembre 1985, « appointed day ») ; d'après la
+# NSSF elle-même (source secondaire), elle porte la cotisation à 15 % (10 % employeur, 5 % salarié),
+# contre 10 % (5 + 5) sous le Social Security Act 1967. Le texte de 1985 n'est pas lu (ULII bloqué,
+# absent du Bill Tracker) : étape `loi-1985` en `annonce`. Aucun changement de taux connu depuis.
 # Recoupement : UGAMOD v3.0 (mai 2026), § 2.5.1 : « The employee and employer contribute 5 per cent
 # and 10 per cent of gross earnings per month » : cohérent (source secondaire).
 # Divergence à instruire : UGAMOD traite la cotisation salariale comme déductible de l'impôt sur le
@@ -19,6 +20,24 @@
 id: nssf
 titre: National Social Security Fund contributions
 etapes:
+  - id: loi-1985
+    date_effet: "1985-12-01"
+    nature: >
+      National Social Security Fund Act 1985 (Act 8 de 1985, futur Cap. 222), qui abroge le Social
+      Security Act 1967 (Act 21) et le Social Security Amendment Decree n° 33 de 1972 : cotisation
+      portée à 15 % du salaire (10 % employeur, 5 % salarié), contre 10 % partagés à parts égales
+      sous le Fonds de 1967. Taux et date de commencement d'après des sources secondaires (pages
+      historiques de la NSSF) ; le texte de 1985 n'a pas été lu.
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: "NSSF Uganda, « 40 Years of National Social Security Fund (1985–2025) »"
+        article: "1985 : « Contribution rate revised to 15% (10% employer, 5% employee) » (source secondaire)"
+        url: https://www.nssfug.org/savings-digest/40-years-of-national-social-security-fund-1985-2025/
+      - titre: "NSSF Uganda, « A history of Social Security in Uganda »"
+        article: "Social Security Act 1967 ; Decree n° 33 de 1972 ; projet de loi NSSF du 22/11/1984 (source secondaire)"
+        url: https://www.nssfug.org/savings-digest/a-history-of-social-security-in-uganda/
+
   - id: act-2022
     date_effet: "2022-01-07"
     nature: >
@@ -51,12 +70,12 @@ parametres:
     libelle: Cotisation standard au NSSF (totale)
     champ: total des salaires du mois, salariés éligibles
     unite: "%"
-    valeurs: {"2022-01-07": 0.15}
+    valeurs: {"1985-12-01": 0.15, "2022-01-07": 0.15}
   - id: taux_part_salariale
     libelle: Part salariale de la cotisation standard
     champ: retenue sur le salaire du mois (comprise dans les 15 %)
     unite: "%"
-    valeurs: {"2022-01-07": 0.05}
+    valeurs: {"1985-12-01": 0.05, "2022-01-07": 0.05}
   - id: taux_cotisation_speciale
     libelle: Cotisation spéciale (salariés non éligibles)
     champ: total des salaires du mois, à la charge de l'employeur
