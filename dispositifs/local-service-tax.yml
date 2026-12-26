@@ -1,0 +1,78 @@
+# Dispositif « Local Service Tax » (Ouganda) : impôt local annuel, forfaitaire par tranche de revenu
+# mensuel, levé par les conseils de district ou urbains sur les personnes en emploi rémunéré, les
+# professions libérales, artisans, commerçants et agriculteurs commerciaux ; retenu par l'employeur
+# pour les salariés, en quatre fractions égales dans les quatre premiers mois de l'exercice (juillet–
+# octobre). Seul le volet « salariés » est saisi ici (Fifth Schedule, Part II, para. 3).
+# RÈGLE : aucune valeur sans lecture directe d'un texte ouvert ; source secondaire marquée comme telle.
+# Statuts (ppg_core.dispositif) : verifie | annonce | a_reconstituer.
+# Numérotation : Local Governments Act, ex-Cap. 243, devenu Cap. 138 dans la 7e édition révisée
+# (2023) d'après ULII (extrait de recherche ; ULII bloqué, non consulté) ; l'état consolidé de 2023
+# n'a pas été lu.
+# Série : barème créé par le Local Governments (Amendment) (No. 2) Act 2008 (effet 7/07/2008) ; les
+# Local Governments (Amendment) Acts lus depuis (2010, 2013, 2015, 2020) n'y touchent pas. Acts
+# 2016–2017 (projets sur le Bill Tracker) non vus.
+# Articulation avec l'impôt sur le revenu : la LST payée par un individu est déductible du revenu
+# imposable (Income Tax Act, Cap. 338, s. 22(1)(d), p. 11610). La loi de 2008 définit pourtant la
+# base de la LST, « take-home salary », comme le salaire brut APRÈS déduction du PAYE (para. 3(2)) :
+# les deux bases se renvoient l'une à l'autre. La KCCA (guide de février 2017, source administrative)
+# écrit « “take-home salary” means gross » et calcule la LST sur le brut, puis le PAYE sur le brut
+# diminué de la LST. Écart texte/pratique à noter dans le guide et à trancher pour le modèle.
+
+id: local-service-tax
+titre: Local Service Tax (salaried employees)
+etapes:
+  - id: act-2008-no2
+    date_effet: "2008-07-07"
+    nature: >
+      Local Governments (Amendment) (No. 2) Act 2008 (Act 8 de 2008 ; assentiment 24/06/2008,
+      commencement 7/07/2008, Acts Supplement n° 5 à la Gazette n° 35 du 7/07/2008), s. 1 (s. 80(1a)
+      du Local Governments Act : LST levée par les collectivités locales) et s. 2 (Fifth Schedule,
+      Part II). Para. 3 : LST annuelle des salariés selon le revenu mensuel (« take-home salary »,
+      défini au para. 3(2) comme le salaire brut après PAYE) : de 100 000 à 200 000 Sh — 5 000 ;
+      200 000–300 000 — 10 000 ; 300 000–400 000 — 20 000 ; 400 000–500 000 — 30 000 ;
+      500 000–600 000 — 40 000 ; 600 000–700 000 — 60 000 ; 700 000–800 000 — 70 000 ;
+      800 000–900 000 — 80 000 ; 900 000–1 000 000 — 90 000 ; au-delà de 1 000 000 — 100 000 ;
+      100 000 Sh ou moins : rien (aucune ligne). Para. 2(2)–(3) : exonération des soldats (UPDF),
+      policiers, agents pénitentiaires, forces de défense locales, membres des missions
+      diplomatiques, chômeurs, paysans, activités de subsistance, etc. Para. 9 : paiement en quatre
+      fractions égales dans les quatre premiers mois de l'exercice, collecte par l'employeur,
+      versement à la collectivité de résidence. Bornes : « exceeding … but not exceeding … »
+      (borne inférieure exclue, supérieure incluse).
+    controle: >
+      Barème non progressif à l'intérieur des tranches (forfaits) : saut de 20 000 Sh entre les
+      tranches 5 et 6 (40 000 → 60 000), de 10 000 ailleurs à partir de la tranche 3. Identique au
+      tableau du guide de la KCCA (février 2017) : cohérent.
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Local Governments (Amendment) (No. 2) Act, 2008 (Act 8 of 2008)"
+        article: "s. 1 (s. 80(1a)–(1d)) ; s. 2 (Fifth Schedule, Part II, para. 2, 3 et 9)"
+        jo: "Acts Supplement n° 5 à la Uganda Gazette n° 35, vol. CI, 7 juillet 2008"
+        url: https://faolex.fao.org/docs/pdf/uga151713.pdf
+        lecture: "copie FAOLEX de l'Acts Supplement imprimé par l'UPPC (12 p.), couche texte"
+      - titre: "Income Tax Act, Cap. 338 (Revised Edition 2023)"
+        article: "s. 22(1)(d) (déduction de la LST payée par un individu)"
+        url: https://legalreports.ug/wp-content/uploads/2026/10/Income-Tax-Act-Cap-338.pdf
+      - titre: "KCCA, Local Service Tax (LST) (Assessment & Payment), février 2017"
+        article: "tableaux 1 et 2 (source administrative secondaire)"
+        url: https://www.kcca.go.ug/uDocs/Local_Service_Tax_FAQs.pdf
+
+parametres:
+  - id: lst_salaries
+    type: ensemble
+    libelle: Local Service Tax annuelle des salariés, par tranche de revenu mensuel
+    champ: revenu mensuel (« take-home salary ») ; montant annuel en shillings, payé en quatre fractions
+    unite: UGX
+    libelles:
+      t01: "plus de 100 000 à 200 000"
+      t02: "plus de 200 000 à 300 000"
+      t03: "plus de 300 000 à 400 000"
+      t04: "plus de 400 000 à 500 000"
+      t05: "plus de 500 000 à 600 000"
+      t06: "plus de 600 000 à 700 000"
+      t07: "plus de 700 000 à 800 000"
+      t08: "plus de 800 000 à 900 000"
+      t09: "plus de 900 000 à 1 000 000"
+      t10: "plus de 1 000 000"
+    valeurs:
+      "2008-07-07": {t01: 5000, t02: 10000, t03: 20000, t04: 30000, t05: 40000, t06: 60000, t07: 70000, t08: 80000, t09: 90000, t10: 100000}
