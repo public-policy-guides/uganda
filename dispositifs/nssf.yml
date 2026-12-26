@@ -11,7 +11,9 @@
 # salarié) et une cotisation spéciale de 10 % ; contre 10 % (5 + 5) sous le Social Security Act 1967
 # (NSSF, source secondaire). Étape `loi-1985` en `verifie` (Cap. 222 lu le 26/12/2026, via Wayback).
 # Recoupement avec un rapport de modèle tiers (non citable) : docs/notes/comparaison-sources-secondaires.md.
-# Point à instruire : la cotisation salariale est-elle déductible de l'impôt sur le revenu ?
+# Cotisation salariale non déductible de l'impôt sur le revenu : confirmé par l'URA, « Ask URA Commissioner
+# General 12 » (1/04/2026), Q. 7 (PAYE sur le brut de 600 000, NSSF de 5 % déduite ensuite) — copie Wayback
+# lue le 26/12/2026 (SHA256 cca9070a282fd8ab5aa6f11fd401be4c212ebe45fe25879706b798b2dde6dfa1).
 # L'Income Tax Act, Cap. 338, s. 22(3)(h) refuse toute déduction pour
 # « a contribution … made to a retirement fund by the employee », et la NSSF est un « provident
 # fund » au sens de la définition de « retirement fund » (s. 2). Voir dispositifs/income-tax.yml.

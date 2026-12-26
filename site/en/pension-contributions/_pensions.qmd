@@ -57,7 +57,9 @@ s. 1 and 4] and opened voluntary contributions and midterm access to savings; it
 
 The employee's contribution is not deductible from chargeable income. The Income Tax Act denies any
 deduction for "a contribution … made to a retirement fund by the employee" [@ug-ita-cap338,
-s. 22(3)(h)], and a provident fund is a retirement fund [@ug-ita-cap338, s. 2]. The rule in this form
+s. 22(3)(h)], and a provident fund is a retirement fund [@ug-ita-cap338, s. 2]. The Uganda Revenue
+Authority applies it in the same way: on a gross salary of 600,000 shillings, it computes the tax on the
+gross amount and deducts the 5% contribution only afterwards [@ug-ura-askcg-12, Q. 7]. The rule in this form
 dates from the Income Tax (Amendment) Act 2005, effective 1 July 2004 [@ug-ita-amend-2005, s. 3]. Before,
 the Act of 1997 denied the deduction of any contribution to a retirement fund, whether made for the
 benefit of the person paying it or of any other person, the employer's included [@ug-ita-cap340,

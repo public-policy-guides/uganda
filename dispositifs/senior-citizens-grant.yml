@@ -17,12 +17,15 @@ titre: Senior Citizens' Grant (SAGE)
 etapes:
   - id: pilote-2010
     periode: "pilote (districts pilotes, 15 en 2020) — 30 juin 2019 pour la règle d'âge générale"
-    date_effet: "non établie (lancement du pilote vers 2010 : non vérifié)"
+    date_effet: "2011-09 (premiers paiements septembre-octobre 2011, Bululu, Kaberamaido ; Conseil des ministres juin 2010 ; programme ESP)"
     nature: >
       Phase pilote : citoyens de plus de 65 ans, 60 ans dans la région de Karamoja (pauvreté et
       insécurité plus fortes) ; transfert de 25 000 Sh par mois (« 2013 value »), versé tous les
-      deux mois (50 000 Sh). Couverture : 61 districts avant 2019/20 d'après le programme ESP
-      (extrait de recherche, page non lue : site socialprotection.go.ug en erreur 500).
+      deux mois (50 000 Sh). Chronologie ESP (page « key dates », lue via Wayback le 26/12) : Conseil
+      des ministres juin 2010 (ESP et SCG pilote), premiers paiements septembre-octobre 2011
+      (Kaberamaido, Kyenjojo, Kiboga ; le premier à Bululu), lancement national des paiements
+      octobre 2011, 47 districts en juillet 2017. « 61 districts » (page d'accueil ESP) non concordant
+      avec 47 : non tranché.
     portee: rupture
     rupture: true
     statut: a_reconstituer
@@ -37,6 +40,9 @@ etapes:
         url: https://socialprotection.go.ug/wp-content/uploads/2018/07/Disability-response-in-the-Senior-Citizens-Grant-1.pdf
         fichier: sources/tiers/esp-disability-response-scg-2018.pdf
         note: document du programme Expanding Social Protection (MGLSD)
+      - titre: "ESP (MGLSD), page « ESP key dates » (copie Wayback 2024 ; site en erreur)"
+        url: "https://web.archive.org/web/2024id_/https://socialprotection.go.ug/eps-key-dates/"
+        note: "lue le 26/12/2026 (SHA256 de la copie HTML 4e560d77222694526ea81e6eb74149bb74e964572ad65c1eafbed90510df3e3c)"
 
   - id: extension-2019
     periode: "exercice 2019/20 (décision de novembre 2018) — en vigueur"
@@ -47,6 +53,9 @@ etapes:
       extrait de recherche). Le discours du budget 2020/21 (§ 37, ii) : « Roll out the Social
       Assistance Grant for the Elderly (SAGE) nationwide to persons aged 80 years and above,
       including the elderly aged 65 years and above in the piloted 15 districts », 107 Md Sh.
+      Page ESP « key dates » (lue le 26/12) : « November 2018: Government approves National roll out
+      of the Senior Citizens Grant in to all the country's 135 districts » ; MoU avec 74 nouveaux
+      districts en septembre 2019.
       Montant inchangé à 25 000 Sh par mois : déclaration de la ministre d'État (personnes âgées)
       au Parlement le 30/09/2026 (« a monthly cash grant of Shs25,000 per person »), qui chiffre
       2025/26 à 99,64 Md Sh pour 318 649 bénéficiaires.

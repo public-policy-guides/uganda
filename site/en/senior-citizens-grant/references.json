@@ -4,7 +4,15 @@
     "type": "speech",
     "title": "Budget Speech, Fiscal Year 2020/21",
     "publisher": "Ministry of Finance, Planning and Economic Development",
-    "issued": {"date-parts": [[2020, 6, 11]]},
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          6,
+          11
+        ]
+      ]
+    },
     "URL": "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/National%20Budget%20Speech%20FY%202020-21.pdf",
     "note": "Delivered by Matia Kasaija at the 2nd Meeting of the 5th Session of the 10th Parliament. Para. 37(ii) (p. 15): nationwide roll-out of the grant to persons aged 80 and above, 65 and above in the 15 pilot districts; Shs 107 billion."
   },
@@ -13,7 +21,15 @@
     "type": "speech",
     "title": "Budget Speech, Financial Year 2026/27",
     "publisher": "Ministry of Finance, Planning and Economic Development",
-    "issued": {"date-parts": [[2026, 6, 11]]},
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          11
+        ]
+      ]
+    },
     "URL": "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Budget%20Speech%20FY%202026-27.pdf",
     "note": "Para. 115(i): SAGE has cumulatively reached 489,673 beneficiaries with a total of Shs 836.1 billion."
   },
@@ -21,9 +37,21 @@
     "id": "ug-parliament-sage-2026",
     "type": "article",
     "title": "Social Assistance Grants for Empowerment (SAGE) expansion stalls over Shs252 billion funding gap",
-    "author": [{"literal": "Parliament of the Republic of Uganda"}],
+    "author": [
+      {
+        "literal": "Parliament of the Republic of Uganda"
+      }
+    ],
     "publisher": "APO Group (Africa Newsroom)",
-    "issued": {"date-parts": [[2026, 9, 30]]},
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          30
+        ]
+      ]
+    },
     "URL": "https://www.africa-newsroom.com/press/uganda-social-assistance-grants-for-empowerment-sage-expansion-stalls-over-shs252-billion-funding-gap?lang=en",
     "note": "Press release of Parliament reporting the statement of the Minister of State for Gender (Older Persons) in plenary on 30 September 2026; distributed by APO Group (the Parliament's site was unreachable). Cabinet approval of a progressive reduction of the age from 80 to 65, unfunded in 2026/27 (Shs 252 billion); grant of Shs 25,000 a month; proposed increase to Shs 35,000; 2025/26 payments."
   },
@@ -31,10 +59,21 @@
     "id": "ug-unicef-scg-2017",
     "type": "report",
     "title": "Investing in Social Protection in Uganda: The case for the expansion of the Senior Citizens' Grant",
-    "author": [{"literal": "UNICEF Uganda"}],
+    "author": [
+      {
+        "literal": "UNICEF Uganda"
+      }
+    ],
     "publisher": "UNICEF Uganda",
     "genre": "Policy Brief No. 3",
-    "issued": {"date-parts": [[2017, 1]]},
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          1
+        ]
+      ]
+    },
     "URL": "https://www.unicef.org/uganda/media/1726/file/The%20case%20for%20the%20senior%20citizens%20grant.pdf",
     "note": "Document of a partner agency of the programme, not an official text. P. 2 (implementation since 2010, pilot in 14 of 112 districts, Yumbe in 2014, roll-out decision of August 2015, citing a newsletter of the Expanding Social Protection programme); p. 3 (eligibility above 65, above 60 in Karamoja; Shs 25,000 a month, 2013 value)."
   },
@@ -42,10 +81,34 @@
     "id": "ug-esp-scg-2018",
     "type": "report",
     "title": "Uganda's Senior Citizens Grant: disability response",
-    "author": [{"literal": "Expanding Social Protection Programme, Ministry of Gender, Labour and Social Development"}],
+    "author": [
+      {
+        "literal": "Expanding Social Protection Programme, Ministry of Gender, Labour and Social Development"
+      }
+    ],
     "publisher": "Ministry of Gender, Labour and Social Development",
-    "issued": {"date-parts": [[2018, 7]]},
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          7
+        ]
+      ]
+    },
     "URL": "https://socialprotection.go.ug/wp-content/uploads/2018/07/Disability-response-in-the-Senior-Citizens-Grant-1.pdf",
     "note": "Programme brief. P. 2: programme started in 2010 with UK Aid and Irish Aid; Shs 25,000 a month paid every two months (Shs 50,000); just over 153,000 beneficiaries in 47 districts by June 2018."
+  },
+  {
+    "id": "ug-esp-key-dates",
+    "type": "webpage",
+    "title": "ESP key dates",
+    "author": [
+      {
+        "literal": "Expanding Social Protection Programme, Ministry of Gender, Labour and Social Development"
+      }
+    ],
+    "publisher": "Ministry of Gender, Labour and Social Development",
+    "URL": "https://web.archive.org/web/2024id_/https://socialprotection.go.ug/eps-key-dates/",
+    "note": "Programme chronology (archived copy; live site in error): June 2010 Cabinet approval of ESP including the pilot SCG; September–October 2011 first payments (Bululu, Kaberamaido); October 2011 national launch of payments; July 2017, 47 districts; November 2018 approval of national roll-out to 135 districts; September 2019 MoUs with 74 new districts."
   }
 ]

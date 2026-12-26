@@ -157,5 +157,27 @@
     },
     "URL": "https://www.galaxyfm.co.ug/2026/12/10/public-servants-to-surrender-5-of-salaries-as-government-rolls-out-new-pension-scheme/",
     "note": "Press report of the Ministry of Public Service timetable."
+  },
+  {
+    "id": "ug-ura-askcg-12",
+    "type": "webpage",
+    "title": "Ask URA Commissioner General 12",
+    "author": [
+      {
+        "literal": "Uganda Revenue Authority"
+      }
+    ],
+    "publisher": "Uganda Revenue Authority",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          1
+        ]
+      ]
+    },
+    "URL": "https://web.archive.org/web/2026id_/https://ura.go.ug/en/ask-ura-commissioner-general-12/",
+    "note": "Question 7, Treatment of NSSF contributions in PAYE: PAYE on the gross salary (600,000: 25,000 + 30% × 190,000 = 82,000), the 5% NSSF contribution deducted afterwards. Answers of the Authority to readers, not a practice note. Archived copy (ura.go.ug unreachable)."
   }
 ]

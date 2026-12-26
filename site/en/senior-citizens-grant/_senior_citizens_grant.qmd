@@ -32,7 +32,7 @@ approved or pending, and had not taken effect on 30 September 2026.
 
 | Step | Date of effect | Age of eligibility | Monthly amount (shillings) | Districts covered | Status of the source |
 |---|---|---|---|---|---|
-| Pilot | about 2010, not established | above 65; above 60 in Karamoja | 25,000 | 14, then 15 | programme and partner documents |
+| Pilot | first payments September–October 2011 | above 65; above 60 in Karamoja | 25,000 | 14, then 15 | programme and partner documents |
 | National roll-out | financial year 2019/20, announced | 80 and above; 65 and above in the 15 pilot districts | 25,000 | all | budget speech, ministerial statement |
 | Approved reform | not in force on 30 Sep 2026 | from 80 down to 65, progressively | 35,000, announced | all | ministerial statement |
 
@@ -65,8 +65,11 @@ programme in 2010, with support from UK Aid and Irish Aid, to build a national s
 "since 2010" as part of the SAGE programme, "a pilot originally implemented in 14 out of 112 districts"
 [@ug-unicef-scg-2017, p. 2]; the district of Yumbe was added in 2014 [@ug-unicef-scg-2017, p. 2,
 n. 8], which gives the 15 pilot districts that the Budget Speech of 2020 refers to
-[@ug-budget-speech-2020, para. 37(ii)]. The date of the first payments is not established in the
-documents read: 2010 is the start of the programme, not a dated decision on the grant.
+[@ug-budget-speech-2020, para. 37(ii)]. The programme dates the steps itself: Cabinet approved the
+programme, "including the pilot Senior Citizens Grant", in June 2010; the first payments were launched in
+September–October 2011 in Kaberamaido, Kyenjojo and Kiboga, the very first in Bululu sub-county of
+Kaberamaido district; the Vice President performed the national launch of payments in October 2011
+[@ug-esp-key-dates]. The Cabinet decision of 2010 itself was not read.
 
 The grant is an [unconditional cash transfer](#g-unconditional-cash-transfer): it is paid without any
 condition on the use of the money or on the behaviour of the beneficiary [@ug-unicef-scg-2017, p. 2].
@@ -83,7 +86,8 @@ new districts, only the 100 oldest persons of each sub-county would be registere
 years, and a gradual increase in enrolment would lead to full coverage of everyone over 65 within ten
 years [@ug-unicef-scg-2017, p. 2]. These figures are reported by UNICEF from a newsletter of the
 programme; the Cabinet decision itself was not read. By June 2018, the programme reports just over
-153,000 beneficiaries in 47 districts [@ug-esp-scg-2018, p. 2].
+153,000 beneficiaries in 47 districts [@ug-esp-scg-2018, p. 2], the last districts of that extension
+having received their first payment in July 2017 [@ug-esp-key-dates].
 
 ## The national roll-out from 2019/20 {#sec-scg-rollout}
 
@@ -98,9 +102,11 @@ with an allocation of 107 billion shillings [@ug-budget-speech-2020, para. 37(ii
 the programme "Social Assistance Grant for the Elderly"; later documents keep the name "Social
 Assistance Grant for Empowerment" [@ug-budget-speech-2026, para. 115(i)].
 
-The national roll-out is dated to the financial year 2019/20, which began on 1 July 2019; this date,
-and the decision of November 2018 that would have ordered it, come from the programme's own account and
-are not verified in a document read. The Budget Speech of June 2020 is the first official text read
+The national roll-out is dated to the financial year 2019/20, which began on 1 July 2019. According to
+the programme, "Government approves National roll out of the Senior Citizens Grant in to all the
+country's 135 districts" in November 2018, and memoranda of understanding were signed with the 74 new
+district local governments in September 2019 [@ug-esp-key-dates]; the Cabinet decision itself, and its
+exact date, were not read. The Budget Speech of June 2020 is the first official text read
 that states the rule. Since then, the age of eligibility is 80 in all districts, while persons aged 65
 and over in the 15 pilot districts keep their entitlement [@ug-budget-speech-2020, para. 37(ii)].
 
@@ -127,8 +133,8 @@ eligibility age from 80 to 65 years", but that "the expansion cannot take effect
 funding", which the 2026/27 budget did not provide; the funding gap is 252 billion shillings
 [@ug-parliament-sage-2026]. She listed, among the measures before an inter-ministerial committee on
 the welfare of older persons, the "implementation of the increase in the monthly grant from Shs25,000
-to Shs35,000" [@ug-parliament-sage-2026]. The date of the Cabinet decision is not established, and
-the statement does not say whether the rise of the amount was approved together with the lowering of
+to Shs35,000" [@ug-parliament-sage-2026]. The date of the Cabinet decision is not established in an official document, and the statement to
+Parliament does not say whether the rise of the amount was approved together with the lowering of
 the age.
 
 On 30 September 2026, neither measure was in force: the age of eligibility remained 80 and the amount
