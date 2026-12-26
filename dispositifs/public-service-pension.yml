@@ -1,0 +1,119 @@
+# Dispositif « pension de la fonction publique », Ouganda : régime non contributif du Pensions Act
+# (Cap. 286, éd. révisée 2000 ; Cap. 89 dans l'éd. révisée 2023), payé par le Fonds consolidé, puis
+# régime contributif du Public Service Pension Fund (PSPF) Act, 2025.
+# RÈGLE : aucune valeur sans lecture directe d'un texte ouvert ; source secondaire marquée comme telle.
+# Statuts (ppg_core.dispositif) : verifie (texte primaire lu) | annonce | a_reconstituer.
+# Champ : agents publics titulaires d'un emploi ouvrant droit à pension (« pensionable office »).
+# Les autres salariés relèvent du NSSF (dispositifs/nssf.yml).
+# Fiscalité : la pension est un revenu exonéré d'IR (ITA Cap. 338, s. 21(1)(m)) ; sous le PSPF Act,
+# cotisations, rendements et prestations sont exonérés (s. 62), à la différence de la cotisation
+# salariale NSSF, non déductible (ITA s. 22(3)(h)).
+
+id: public-service-pension
+titre: Pension de la fonction publique (Pensions Act, puis Public Service Pension Fund)
+etapes:
+  - id: cap286-2000
+    periode: "édition révisée du 31/12/2000 — remplacement par le PSPF Act 2025"
+    date_effet: "texte consolidé au 31/12/2000 (Act d'origine en vigueur le 1/01/1946)"
+    nature: >
+      Régime à prestations définies, non contributif, financé par le Fonds consolidé. Droit à
+      pension après dix ans de service civil (Premier annexe, règl. 4) ; pension annuelle de 1/500
+      des émoluments ouvrant droit à pension par mois complet de service (règl. 4), sur la base des
+      émoluments annuels complets perçus juste avant le départ (règl. 23) ; plafond de 87 % des
+      émoluments les plus élevés (s. 13(1)). Départ avec pension possible dès 45 ans après dix ans
+      de service continu (s. 10(2)) ; retraite obligatoire à 60 ans (s. 12(1)). Option de
+      commutation : pension réduite à au moins deux tiers, plus une indemnité (gratuity) égale à
+      quinze fois la réduction annuelle (règl. 30(1)). Indemnité au décès en service (s. 19) ;
+      pensions aux ayants droit en cas de décès imputable au service (s. 20). Texte lu dans la consolidation ULII/Laws.Africa de l'édition révisée 2000 (état au
+      28/06/2018).
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Pensions Act, Cap. 286 (édition révisée 2000), consolidation ULII au 28/06/2018"
+        article: "s. 10(2), 12(1), 13(1) ; Premier annexe, règl. 4, 23, 30"
+        url: "https://ulii.org/akn/ug/act/ord/1951/13/eng@2018-06-28"
+        fichier: sources/tiers/ulii-pensions-act-cap286-2018.pdf
+
+  - id: si-2018-33
+    periode: "28 juin 2018 — remplacement par le PSPF Act 2025"
+    date_effet: "2018-06-28"
+    nature: >
+      Pensions Act (Amendment of First Schedule) Instrument, 2018 (S.I. 33 of 2018) : insère les
+      règl. 4A et 4B — revalorisation périodique des pensions selon le taux d'inflation annuel publié
+      par l'UBOS à la fin de l'exercice précédent. Texte de l'instrument lu dans sa consolidation
+      (règlements insérés, avec renvoi « section 2 of Statutory Instrument 33 of 2018 »).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Pensions Act, Cap. 286, consolidation ULII au 28/06/2018"
+        article: "Premier annexe, règl. 4A, 4B"
+        url: "https://ulii.org/akn/ug/act/si/2018/33/eng@2018-06-28"
+        fichier: sources/tiers/ulii-pensions-act-cap286-2018.pdf
+
+  - id: pspf-act-2025
+    periode: "Fonds en activité le 1/07/2026 ; cotisations à partir du 1/07/2027 (annoncé)"
+    date_effet: "entrée en vigueur par S.I. du ministre (s. 1), non lu ; cotisations annoncées au 2027-07-01"
+    nature: >
+      Public Service Pension Fund Act, 2025 (projet adopté le 25/02/2025 ; numéro de l'Act et date
+      d'assentiment non établis : la copie du ministère laisse les dates en blanc). Crée un régime
+      contributif géré par un fonds autonome. Cotisations sur le salaire de base : 5 % retenus sur
+      le salarié, 10 % versés par l'employeur public (s. 27(3)-(4)), remises avant le 15 du mois
+      suivant (s. 27(2)). Adhésion obligatoire des agents à plus de cinq ans de l'âge de retraite
+      obligatoire (s. 24(2)(a)) ; option pour ceux de 55 ans ou plus (s. 69(2)) ; droits passés
+      convertis en « retirement bond » (s. 51, 70(3)(b)). Pension après dix ans de service (s. 34),
+      à l'âge de retraite obligatoire, après vingt ans de service continu ou dès 45 ans (s. 36(1)) ;
+      formule : durée de service × dernier salaire de base annuel × 1/600 (s. 40) ; pension
+      minimale d'un quart du dernier émolument (s. 36(3)) ; commutation d'un tiers de la pension
+      sur quinze ans, pension mensuelle réduite aux deux tiers (s. 42) ; revalorisation déclarée par
+      le conseil selon les résultats du fonds et l'inflation, sans baisse (s. 41). Exonération d'IR
+      des cotisations, rendements et prestations (s. 62). Abroge le Pensions Act, Cap. 89 (s. 68) ;
+      le régime non contributif cesse d'accueillir de nouveaux membres dans les douze mois (s. 69(1)).
+      Calendrier (sources secondaires) : conseil nommé vers mai 2026, fonds en activité le 1/07/2026,
+      collecte des cotisations au 1/07/2027 (ministère de la Fonction publique, rapporté par Galaxy
+      FM le 10/12/2026 et Insight Post le 2/07/2026).
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Public Service Pension Fund Act, 2025"
+        article: "s. 1, 24, 27, 34, 36, 40-42, 62, 68-70"
+        url: "https://www.publicservice.go.ug/download/the-public-service-pension-fund-act-2025/"
+        fichier: sources/tiers/mops-pspf-act-2025.pdf
+      - titre: "Galaxy FM, « Public servants to surrender 5% of salaries as government rolls out new pension scheme » (10/12/2026)"
+        url: https://www.galaxyfm.co.ug/2026/12/10/public-servants-to-surrender-5-of-salaries-as-government-rolls-out-new-pension-scheme/
+        note: source secondaire (presse) ; calendrier de mise en œuvre ; non conservée
+      - titre: "URBRA, « Uganda ushers in a new era for public service pensions » (11/11/2025)"
+        url: https://urbra.go.ug/2025/11/11/uganda-ushers-in-a-new-era-for-public-service-pensions/
+        note: régulateur ; confirme la renumérotation en Cap. 89 ; non conservée
+
+parametres:
+  - id: fraction_pension_mensuelle
+    libelle: Fraction de pension par mois complet de service (régime Pensions Act)
+    champ: émoluments annuels ouvrant droit à pension avant le départ
+    unite: fraction
+    valeurs: {"2000-12-31": 0.002}
+  - id: duree_minimale_service
+    libelle: Durée minimale de service ouvrant droit à pension
+    champ: service civil continu ou cumulé
+    unite: ans
+    valeurs: {"2000-12-31": 10}
+  - id: age_retraite_obligatoire
+    libelle: Âge de retraite obligatoire
+    champ: agents publics (hors juges)
+    unite: ans
+    valeurs: {"2000-12-31": 60}
+  - id: plafond_pension
+    libelle: Plafond de la pension (régime Pensions Act)
+    champ: plus hauts émoluments ouvrant droit à pension
+    unite: "%"
+    valeurs: {"2000-12-31": 0.87}
+  - id: taux_cotisation_salariale_pspf
+    libelle: Cotisation salariale au PSPF
+    champ: salaire de base mensuel des membres du régime
+    unite: "%"
+    # 0 avant la collecte annoncée au 1/07/2027 (date d'entrée en vigueur par S.I. non lue).
+    valeurs: {"2000-12-31": 0.0, "2027-07-01": 0.05}
+  - id: taux_cotisation_employeur_pspf
+    libelle: Cotisation employeur au PSPF
+    champ: salaire de base mensuel des membres du régime
+    unite: "%"
+    valeurs: {"2000-12-31": 0.0, "2027-07-01": 0.10}
