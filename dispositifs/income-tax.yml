@@ -71,17 +71,25 @@ etapes:
   - id: acts-2025
     date_effet: "2025-07-01"
     nature: >
-      Income Tax (Amendment) Acts 2025, n° 1 et n° 2 (sanctionnés le 30/06/2025, effet 1/07/2025) :
-      barème inchangé. Le projet n° 2 (Bills Supplement n° 5 du 25/03/2025, lu) ne touche que la
-      Schedule 2 ; la loi n° 1 (exonération de trois ans des entreprises nouvelles de citoyens) n'a
-      pas été lue. UGAMOD v3.0 indique « From 1 July 2025, the PIT schedule is unchanged » (source
+      Income Tax (Amendment) Act 2025 (Act 13 ; assentiment 30/06/2025, effet 1/07/2025, Acts
+      Supplement n° 9 à la Gazette n° 54 du 4/07/2025) : modifie les ss. 21 (Bujagali jusqu'au
+      30/06/2026 ; exonération de trois ans des entreprises nouvelles de citoyens), 76, 86 et la
+      Schedule 2 (AIEA) ; ne touche pas la Schedule 4 : barème inchangé. Il reprend, amendé, le
+      projet n° 2 (Bills Supplement n° 5 du 25/03/2025 : s. 21, Schedule 2). Le Bill Tracker ne
+      donne pas d'autre loi de l'année ; EY parle de deux Acts 2025 : l'existence d'une seconde loi
+      n'est pas établie, mais aucun des deux projets ne touchait la Schedule 4. UGAMOD v3.0 indique « From 1 July 2025, the PIT schedule is unchanged » (source
       secondaire) ; le discours du budget 2026/27 confirme un seuil PAYE de 235 000 UGX/mois jusqu'en
       2026.
     rupture: false
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: "Income Tax (Amendment) Act, 2025 (Act 13)"
+        article: "s. 1 (commencement) ; ss. 2–5 (ss. 21, 76, 86, Schedule 2)"
+        jo: "Acts Supplement n° 9 à la Uganda Gazette n° 54, vol. CXVIII, 4 juillet 2025"
+        url: "https://bills.parliament.ug/attachments/The%20Income%20Tax%20(Amendment)%20Act,%202025.pdf"
+        lecture: "Acts Supplement imprimé par l'UPPC (4 p.), couche texte"
       - titre: "Income Tax (Amendment) (No. 2) Bill, 2025"
-        article: "Bills Supplement n° 5, 25 mars 2025 ; cl. 5 (Schedule 2)"
+        article: "Bills Supplement n° 5, 25 mars 2025 ; cl. 2 (s. 21), cl. 5 (Schedule 2)"
         url: "https://bills.parliament.ug/uploads/5439Income_Tax_(Amendment)(No.2)Bill,2025.pdf"
       - titre: "UNU-WIDER, SOUTHMOD Country Report Uganda, UGAMOD v3.0, 2018–2025 (mai 2026)"
         article: "§ 2.6.1, tableau 2.4 (source secondaire)"
