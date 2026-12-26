@@ -165,9 +165,10 @@ stoves assembled in Uganda [@ug-vat-amend-2024, s. 1 and 7].
 The Bill of 2025 proposed to exempt biomass pellets and solar lanterns, to charge the supply of
 aircraft at zero, and to add United Nations agencies to the listed institutions [@ug-vat-bill-2025,
 cl. 1-5]. The consolidation as at 1 July 2025 carries the zero rate for aircraft as an insertion of
-2025 [@ug-vat-cap344, Schedule 4, para. 1(j)], which attests that this measure was enacted. The Act of
-2025 as assented has not been read: whether the other measures of the Bill were enacted in the same
-terms is not established.
+2025 [@ug-vat-cap344, Schedule 4, para. 1(j)], which attests that this measure was enacted. The
+Value Added Tax (Amendment) Act 2025 as assented has not been read. What is described here is therefore the **Bill**, not the law: the
+Act as passed by Parliament may differ from it, and whether the other measures of the Bill were
+enacted in the same terms is not established.
 <!-- RECHERCHE vat-act-2025 : Value Added Tax (Amendment) Act 2025 sanctionné (voir docs/notes/backlog.md) -->
 
 ## The registration threshold, 1996–2026 {#sec-vat-threshold}
