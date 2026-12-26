@@ -17,8 +17,9 @@ site:
   bibliography:
   - references.json
   - ../references.json
-  objet: Uganda's income tax on employment income (PAYE) since 1997 and its pension contributions (National Social Security
-    Fund since 1985, Public Service Pension Fund from 2025), each value dated and tied to the Act that set it.
+  objet: Uganda's value added tax since 1996, its income tax on employment income (PAYE) since 1997, its pension
+    contributions (National Social Security Fund since 1985, Public Service Pension Fund from 2025) and its Senior
+    Citizens' Grant, each value dated and tied to the text that set it.
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
   volume_mono_chapitre: entree
@@ -29,9 +30,24 @@ site:
     menu: true
   verification: true
 parties:
+- titre: III. Generation and allocation of primary income
+  compte: revenus_primaires
+  resume: Taxes on products, levied on sales and imports of goods and services.
+  volumes:
+  - slug: vat
+    titre: Value added tax
+    resume: The VAT Act of 1996, its standard rate and its registration threshold, Act by Act.
+    chapitres:
+    - index.qmd
+    - _vat.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - topic: Income tax on employment income
+      volume: income-tax
 - titre: IV. Secondary distribution of income
   compte: distribution_secondaire
-  resume: Current taxes on income and social contributions paid by employees and employers.
+  resume: Current taxes on income, social contributions paid by employees and employers, and social benefits in cash.
   volumes:
   - slug: income-tax
     titre: Income tax on employment income (PAYE)
@@ -57,3 +73,17 @@ parties:
     adjacent_topics:
     - topic: Income tax on employment income
       volume: income-tax
+    - topic: Senior Citizens' Grant
+      volume: senior-citizens-grant
+  - slug: senior-citizens-grant
+    titre: Senior Citizens' Grant
+    resume: The monthly cash grant paid to older persons, from the pilot of the Expanding Social Protection programme
+      to the national roll-out and the reform approved in 2026.
+    chapitres:
+    - index.qmd
+    - _senior_citizens_grant.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - topic: Pension contributions
+      volume: pension-contributions

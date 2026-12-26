@@ -93,3 +93,18 @@ def test_cotisations_nssf_conformes_au_dispositif():
         ligne = (f"| {salaire:,} | {salaire * salarie:,.0f} | {salaire * (total - salarie):,.0f} "
                  f"| {salaire * total:,.0f} |")
         assert ligne in texte, ligne
+
+
+def test_tva_conforme_au_dispositif():
+    p = {x["id"]: x["valeurs"] for x in _yml("vat.yml")["parametres"]}
+    texte = _texte("vat", "_vat.qmd")
+    assert f"{p['taux_normal']['2005-07-01']:.0%}" in texte
+    for seuil in p["seuil_immatriculation"].values():
+        assert f"{seuil // 1_000_000:,}" in texte, seuil
+
+
+def test_scg_conforme_au_dispositif():
+    p = {x["id"]: x["valeurs"]["2019-07-01"] for x in _yml("senior-citizens-grant.yml")["parametres"]}
+    texte = _texte("senior-citizens-grant", "_senior_citizens_grant.qmd")
+    assert f"{p['montant_mensuel']:,} shillings" in texte
+    assert f"aged {p['age_eligibilite']} and above" in texte or f"{p['age_eligibilite']} and above" in texte

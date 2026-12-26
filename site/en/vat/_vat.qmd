@@ -1,0 +1,278 @@
+# Value added tax {#sec-vat}
+
+<!-- Un dispositif : la taxe sur la valeur ajoutée (taux normal, seuil d'immatriculation, taux zéro et
+exonérations, retenue par les personnes désignées). Chaque valeur est reliée à un texte et à un
+statut : voir dispositifs/vat.yml. -->
+
+This chapter follows the value added tax of Uganda from the Act of 1996 to the amendments of 2026: the
+standard rate, which the Minister fixes by order; the annual turnover above which a trader must
+register; the supplies that are charged at a rate of zero or left outside the tax; and the share of the
+tax that designated buyers withhold at source. Each value is tied to the text that set it and to its
+date of effect. Where the text in force has not been read, the value is qualified as such.
+
+## Overview {#sec-vat-overview}
+
+Value added tax is charged on three kinds of transaction: a taxable supply of goods or services made
+in Uganda by a taxable person, an import of goods other than an exempt import, and a supply of imported
+services. The tax on a supply is paid by the supplier, on an import by the importer, and on imported
+services by the person who receives them [@ug-vat-cap344, s. 5(1)]. The tax due on a transaction is
+the rate applied to its taxable value [@ug-vat-cap344, s. 24(1)]. A registered person who buys goods
+or services for the purposes of the business deducts the tax charged on them, the
+[input tax](#g-input-tax), from the tax collected on sales [@ug-vat-cap344, s. 28(1)]: the burden
+falls on the value added at each stage, and in the end on the final buyer.
+
+Three notions organise the scope of the tax. The rate of a [zero-rated supply](#g-zero-rated-supply)
+is zero: the supply remains taxable, so that the supplier, who collects no tax on it, still deducts
+the input tax borne on its costs [@ug-vat-cap344, s. 24(4); Schedule 4]. An
+[exempt supply](#g-exempt-supply) lies outside the tax: no tax is charged on it, and the input tax
+borne to make it is not credited [@ug-vat-cap344, s. 19(1) and 28(1); Schedule 3]. Finally, only a
+trader whose taxable sales exceed the [registration threshold](#g-registration-threshold), an annual
+amount written in the Act itself, must register and become a taxable person [@ug-vat-cap344, s. 6
+and 7(1)-(2)].
+
+The Act does not state the rate. It provides that the rate is the one the Minister specifies by
+statutory order, an order that lapses unless Parliament confirms it within three months
+[@ug-vat-cap349, s. 24(3) and 78(2); @ug-vat-cap344, s. 24(3) and 51(2)]. The rate in force has been
+18% since 1 July 2005 [@ug-vat-order-2005, para. 2-3]. The threshold, by contrast, is written in the
+Act, and moves only by an amending Act: 50 million shillings in the 2000 revised edition, 150 million
+from 1 July 2015, and 300 million from 1 July 2026 according to the Budget Speech, the Act itself not
+having been read (@tbl-vat-texts).
+
+| Text | In force from | What it changes | Standard rate | Annual registration threshold (shillings) |
+|---|---|---|---|---|
+| Value Added Tax Statute 1996, Cap. 349 (2000 revised edition) | [1 July 1996]{.insecable} | creates the tax | rate by ministerial order; 1996 rate not established | 50,000,000 (2000 edition; earlier amount not established) |
+| Value Added Tax (Rate of Tax) Order 2005, confirmed by the Order of 2006 | [1 July 2005]{.insecable} | rate | 18% | unchanged |
+| Value Added Tax (Amendment) Act 2014 | [1 July 2014]{.insecable} | narrows the exemptions | 18% | unchanged |
+| Value Added Tax (Amendment) Act 2015 | [1 July 2015]{.insecable} | threshold; mining and petroleum | 18% | 150,000,000 |
+| Value Added Tax (Amendment) Acts 2022, 2023 and 2024 | 1 July of each year | cash basis, electronic services, input tax, schedules | 18% | unchanged |
+| Value Added Tax Act, Cap. 344 (2023 revised edition) | [31 December 2023]{.insecable} | renumbering, no change of substance | 18% | 150,000,000 |
+| Value Added Tax (Amendment) Act 2025 | [1 July 2025]{.insecable} | zero rate for aircraft; other measures proposed by the Bill | 18% | unchanged |
+| Value Added Tax (Amendment) Act 2026 | [1 July 2026]{.insecable} | threshold, withholding, refunds | 18% | 300,000,000 (announced) |
+
+: Successive texts of the value added tax and their main values. "Announced": value given by the
+Budget Speech of June 2026, the Act as assented not having been read. {#tbl-vat-texts}
+
+The chapter takes the texts in order: the Act of 1996 and its rate by order (@sec-vat-1996); the rate
+of 18% (@sec-vat-2005); the scope of the tax, between exemption and zero rate (@sec-vat-scope); the
+registration threshold (@sec-vat-threshold); the withholding by designated persons
+(@sec-vat-withholding); the other amendments of 2022 to 2024 (@sec-vat-2022); and the amendments of
+2026 (@sec-vat-2026).
+
+## 1996–2005: the Value Added Tax Statute and a rate set by order {#sec-vat-1996}
+
+The value added tax was created by the Value Added Tax Statute of 1996 (Statute 8 of 1996), which came
+into force on 1 July 1996. In the revised edition of the laws as at 31 December 2000 it became the
+Value Added Tax Act, Chapter 349 [@ug-vat-cap349]. Its architecture is the one still in force. Tax is
+charged on taxable supplies, imports and imported services; it is calculated by applying the rate to
+the taxable value; supplies listed in the Third Schedule are charged at zero, and those listed in the
+Second Schedule are exempt [@ug-vat-cap349, s. 24(3)-(4)].
+<!-- TODO (rédacteur) : l'impôt que la TVA remplace en 1996 (antécédent) n'est pas documenté par la
+fiche dispositifs/vat.yml ; à sourcer avant d'écrire le paragraphe « ce qui existait avant ». -->
+
+From the start, the Act leaves the rate to the executive. Section 24(3) provides that "the rate of tax
+shall be as specified in section 78(2)", and section 78(2) empowers the Minister to specify the rate by
+statutory order, the order lapsing if Parliament does not confirm it within three months
+[@ug-vat-cap349, s. 24(3) and 78(2)]. The rate is thus a matter of ministerial order under
+parliamentary control, while the scope of the tax and the registration threshold are matters of the
+Act. The order that fixed the rate in 1996, and any order between 1996 and 2005, are not identified;
+the rate applied over these nine years is therefore not established.
+<!-- RECHERCHE vat-taux-1996 : ordonnance de taux de 1996 et taux 1996-2005 (voir docs/notes/backlog.md) -->
+
+The 2000 revised edition already contains the registration rule that the later Acts keep. A person
+must apply for registration when the taxable supplies of a period of three calendar months exceed
+one-quarter of the annual registration threshold, or when there are reasonable grounds to expect that
+they will, and "the annual registration threshold is fifty million shillings" [@ug-vat-cap349,
+s. 7(1)-(2)]. A trader thus had to register as soon as quarterly taxable sales exceeded 12.5 million
+shillings. Whether this amount is the one written in the Statute of 1996, or results from a later
+amendment consolidated in 2000, is not established.
+
+## Since 1 July 2005: a standard rate of 18% {#sec-vat-2005}
+
+On 8 June 2005, under section 78(2) of Chapter 349, the Minister made the Value Added Tax (Rate of Tax)
+Order 2005. From 1 July 2005, the rate of tax on every taxable supply made in Uganda by a taxable
+person, on every import of goods other than an exempt import, and on every supply of imported services
+"is 18% of the taxable value"; the rate does not apply to zero-rated supplies
+[@ug-vat-order-2005, para. 2-4]. A year later, on 15 June 2006, the Minister made an Order in the same
+terms, published on 30 June 2006, whose commencement is fixed retroactively at 1 July 2005
+[@ug-vat-order-2006, para. 2-4]. The Order of 2006 does not state why the Order of 2005 was remade.
+
+The rate of 18% has not changed since. The 2023 revised edition, which renumbers the Act as Chapter 344,
+keeps the same mechanism: the rate is "as specified in section 51(2)", which empowers the Minister to
+fix it by order subject to confirmation by Parliament within three months [@ug-vat-cap344, s. 24(3)
+and 51(2)]. No rate order later than that of 2006 is identified, and none of the amending Acts of 2014
+to 2026 touches the rate [@ug-vat-amend-2014; @ug-vat-amend-2015; @ug-vat-amend-2022;
+@ug-vat-amend-2023; @ug-vat-amend-2024; @ug-vat-bill-2025; @ug-vat-bill-2026]. In July 2025, the
+standard rate is 18%.
+
+## Taxable, zero-rated and exempt supplies {#sec-vat-scope}
+
+The scope of the tax is drawn by two lists, which the 2023 revised edition renumbered: the exemptions,
+formerly in the Second Schedule, now in Schedule 3, and the zero-rated supplies, formerly in the Third
+Schedule, now in Schedule 4 [@ug-vat-cap349, s. 24(4); @ug-vat-cap344, s. 19(1) and 24(4)]. The
+difference matters for the trader. A zero-rated supply remains in the tax: the supplier charges
+nothing, but recovers the input tax on its purchases, so that the product leaves the chain without
+tax. An exempt supply is outside the tax: the supplier charges nothing, but cannot recover the tax paid
+on its inputs, which remains embedded in the price [@ug-vat-cap344, s. 19(1), 24(4) and 28(1)].
+
+### The lists in force in July 2025 {#sec-vat-lists-2025}
+
+As consolidated at 1 July 2025, Schedule 3 exempts, among other supplies, livestock and unprocessed
+foodstuffs and agricultural products (except wheat grain), financial services, health, life and
+micro-insurance and reinsurance, unimproved land, the letting of residential property (but not of
+commercial premises, hotel rooms or short stays), education, medical, dental, veterinary and nursing
+services, social welfare services, betting and gaming, and the transport of passengers other than by
+tour operators [@ug-vat-cap344, Schedule 3, para. 1].
+
+Schedule 4 charges at zero the export of goods and services, international transport of goods and
+passengers, drugs and medicines manufactured in Uganda, educational materials, including those
+manufactured in a Partner State of the East African Community, seeds, fertilisers, pesticides and hoes,
+sanitary towels, menstrual cups, tampons and the inputs for their manufacture, leased aircraft and their
+parts and maintenance, cereals grown and milled in Uganda, the handling services of the National
+Medical Stores for donor-funded medicines, and, since 2025, the supply of aircraft
+[@ug-vat-cap344, Schedule 4, para. 1]. Most of the items on these two lists were added or removed by
+the amending Acts traced below.
+
+### 2014: a broader base {#sec-vat-2014}
+
+The Value Added Tax (Amendment) Act 2014 is deemed to have come into force on 1 July 2014, except for
+a few provisions in force on publication [@ug-vat-amend-2014, s. 1]. In the words of its long title, it
+removes from the exemptions poultry and animal feeds, agricultural and dairy processing machinery,
+accommodation in tourist lodges and hotels, new computers, printers, parts and software, liquefied
+petroleum gas, salt, certain packaging materials, and insurance other than life, health and
+micro-insurance and reinsurance; it makes the printing of educational materials taxable; and it
+charges at zero cereals grown and milled in Uganda [@ug-vat-amend-2014, long title]. It also allows a
+person to register before reaching the threshold in order to benefit from the deferment of tax on
+equipment [@ug-vat-amend-2014, s. 2]. The threshold itself does not change.
+
+### 2015 to 2025: successive adjustments of the lists {#sec-vat-lists-changes}
+
+**Between 2014 and 2022**, the lists move with the Act of 2015, whose provisions on the Third Schedule
+are deemed in force from 1 January 2015, six months before the rest of the Act. Its long title
+announces the treatment of the petroleum and mining sectors, the removal of compact fluorescent bulbs
+from the exemptions, the addition of the Global Fund and the Uganda Red Cross Society to the public
+international organisations, and the zero rate for cereals grown and milled in Uganda
+[@ug-vat-amend-2015, long title and s. 1].
+
+The Act of 2022 exempts assistive devices for persons with disabilities and the airport service charge
+of the Civil Aviation Authority, and repeals the exemption of cotton seed cake; it charges at zero
+educational materials manufactured in a Partner State of the East African Community, and sanitary
+towels, menstrual cups, tampons and their inputs [@ug-vat-amend-2022, s. 1, 5 and 6]. The Act of 2024
+exempts, until 30 June 2028, electric vehicles manufactured in Uganda, charging equipment and ethanol
+stoves assembled in Uganda [@ug-vat-amend-2024, s. 1 and 7].
+
+The Bill of 2025 proposed to exempt biomass pellets and solar lanterns, to charge the supply of
+aircraft at zero, and to add United Nations agencies to the listed institutions [@ug-vat-bill-2025,
+cl. 1-5]. The consolidation as at 1 July 2025 carries the zero rate for aircraft as an insertion of
+2025 [@ug-vat-cap344, Schedule 4, para. 1(j)], which attests that this measure was enacted. The Act of
+2025 as assented has not been read: whether the other measures of the Bill were enacted in the same
+terms is not established.
+<!-- RECHERCHE vat-act-2025 : Value Added Tax (Amendment) Act 2025 sanctionné (voir docs/notes/backlog.md) -->
+
+## The registration threshold, 1996–2026 {#sec-vat-threshold}
+
+The registration threshold decides who is in the tax. Below it, a trader charges no value added tax
+and recovers none; above it, the trader must register, invoice the tax and file returns. The test is
+quarterly: registration is due when the taxable sales of three calendar months, net of tax, exceed
+one-quarter of the annual threshold, or are expected to [@ug-vat-cap344, s. 7(1)]. A person below the
+threshold may also register voluntarily in the cases the Act lists; the Act of 2015 opened this option
+to holders of mining and petroleum licences, builders of a refinery or pipeline, and commercial farmers
+[@ug-vat-amend-2015, s. 3(b)].
+
+The Value Added Tax (Amendment) Act 2015 (Act 5 of 2015) was assented to on 31 May 2015 and published
+on 5 June 2015, and came into force on 1 July 2015 [@ug-vat-amend-2015, s. 1]. It replaced section 7(2)
+to read "The annual registration threshold is one hundred and fifty million shillings": the threshold
+rose from 50 to 150 million shillings, and the quarterly test from 12.5 to 37.5 million
+[@ug-vat-amend-2015, s. 3(a)]. The 2023 revised edition reproduces this amount [@ug-vat-cap344,
+s. 7(2)].
+
+**Between 2015 and 2026**, the threshold does not change. Before the Finance Committee of Parliament,
+in April 2026, the Ministry of Finance stated that "the current threshold has not changed since 2015,
+despite escalation of prices and growth of business activity", and that businesses with a turnover
+between 150 and 250 million shillings contribute about 3% of value added tax collected
+[@ug-vat-fped-2026, § 4.2].
+
+| Period | Annual threshold (shillings) | Quarterly test: one-quarter of the threshold (shillings) | Text | Status |
+|---|---|---|---|---|
+| until [30 June 2015]{.insecable} | 50,000,000 | 12,500,000 | Cap. 349, s. 7(2) (2000 edition) | read in the 2000 revised edition; amount of 1996 not established |
+| [1 July 2015]{.insecable} – [30 June 2026]{.insecable} | 150,000,000 | 37,500,000 | Act 5 of 2015, s. 3(a) | text read |
+| from [1 July 2026]{.insecable} | 300,000,000 | 75,000,000 | Act of 2026 | announced (Budget Speech); the Bill proposed 250,000,000 |
+
+: Annual registration threshold of the value added tax (shillings, taxable supplies net of tax;
+nominal amounts) {#tbl-vat-threshold}
+
+<!-- TODO (rédacteur) : seuil en monnaie constante (montant individuel) une fois le module
+d'indice des prix du dépôt disponible ; le seuil de 1996 reste à établir. -->
+
+## Withholding by designated persons {#sec-vat-withholding}
+
+The Act provides for a withholding of the tax at source by certain buyers. The Minister designates, by
+notice in the Gazette, persons who must withhold tax on the payment of taxable supplies; a designated
+person remits to the Uganda Revenue Authority six percent of the taxable value of the supply
+[@ug-vat-cap344, s. 5(2)-(3)]. The supplier does not lose this amount: the six percent withheld is
+recognised as a payment in the supplier's next return [@ug-vat-cap344, s. 5(5)]. The withholding does
+not apply to a supplier whom the Commissioner General considers to have regularly complied with the
+Act [@ug-vat-cap344, s. 5(4)]. It applies where the supplier is registered, or required to be, and
+makes a supply of an amount equal to one-quarter of the annual registration threshold
+[@ug-vat-cap344, s. 5(6)], that is 37.5 million shillings while the threshold is 150 million.
+
+The withholding rate of 6% is read in the 2025 consolidation of Chapter 344; the date at which the
+withholding was introduced and the list of designated persons are not established.
+<!-- RECHERCHE vat-retenue-6 : date d'introduction de la retenue de 6 % (s. 5(2)-(6)) et avis de désignation (voir docs/notes/backlog.md) -->
+
+## Other amendments, 2022–2024 {#sec-vat-2022}
+
+**Between 2015 and 2022**, no amendment to the rate or the threshold is identified. The three Acts of
+2022, 2023 and 2024, each in force on 1 July, change the way the tax is accounted for and the
+boundaries of the base, without touching either.
+
+The Act of 2022 opens the cash basis of accounting, under which tax is accounted for when payment is
+received rather than when the invoice is issued, to taxable persons whose annual taxable supplies do
+not exceed 500 million shillings and to suppliers of the Government [@ug-vat-amend-2022, s. 1 and 3].
+
+The Act of 2023 broadens the definition of electronic services supplied by non-residents; makes large
+unregistered persons and unregistered public entities account themselves for the tax on the services
+they import; limits the credit of input tax to the tax borne for taxable activities; and regulates
+supplies made by auction [@ug-vat-amend-2023, long title and s. 1-4].
+
+The Act of 2024 treats as a taxable supply the goods or services that an employer who is a taxable
+person provides free of charge to an employee [@ug-vat-amend-2024, s. 4], and raises from 5 to
+10 million shillings the threshold of the offset of overpaid tax [@ug-vat-amend-2024, s. 5].
+
+## The amendments of 2026 {#sec-vat-2026}
+
+The Value Added Tax (Amendment) Bill 2026 was published on 27 March 2026 and provided for its entry
+into force on 1 July 2026 [@ug-vat-bill-2026, cl. 1]. Its clause 3 raised the annual registration
+threshold from 150 to 250 million shillings [@ug-vat-bill-2026, cl. 3]. The Finance Committee
+recommended the adoption of the clause unchanged, observing that it would let the Uganda Revenue
+Authority focus on high-yielding taxpayers and that it "aligns with the Government policy of easing
+compliance costs" for small and medium enterprises [@ug-vat-fped-2026, § 4.2].
+
+Parliament adopted a higher amount. In the Budget Speech of 11 June 2026, the Minister of Finance
+listed among the measures approved by Parliament an "increase in the annual VAT threshold from Shs 150
+million to Shs 300 million to ease compliance for small businesses and improve tax administration
+efficiency", with a projected yield of 349 billion shillings [@ug-budget-speech-2026, para. 143 i)].
+The Act as assented has not been read: the threshold of 300 million shillings from 1 July 2026 is an
+announced value, given by the Budget Speech, and the quarterly test that follows from it, 75 million
+shillings, is derived from section 7(1).
+<!-- RECHERCHE vat-act-2026 : Value Added Tax (Amendment) Act 2026 sanctionné ou Gazette (seuil 300 M) (voir docs/notes/backlog.md) -->
+
+The Bill carried other measures. A designated person would no longer withhold tax on a purchase for
+which the supplier issues an electronic invoice or receipt [@ug-vat-bill-2026, cl. 2]; a developer of
+a hotel or tourism facility investing at least ten million United States dollars, or five million
+for a citizen, would obtain a credit for the input tax borne in the two years before commissioning
+[@ug-vat-bill-2026, cl. 4(a)]; the amount of purchases that entitles a buyer who is not a taxable person,
+holding electronic receipts, to a refund would fall from 5 to 2 million shillings
+[@ug-vat-bill-2026, cl. 7]; and supplies to contractors of nuclear energy projects would be exempt
+[@ug-vat-fped-2026, § 2]. The Committee proposed to amend the investment required of a citizen for the
+hotel credit [@ug-vat-fped-2026, § 4.3]. Besides the threshold, the only value added tax measure
+that the Budget Speech lists as approved by Parliament is the extension of the deferment of tax to
+inputs used in iron ore processing [@ug-budget-speech-2026, para. 143 ii)]. Whether these measures
+were enacted in these terms is not established.
+
+## Not covered {#sec-vat-limits}
+
+This chapter does not yet cover the tax that value added tax replaced in 1996; the Statute of 1996 as
+originally published and the rate applied between 1996 and 2005; the official text of the 2023 revised
+edition (the Act is read in a consolidation as at 1 July 2025); the Acts of 2025 and 2026 as assented;
+the date of introduction of the 6% withholding; the deferment of tax on equipment and the refund
+schemes; and the yield of the tax.

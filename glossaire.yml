@@ -81,3 +81,99 @@ entries:
         Government without contribution, until the Public Service Pension Fund Act 2025 replaces it
         with a contributory fund.
       synonymes: []
+
+  - id: registration-threshold
+    acronyme: null
+    statut: valide
+    source_definition: {ref: ug-vat-cap344, locator: "s. 7(1)-(2)"}
+    references: [ug-vat-amend-2015]
+    voir_aussi: [input-tax]
+    en:
+      terme: Registration threshold
+      definition: >-
+        The annual value of taxable supplies, net of tax, written in section 7(2) of the Value Added
+        Tax Act, above which a person must register for value added tax; registration is due when the
+        supplies of three calendar months exceed, or are expected to exceed, one-quarter of it.
+      synonymes: [annual registration threshold, VAT threshold]
+
+  - id: zero-rated-supply
+    acronyme: null
+    statut: valide
+    source_definition: {ref: ug-vat-cap344, locator: "s. 24(4); Schedule 4"}
+    references: [ug-vat-cap349]
+    voir_aussi: [exempt-supply, input-tax]
+    en:
+      terme: Zero-rated supply
+      definition: >-
+        A taxable supply listed in Schedule 4 of the Value Added Tax Act (formerly the Third Schedule),
+        on which the rate of tax is zero; the supplier charges no tax but keeps the credit for the
+        input tax borne on its purchases.
+      synonymes: [zero rate]
+
+  - id: exempt-supply
+    acronyme: null
+    statut: valide
+    source_definition: {ref: ug-vat-cap344, locator: "s. 19(1); Schedule 3"}
+    references: [ug-vat-cap349]
+    voir_aussi: [zero-rated-supply, input-tax]
+    en:
+      terme: Exempt supply
+      definition: >-
+        A supply of goods or services listed in Schedule 3 of the Value Added Tax Act (formerly the
+        Second Schedule), on which no tax is charged and for which no credit for input tax is allowed.
+      synonymes: [exemption]
+
+  - id: input-tax
+    acronyme: null
+    statut: valide
+    source_definition: {ref: ug-vat-cap344, locator: "s. 28(1)"}
+    references: []
+    voir_aussi: [zero-rated-supply, exempt-supply]
+    en:
+      terme: Input tax
+      definition: >-
+        The value added tax charged on the supplies and imports made to a taxable person for use in
+        its business, which section 28 of the Value Added Tax Act allows as a credit against the tax
+        payable on its own supplies.
+      synonymes: [credit for input tax]
+
+  - id: senior-citizens-grant
+    acronyme: SCG
+    statut: provisoire
+    source_definition: {ref: ug-unicef-scg-2017, locator: "pp. 2-3"}
+    references: [ug-esp-scg-2018, ug-parliament-sage-2026]
+    voir_aussi: [sage, unconditional-cash-transfer]
+    en:
+      terme: Senior Citizens' Grant
+      definition: >-
+        A monthly cash grant paid by the Government to older citizens who have reached the age of
+        eligibility (80 nationally since the roll-out of 2019/20, 65 in the pilot districts), without
+        contribution or means test; 25,000 shillings a month per person, paid every two months.
+      synonymes: [SCG]
+
+  - id: sage
+    acronyme: SAGE
+    statut: provisoire
+    source_definition: {ref: ug-unicef-scg-2017, locator: "p. 2"}
+    references: [ug-budget-speech-2020, ug-budget-speech-2026]
+    voir_aussi: [senior-citizens-grant]
+    en:
+      terme: Social Assistance Grants for Empowerment
+      definition: >-
+        The social assistance programme of the Ministry of Gender, Labour and Social Development of
+        which the Senior Citizens' Grant is the main component; piloted from 2010 under the Expanding
+        Social Protection programme.
+      synonymes: [SAGE, Social Assistance Grant for the Elderly]
+
+  - id: unconditional-cash-transfer
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: ug-unicef-scg-2017, locator: "p. 2"}
+    references: []
+    voir_aussi: [senior-citizens-grant]
+    en:
+      terme: Unconditional cash transfer
+      definition: >-
+        A payment of money to an eligible person that imposes no condition on the use of the money or
+        on the behaviour of the beneficiary, such as the Senior Citizens' Grant.
+      synonymes: []

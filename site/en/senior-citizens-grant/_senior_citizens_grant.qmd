@@ -1,0 +1,152 @@
+# Senior Citizens' Grant {#sec-scg}
+
+<!-- Un dispositif : le Senior Citizens' Grant (SCG) du programme SAGE, transfert monétaire
+inconditionnel aux personnes âgées, versé par le ministère du Genre, du Travail et du Développement
+social. Aucune loi propre : chaque valeur est reliée à un discours du budget, à une déclaration
+ministérielle ou à un document du programme, avec son statut (annonce, a_reconstituer) : voir
+dispositifs/senior-citizens-grant.yml. -->
+
+The [Senior Citizens' Grant](#g-senior-citizens-grant) is a monthly cash payment made by the Government
+to older Ugandans. It asks for no contribution and no proof of means: a citizen who has reached the age
+of eligibility in a district where the grant is paid receives the same amount as any other beneficiary,
+paid to the person and not to the household. It is the main component of the
+[Social Assistance Grants for Empowerment](#g-sage) (SAGE), a programme run by the Ministry of Gender,
+Labour and Social Development. This chapter follows the grant from its pilot to its national roll-out
+and to the reform approved by Cabinet but not funded in the budget of 2026/27.
+
+No Act of Parliament establishes the grant. It rests on decisions of Cabinet carried out through the
+annual budget, so that its rules are known from the budget speeches of the Minister of Finance, the
+statements of ministers to Parliament and the documents of the programme. None of these has the force
+of a statute; every value in this chapter is therefore given with the document that states it, and
+those not read in an official document are marked as such. The Government's financial year runs from
+1 July to 30 June, and changes to the grant are dated by the financial year that carries their funding.
+
+## Overview {#sec-scg-overview}
+
+The grant has had one amount and, so far, two rules of eligibility (@tbl-scg-steps). During the pilot,
+it was paid to citizens above 65, or above 60 in the Karamoja region, in a limited number of districts.
+The national roll-out extended it to every district for persons aged 80 and above, while keeping the
+lower age in the districts of the pilot. The amount has stayed at 25,000 shillings a month throughout.
+A lowering of the age to 65 and a rise of the amount to 35,000 shillings were announced in 2026 as
+approved or pending, and had not taken effect on 30 September 2026.
+
+| Step | Date of effect | Age of eligibility | Monthly amount (shillings) | Districts covered | Status of the source |
+|---|---|---|---|---|---|
+| Pilot | about 2010, not established | above 65; above 60 in Karamoja | 25,000 | 14, then 15 | programme and partner documents |
+| National roll-out | financial year 2019/20, announced | 80 and above; 65 and above in the 15 pilot districts | 25,000 | all | budget speech, ministerial statement |
+| Approved reform | not in force on 30 Sep 2026 | from 80 down to 65, progressively | 35,000, announced | all | ministerial statement |
+
+: Successive steps of the Senior Citizens' Grant {#tbl-scg-steps}
+
+Three points frame the chapter. **No statute** sets the grant: its age and amount are policy decisions,
+funded or not by each year's budget. **The amount is nominal**: 25,000 shillings a month since the
+pilot, with no rule of revision identified. **The age of 80 replaced a phased plan**: in 2015 the
+Government had planned to reach everyone over 65 district by district, and the national roll-out
+extended the grant instead to every district at a higher age (@sec-scg-rollout). The pilot is set out in @sec-scg-pilot, the national roll-out in
+@sec-scg-rollout, the approved reform in @sec-scg-reform, and the place of the grant beside the
+contributory schemes in @sec-scg-pensions.
+
+## Before the grant {#sec-scg-before}
+
+Before the pilot, the public schemes of old-age income in Uganda rested on employment: the National
+Social Security Fund for employees and the pension of the public service for public servants, whose
+rules are set out in the [pension contributions volume](../pension-contributions/index.html). An older
+person who had not been in such employment had no claim on either. The programme's partner,
+UNICEF, described public social protection in 2017 as "limited in terms of reach compared to the need"
+[@ug-unicef-scg-2017, p. 2]. The grant was designed for that population: the Expanding Social
+Protection programme presents it as a way to provide "a minimum level of income security to older
+people" [@ug-esp-scg-2018, p. 2].
+
+## The pilot {#sec-scg-pilot}
+
+The Ministry of Gender, Labour and Social Development started the Expanding Social Protection
+programme in 2010, with support from UK Aid and Irish Aid, to build a national social protection system
+[@ug-esp-scg-2018, p. 2]. According to UNICEF, the ministry has implemented the Senior Citizens' Grant
+"since 2010" as part of the SAGE programme, "a pilot originally implemented in 14 out of 112 districts"
+[@ug-unicef-scg-2017, p. 2]; the district of Yumbe was added in 2014 [@ug-unicef-scg-2017, p. 2,
+n. 8], which gives the 15 pilot districts that the Budget Speech of 2020 refers to
+[@ug-budget-speech-2020, para. 37(ii)]. The date of the first payments is not established in the
+documents read: 2010 is the start of the programme, not a dated decision on the grant.
+
+The grant is an [unconditional cash transfer](#g-unconditional-cash-transfer): it is paid without any
+condition on the use of the money or on the behaviour of the beneficiary [@ug-unicef-scg-2017, p. 2].
+During the pilot, it was "limited to citizens above 65"; in the Karamoja region, "due to higher levels
+of poverty and insecurity, the eligibility threshold is set to 60 years" [@ug-unicef-scg-2017, p. 3].
+The beneficiary receives 25,000 shillings a month, a figure that UNICEF gives as a "2013 value"
+[@ug-unicef-scg-2017, p. 3]. The money is paid every two months, so that each payment is
+50,000 shillings [@ug-esp-scg-2018, p. 2].
+
+In August 2015, according to UNICEF, the Government decided to roll out the grant, allocating
+9 billion shillings for 2015/16 and committing 149 billion over five years. The plan was to reach
+55 districts by 2020, starting with 20 new districts in 2015/16 and adding five each year after; in the
+new districts, only the 100 oldest persons of each sub-county would be registered for the first five
+years, and a gradual increase in enrolment would lead to full coverage of everyone over 65 within ten
+years [@ug-unicef-scg-2017, p. 2]. These figures are reported by UNICEF from a newsletter of the
+programme; the Cabinet decision itself was not read. By June 2018, the programme reports just over
+153,000 beneficiaries in 47 districts [@ug-esp-scg-2018, p. 2].
+
+## The national roll-out from 2019/20 {#sec-scg-rollout}
+
+Between the plan of 2015 and the budget of 2020/21, the Government changed the way it extended the
+grant: rather than adding districts while keeping the age of 65, it extended the grant to every district
+at a higher age. The Budget Speech for 2020/21, delivered on 11 June 2020 in the middle of the
+Corona Virus crisis, placed the grant under "Providing Emergency Social Protection", next to relief
+aid for that crisis, and announced that
+the Government would "roll out the Social Assistance Grant for the Elderly (SAGE) nationwide to persons
+aged 80 years and above, including the elderly aged 65 years and above in the piloted 15 districts",
+with an allocation of 107 billion shillings [@ug-budget-speech-2020, para. 37(ii)]. The speech names
+the programme "Social Assistance Grant for the Elderly"; later documents keep the name "Social
+Assistance Grant for Empowerment" [@ug-budget-speech-2026, para. 115(i)].
+
+The national roll-out is dated to the financial year 2019/20, which began on 1 July 2019; this date,
+and the decision of November 2018 that would have ordered it, come from the programme's own account and
+are not verified in a document read. The Budget Speech of June 2020 is the first official text read
+that states the rule. Since then, the age of eligibility is 80 in all districts, while persons aged 65
+and over in the 15 pilot districts keep their entitlement [@ug-budget-speech-2020, para. 37(ii)].
+
+The amount did not change with the roll-out. On 30 September 2026, the Minister of State for Gender
+(Older Persons) told Parliament that "government provides eligible older persons with a monthly cash
+grant of Shs25,000 per person" [@ug-parliament-sage-2026]. She gave 99.64 billion shillings paid in
+2025/26 to 318,649 beneficiaries, and 971.98 billion paid to a cumulative 515,405 older persons since
+the start of the programme [@ug-parliament-sage-2026]. Divided by twelve months, the 2025/26 figures
+give about 26,060 shillings per beneficiary and month, close to the rule of 25,000; the documents read
+do not say whether the difference comes from arrears, costs of payment or a number of beneficiaries
+that varied during the year. The Budget Speech of June 2026 gives a cumulative 489,673 beneficiaries
+and 836.1 billion shillings [@ug-budget-speech-2026, para. 115(i)], figures that are lower and do not
+state the date to which they are counted.
+
+<!-- TODO (rédacteur) : série des montants (25 000 Sh) en shillings courants et constants, et série des
+bénéficiaires et des dépenses par exercice (part de la dépense de l'État, puis du PIB) — aucune série
+datée dans les sources lues ; à construire. -->
+
+## The approved reform: age 65 and 35,000 shillings {#sec-scg-reform}
+
+In September 2026, the Government announced a reform of the grant that it had not funded. The Minister
+of State told Parliament that "Cabinet approved the progressive reduction of the programme's
+eligibility age from 80 to 65 years", but that "the expansion cannot take effect without the required
+funding", which the 2026/27 budget did not provide; the funding gap is 252 billion shillings
+[@ug-parliament-sage-2026]. She listed, among the measures before an inter-ministerial committee on
+the welfare of older persons, the "implementation of the increase in the monthly grant from Shs25,000
+to Shs35,000" [@ug-parliament-sage-2026]. The date of the Cabinet decision is not established, and
+the statement does not say whether the rise of the amount was approved together with the lowering of
+the age.
+
+On 30 September 2026, neither measure was in force: the age of eligibility remained 80 and the amount
+25,000 shillings a month [@ug-parliament-sage-2026]. Both are announced, not enacted; the stages of the
+"progressive" reduction of the age have not been published in a document read.
+
+## The grant and the contributory pensions {#sec-scg-pensions}
+
+The Senior Citizens' Grant is financed by the Government and paid without regard to past work, whereas
+the National Social Security Fund and the public service pension rest on employment and, for the Fund
+and the new Public Service Pension Fund, on contributions (see the
+[pension contributions volume](../pension-contributions/index.html)). No rule identified in the
+documents read excludes a pensioner of these schemes from the grant, nor reduces the grant by the
+amount of another pension.
+
+## Not covered {#sec-scg-limits}
+
+This chapter does not yet cover the Cabinet decisions on the grant, the National Social Protection
+Policy and the documents of the programme on registration and payment; the Special Enterprise Grant
+for Older Persons; the other grants of the SAGE programme; or the number of beneficiaries and the
+spending on the grant year by year.

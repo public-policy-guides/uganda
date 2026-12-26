@@ -7,18 +7,24 @@ format:
 ---
 
 ::: {.objet-precis}
-Uganda's income tax on employment income (PAYE) since 1997 and its pension contributions (National Social Security Fund since 1985, Public Service Pension Fund from 2025), each value dated and tied to the Act that set it.
+Uganda's value added tax since 1996, its income tax on employment income (PAYE) since 1997, its pension contributions (National Social Security Fund since 1985, Public Service Pension Fund from 2025) and its Senior Citizens' Grant, each value dated and tied to the text that set it.
 :::
 
 ## Parts
 
 ::: {.sommaire-parties}
 
-### IV. Secondary distribution of income {#partie-1}
+- [Value added tax](./vat/)
+
+  The VAT Act of 1996, its standard rate and its registration threshold, Act by Act.
+
+  [Generation and allocation of primary income accounts]{.etiquette-compte}
+
+### IV. Secondary distribution of income {#partie-2}
 
 [Secondary distribution of income account]{.etiquette-compte}
 
-Current taxes on income and social contributions paid by employees and employers.
+Current taxes on income, social contributions paid by employees and employers, and social benefits in cash.
 
 - [Income tax on employment income (PAYE)](./income-tax/)
 
@@ -27,6 +33,10 @@ Current taxes on income and social contributions paid by employees and employers
 - [Pension contributions](./pension-contributions/)
 
   Employee and employer contributions to the National Social Security Fund since 1985 and to the Public Service Pension Fund created in 2025.
+
+- [Senior Citizens' Grant](./senior-citizens-grant/)
+
+  The monthly cash grant paid to older persons, from the pilot of the Expanding Social Protection programme to the national roll-out and the reform approved in 2026.
 
 :::
 
