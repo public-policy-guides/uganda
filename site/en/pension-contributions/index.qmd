@@ -1,5 +1,9 @@
 <!-- Généré par ppg-structure (volume_mono_chapitre: entree) — ne pas éditer ; le texte est dans _pensions.qmd. -->
 
+---
+title: "Pension contributions"
+---
+
 {{< include _pensions.qmd >}}
 
 {{< include _gen/overview-adjacent.md >}}

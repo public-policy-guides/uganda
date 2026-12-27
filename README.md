@@ -10,5 +10,6 @@ Socle : ~/projets/public-policy-guides/core (conventions, agents). Rendre compte
 `income-tax` (PAYE et Local Service Tax), `pension-contributions` (NSSF, PSPF) et `senior-citizens-grant` sous
 `site/en/`, rédigés depuis `dispositifs/`. Rendu local, à ouvrir en `file://` (liens `./vat/index.html`, sortie locale
 seulement) :
+`uv run ppg-structure --manifest structure-en.yml --root site` (après tout changement du manifeste ou du socle), puis
 `systemd-run --user --scope -q -p MemoryMax=14G -p MemorySwapMax=0 uv run ppg-assemble --manifest structure-en.yml --root site --output local_site --file-links`.
 Autre voie, sans `--file-links` : `uv run ppg-serve local_site`.

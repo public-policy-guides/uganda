@@ -1,5 +1,9 @@
 <!-- Généré par ppg-structure (volume_mono_chapitre: entree) — ne pas éditer ; le texte est dans _senior_citizens_grant.qmd. -->
 
+---
+title: "Senior Citizens' Grant"
+---
+
 {{< include _senior_citizens_grant.qmd >}}
 
 {{< include _gen/overview-adjacent.md >}}

@@ -23,7 +23,7 @@ site:
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
   volume_mono_chapitre: entree
-  parties_mono_volume: aplatir
+  parties_mono_volume: bloc
   pages_generales:
   - index
   - id: verification
