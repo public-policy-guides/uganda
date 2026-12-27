@@ -121,5 +121,35 @@
     },
     "URL": "https://www.ubos.org/wp-content/uploads/statistics/12_2026Statistical_Abstract_2025_A.66_Classification_of_Central_Government_Revenue_2020_21_-_2024_25_(Billion_Shs.).xlsx",
     "note": "Excel table of the Statistical Abstract 2025 (appendix to chapter 14, PDF page 283): PAYE; VAT on imported goods, local goods and local services, less refunds."
+  },
+  {
+    "id": "ubos-agdp-2019",
+    "type": "dataset",
+    "title": "Annual GDP publication tables, October 2019 release (rebased)",
+    "author": [
+      {
+        "literal": "Uganda Bureau of Statistics"
+      }
+    ],
+    "publisher": "UBOS",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          10
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "URL": "https://www.ubos.org/wp-content/uploads/statistics/AGDP_Publication_Tables_Oct_201819.xls",
+    "note": "Table 2.1, GDP at market prices, current prices, 2008/09-2018/19, base 2016/17 (first release after the rebasing)."
   }
 ]

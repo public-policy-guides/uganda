@@ -58,7 +58,7 @@
 - id: ug.gdp_b2017
   titre: Nominal GDP at market prices, base 2016/17
   unite: bn UGX
-  perimetre: Uganda, fiscal years 2016/17-2025/26
+  perimetre: Uganda, fiscal years 2008/09-2025/26
   frequence: A
   base: "2016/17"
   famille: pib_nominal
@@ -66,6 +66,10 @@
     - nom: UBOS, Annual GDP publication tables 2025/26, June release, sheet « GDP CP », Table 2.1
       url: https://www.ubos.org/wp-content/uploads/statistics/06_2026AGDP_Publication_Tables_2025_26_June_Release.xls
       consulte_le: 2026-12-27
+    - nom: UBOS, Annual GDP publication tables, October 2019 release (rebased), sheet « GDP CP », Table 2.1 (2008/09-2015/16)
+      url: https://www.ubos.org/wp-content/uploads/statistics/AGDP_Publication_Tables_Oct_201819.xls
+      consulte_le: 2026-12-27
   caveats:
+    - "2008/09-2015/16 from the October 2019 release (back-cast of the rebasing, not republished by later releases); 2016/17 identical in both releases, later years revised (2017/18: 119 906.7 in 2019, 120 484.8 in 2026)."
     - "Manual series data/releves/ug-gdp-b2017.yml (cells read from the Excel file, SHA256 in sources/tiers/provenance.yml)."
-    - "Last release in base 2016/17 before the rebasing of December 2026; earlier bases (2009/10 and before) not read."
+    - "Last release in base 2016/17 before the rebasing of December 2026; base 2009/10 and earlier bases not read."

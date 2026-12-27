@@ -2,7 +2,7 @@
 # macro frame and declares the yield series. Decision Q143 a (author, 27/12/2026): VAT and PAYE only.
 # Series: data/sdmx/ (Revenue Statistics in Africa, ppg-sdmx) and data/releves/ (UBOS GDP, ppg-manual-series).
 # Years: Y = fiscal year (Y-1)/Y (July-June). English labels: they show in the tables of the English edition.
-# GDP by base: ratios are computed within a base only (base 2016/17 for 2016/17-2025/26, base 2023/24 for
+# GDP by base: ratios are computed within a base only (base 2016/17 for 2008/09-2025/26, base 2023/24 for
 # 2020/21-2025/26); no linking of the two bases.
 
 titre: National accounts plan — Uganda
@@ -22,7 +22,7 @@ rattachements:
     libelle_operation: taxes on income
     serie_rendement: ug-paye-rsa
     ruptures:
-      "2021": "GDP in base 2023/24 from 2020/21, in base 2016/17 for 2016/17-2019/20 (no linking)"
+      "2021": "GDP in base 2023/24 from 2020/21, in base 2016/17 for 2008/09-2019/20 (no linking)"
     denominateurs: [recettes_fiscales]
     volume: income-tax
     chapitre: _income_tax
@@ -33,7 +33,7 @@ rattachements:
     libelle_operation: value added type taxes
     serie_rendement: ug-vat-rsa
     ruptures:
-      "2021": "GDP in base 2023/24 from 2020/21, in base 2016/17 for 2016/17-2019/20 (no linking)"
+      "2021": "GDP in base 2023/24 from 2020/21, in base 2016/17 for 2008/09-2019/20 (no linking)"
     denominateurs: [recettes_fiscales]
     volume: vat
     chapitre: _vat
