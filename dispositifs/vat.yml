@@ -236,9 +236,19 @@ etapes:
       Bill Tracker (billid 548). Taux et seuil inchangés. L'Act a paru au supplément de la Gazette
       Vol. CXVIII n° 54 du 4/07/2025 (catalogue UPPC, fiche 7379, payant) ; décision Q120 b de l'auteur
       (26/12) : pas d'achat, on cite le Bill en le signalant comme tel, veille au backlog.
+      Identification (extraits de recherche ULII, 27/12/2026) : Act 17 of 2025, daté du 4/07/2025 ;
+      sommaire : s. 1 commencement, s. 2 modification de la loi, s. 3 Schedule 3, s. 4 Schedule 4 ;
+      le titre long vise à « prescribe the United Nations » (agences). Le texte des articles n'est pas
+      lisible (page du document bloquée) : le sort de la règle anti-fractionnement (s. 47) du projet
+      n'est pas établi.
     portee: ajustement
     statut: a_reconstituer
     textes:
+      - titre: "Value Added Tax (Amendment) Act, 2025 (Act 17 of 2025)"
+        article: "sommaire (ss. 1-4) et titre long, d'après les extraits de recherche ULII ; corps non lu"
+        url: "https://ulii.org/en/akn/ug/act/2025/17/eng@2025-07-04"
+        fichier: sources/tiers/ulii-extraits-recherche-2026-12-27.txt
+        lecture: "extraits de l'API de recherche ULII (27/12/2026) ; page du document bloquée (Cloudflare)"
       - titre: "Value Added Tax (Amendment) Bill, 2025 (Bill No. 8)"
         article: "cl. 1-5"
         url: "https://bills.parliament.ug/uploads/1824Value_Added_Tax%28Amendment%29_Bill%2C2025.pdf"
@@ -258,14 +268,23 @@ etapes:
       les achats avec facture électronique (s. 5(7)) ; crédit d'amont pour les promoteurs hôteliers
       (s. 28(3a)) ; seuil du remboursement de 5 % aux acheteurs non assujettis munis de reçus
       électroniques abaissé de 5 à 2 millions par 30 jours (s. 38) ; exonération de la filière
-      nucléaire (Schedule 3). L'Act sanctionné n'a pas été lu (absent du Bill Tracker, billid 562).
+      nucléaire (Schedule 3). L'Act sanctionné n'a pas été lu en entier (absent du Bill Tracker,
+      billid 562 ; page ULII bloquée). Identification : Act 14 of 2026, daté du 5/06/2026 sur ULII ;
+      l'extrait de recherche ULII de sa p. 3 porte « registration threshold from one hundred fifty
+      million shillings to three hundred million shillings » ; son sommaire comprend la s. 3
+      (modification de la s. 7), une modification de la s. 32 (p. 5) et de la Schedule 3 (p. 6).
     controle: >
-      Écart projet (250 M) / loi votée (300 M) : la valeur retenue suit le discours du budget
-      (source officielle postérieure au vote) et deux sources secondaires concordantes ; à confirmer
-      sur l'Act sanctionné ou la Gazette.
+      Écart projet (250 M) / loi votée (300 M) : la valeur de 300 M est désormais attestée par le
+      texte de l'Act (extrait ULII, p. 3), en accord avec le discours du budget et deux sources
+      secondaires. Le libellé exact de la s. 7 modifiée et les autres mesures restent à lire.
     portee: ajustement
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: "Value Added Tax (Amendment) Act, 2026 (Act 14 of 2026)"
+        article: "p. 3 (seuil de 150 à 300 millions) ; sommaire (s. 3 : s. 7) ; corps non lu en entier"
+        url: "https://ulii.org/en/akn/ug/act/2026/14/eng@2026-06-05"
+        fichier: sources/tiers/ulii-extraits-recherche-2026-12-27.txt
+        lecture: "extraits de l'API de recherche ULII (27/12/2026) ; page du document bloquée (Cloudflare)"
       - titre: "Value Added Tax (Amendment) Bill, 2026 (Bill No. 8)"
         article: "cl. 1-9"
         url: "https://bills.parliament.ug/uploads/0109Value_Added_Tax_%28Amendment%29_Bill%2C_2026.pdf"

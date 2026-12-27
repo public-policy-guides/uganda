@@ -47,8 +47,8 @@ having been read (@tbl-vat-texts).
 | Value Added Tax (Amendment) Act 2018 | [1 July 2018]{.insecable} | withholding by designated persons | 18% | unchanged |
 | Value Added Tax (Amendment) Acts 2022, 2023 and 2024 | 1 July of each year | cash basis, electronic services, input tax, schedules | 18% | unchanged |
 | Value Added Tax Act, Cap. 344 (2023 revised edition) | [31 December 2023]{.insecable} | renumbering, no change of substance | 18% | 150,000,000 |
-| Value Added Tax (Amendment) Act 2025 | [1 July 2025]{.insecable} (per the Bill; Act not read) | zero rate for aircraft; other measures proposed by the Bill | 18% | unchanged |
-| Value Added Tax (Amendment) Act 2026 | [1 July 2026]{.insecable} | threshold (announced); other measures proposed by the Bill | 18% | 300,000,000 (announced) |
+| Value Added Tax (Amendment) Act 2025 (Act 17) | [1 July 2025]{.insecable} (per the Bill; Act not read in full) | zero rate for aircraft; other measures proposed by the Bill | 18% | unchanged |
+| Value Added Tax (Amendment) Act 2026 (Act 14) | [1 July 2026]{.insecable} | threshold; other measures proposed by the Bill | 18% | 300,000,000 |
 
 : Successive texts of the value added tax and their main values. "Announced": value given by the
 Budget Speech of June 2026, the Act as assented not having been read. {#tbl-vat-texts}
@@ -157,9 +157,11 @@ equipment and ethanol stoves assembled in Uganda [@ug-vat-amend-2024, s. 1 and 7
 of aircraft at zero, and to add United Nations agencies to the listed institutions [@ug-vat-bill-2025,
 cl. 1-5]. The consolidation as at 1 July 2025 carries the zero rate for aircraft as an insertion of
 2025 [@ug-vat-cap344, Schedule 4, para. 1(j)], which attests that this measure was enacted. The
-Value Added Tax (Amendment) Act 2025 as assented has not been read. What is described here is
-therefore the **Bill**, not the law: the Act as passed by Parliament may differ from it, and whether
-the other measures of the Bill were enacted in the same terms is not established.
+Value Added Tax (Amendment) Act 2025 became Act 17 of 2025; its arrangement of sections amends
+Schedules 3 and 4, and its long title refers to the United Nations agencies [@ug-vat-amend-2025]. Its
+body has not been read. What is described here is therefore the **Bill**, not the law: the Act as
+passed by Parliament may differ from it, and whether the other measures of the Bill were enacted in
+the same terms is not established.
 <!-- RECHERCHE vat-act-2025 : Value Added Tax (Amendment) Act 2025 sanctionné (voir docs/notes/backlog.md) -->
 
 **2026.** The Bill of 2026, published on 27 March 2026 (@sec-vat-2026), would exempt supplies to contractors of nuclear energy projects
@@ -176,7 +178,7 @@ one-quarter of the annual threshold, or are expected to [@ug-vat-cap344, s. 7(1)
 |---|---|---|---|---|
 | until [30 June 2015]{.insecable} | 50,000,000 | 12,500,000 | Cap. 349, s. 7(2) (2000 edition) | read in the 2000 revised edition; amount of 1996 not established |
 | [1 July 2015]{.insecable} – [30 June 2026]{.insecable} | 150,000,000 | 37,500,000 | Act 5 of 2015, s. 3(a) | text read |
-| from [1 July 2026]{.insecable} | 300,000,000 | 75,000,000 | Act of 2026 | announced (Budget Speech); the Bill proposed 250,000,000 |
+| from [1 July 2026]{.insecable} | 300,000,000 | 75,000,000 | Act 14 of 2026 | the Bill proposed 250,000,000 |
 
 : Annual registration threshold of the value added tax (shillings, taxable supplies net of tax;
 nominal amounts) {#tbl-vat-threshold}
@@ -215,7 +217,7 @@ despite escalation of prices and growth of business activity", and that business
 between 150 and 250 million shillings contribute about 3% of value added tax collected
 [@ug-vat-fped-2026, § 4.2].
 
-### From 1 July 2026: 300 million shillings (announced) {#sec-vat-2026}
+### From 1 July 2026: 300 million shillings {#sec-vat-2026}
 
 The Value Added Tax (Amendment) Bill 2026 was published on 27 March 2026 and provided for its entry
 into force on 1 July 2026 [@ug-vat-bill-2026, cl. 1]. Its clause 3 raised the annual registration
@@ -228,10 +230,11 @@ Parliament adopted a higher amount. In the Budget Speech of 11 June 2026, the Mi
 listed among the measures approved by Parliament an "increase in the annual VAT threshold from Shs 150
 million to Shs 300 million to ease compliance for small businesses and improve tax administration
 efficiency", with a projected yield of 349 billion shillings [@ug-budget-speech-2026, para. 143 i)].
-The Act as assented has not been read: the threshold of 300 million shillings from 1 July 2026 is an
-announced value, given by the Budget Speech, and the quarterly test that follows from it, 75 million
-shillings, is derived from section 7(1).
-<!-- RECHERCHE vat-act-2026 : Value Added Tax (Amendment) Act 2026 sanctionné ou Gazette (seuil 300 M) (voir docs/notes/backlog.md) -->
+The Act itself, Act 14 of 2026, raises the "registration threshold from one hundred fifty million
+shillings to three hundred million shillings" [@ug-vat-amend-2026, p. 3]. Only this passage and the
+arrangement of sections have been read, not the amended wording of section 7; the quarterly test
+that follows from the new threshold, 75 million shillings, is derived from section 7(1).
+<!-- RECHERCHE vat-act-2026 : corps de l'Act 14 of 2026 (libellé de la s. 7 ; autres mesures) (voir docs/notes/backlog.md) -->
 
 ## Withholding by designated persons {#sec-vat-withholding}
 

@@ -146,9 +146,11 @@ etapes:
       Supplement n° 9 à la Gazette n° 54 du 4/07/2025) : modifie les ss. 21 (Bujagali jusqu'au
       30/06/2026 ; exonération de trois ans des entreprises nouvelles de citoyens), 76, 86 et la
       Schedule 2 (AIEA) ; ne touche pas la Schedule 4 : barème inchangé. Il reprend, amendé, le
-      projet n° 2 (Bills Supplement n° 5 du 25/03/2025 : s. 21, Schedule 2). Le Bill Tracker ne
-      donne pas d'autre loi de l'année ; EY parle de deux Acts 2025 : l'existence d'une seconde loi
-      n'est pas établie, mais aucun des deux projets ne touchait la Schedule 4. Le discours du budget 2026/27 confirme un seuil PAYE de 235 000 UGX/mois jusqu'en
+      projet n° 2 (Bills Supplement n° 5 du 25/03/2025 : s. 21, Schedule 2). Seconde loi de l'année
+      (EY parlait de deux Acts) : Income Tax (Amendment) (No. 2) Act 2025, Act 18 of 2025, daté du
+      18/07/2025 sur ULII ; son titre long (extrait de recherche ULII, 27/12/2026) : « An Act to
+      amend section 21 of the Income Tax Act, Cap. 338 to exempt… » ; il ne vise donc pas la
+      Schedule 4 (corps non lu). Le discours du budget 2026/27 confirme un seuil PAYE de 235 000 UGX/mois jusqu'en
       2026.
     rupture: false
     statut: verifie
@@ -158,6 +160,11 @@ etapes:
         jo: "Acts Supplement n° 9 à la Uganda Gazette n° 54, vol. CXVIII, 4 juillet 2025"
         url: "https://bills.parliament.ug/attachments/The%20Income%20Tax%20(Amendment)%20Act,%202025.pdf"
         lecture: "Acts Supplement imprimé par l'UPPC (4 p.), couche texte"
+      - titre: "Income Tax (Amendment) (No. 2) Act, 2025 (Act 18 of 2025)"
+        article: "titre long (s. 21) ; corps non lu"
+        url: "https://ulii.org/en/akn/ug/act/2025/18/eng@2025-07-18"
+        fichier: sources/tiers/ulii-extraits-recherche-2026-12-27.txt
+        lecture: "extrait de l'API de recherche ULII (27/12/2026) ; page du document bloquée (Cloudflare)"
       - titre: "Income Tax (Amendment) (No. 2) Bill, 2025"
         article: "Bills Supplement n° 5, 25 mars 2025 ; cl. 2 (s. 21), cl. 5 (Schedule 2)"
         url: "https://bills.parliament.ug/uploads/5439Income_Tax_(Amendment)(No.2)Bill,2025.pdf"
@@ -192,7 +199,7 @@ etapes:
     textes:
       - titre: "Income Tax (Amendment) Act, 2026 (Act 21 of 2026)"
         article: "s. 1 (commencement : 1er juillet 2026) ; s. 16(a) (Schedule 4, Part I) ; page d'assentiment (20/08/2026)"
-        jo: "numéro d'Act et date de 28/08/2026 d'après un extrait de recherche ULII (non consulté : bloqué) ; Acts Supplement non lu"
+        jo: "Act 21 of 2026, daté du 28/08/2026 sur ULII (API de recherche, 27/12/2026 : sources/tiers/ulii-extraits-recherche-2026-12-27.txt ; page du document bloquée) ; Acts Supplement non lu"
         url: https://mrt.tax/wp-content/uploads/2026/08/The-Income-TaxAmendment-Act-2026.pdf
         fichier: sources/tiers/mrt-income-tax-amendment-act-2026.pdf
         lecture: "scan (16 p.) de l'exemplaire authentifié par le Clerk to Parliament, hébergé par MRT Tax (tiers) ; OCR tesseract, barème relu sur l'image"

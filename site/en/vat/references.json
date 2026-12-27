@@ -224,5 +224,39 @@
     },
     "URL": "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Budget%20Speech%20FY%202026-27.pdf",
     "note": "Para. 143 on VAT: i) annual registration threshold raised by Parliament from Shs 150 million to Shs 300 million, projected yield Shs 349 billion; ii) VAT deferment extended to inputs used in iron ore processing."
+  },
+  {
+    "id": "ug-vat-amend-2025",
+    "type": "legislation",
+    "title": "Value Added Tax (Amendment) Act, 2025 (Act 17 of 2025)",
+    "publisher": "Parliament of Uganda",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          4
+        ]
+      ]
+    },
+    "URL": "https://ulii.org/en/akn/ug/act/2025/17/eng@2025-07-04",
+    "note": "Arrangement of sections and long title read in ULII search excerpts (27 December 2026); the body of the Act was not read."
+  },
+  {
+    "id": "ug-vat-amend-2026",
+    "type": "legislation",
+    "title": "Value Added Tax (Amendment) Act, 2026 (Act 14 of 2026)",
+    "publisher": "Parliament of Uganda",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          5
+        ]
+      ]
+    },
+    "URL": "https://ulii.org/en/akn/ug/act/2026/14/eng@2026-06-05",
+    "note": "Page 3 (threshold from 150 to 300 million shillings) and arrangement of sections read in ULII search excerpts (27 December 2026); the body of the Act was not read in full."
   }
 ]
