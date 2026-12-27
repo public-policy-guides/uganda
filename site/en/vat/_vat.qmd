@@ -306,6 +306,14 @@ from the rebasing itself, which raised the level of GDP: for 2020/21, the same r
 in base 2016/17 and 3.2% in base 2023/24 (calculated). No ratio is given before 2016/17, the GDP of
 earlier bases not having been read.
 
+The Statistical Abstract of the Bureau gives value added tax for 2020/21 to 2024/25 by origin: on imported
+goods, on local goods and on local services, less refunds [@ubos-abstract-2025-a66]. Its totals are lower
+than those of the revenue statistics in each year: 5,438.5 against 5,517.6 billion shillings in 2020/21,
+7,957.5 against 8,160.7 in 2024/25. The table is not consistent for two years: in 2021/22 the components
+add up to 6,147.3 billion shillings against a total of 6,227.7, and in 2022/23 the total repeats that of
+2021/22 (6,227.7) while the components add up to 6,972.0 (calculated). Neither source explains the gap
+between them.
+
 {{< include _gen/vat-yield-rendement.md >}}
 
 ## Not covered {#sec-vat-limits}

@@ -171,6 +171,8 @@ PAYE brought in 48.4 billion shillings in 1997/98, 6.0% of tax revenue, and 5,38
 [@ubos-gdp-rebased-2026, table 2.1], without linking the two bases: PAYE is about 2% of GDP in both,
 1.9% to 2.2% from 2016/17 to 2019/20 and 1.8% to 2.1% from 2020/21. For 2020/21, the same receipts are
 2.1% of GDP in base 2016/17 and 1.8% in base 2023/24 (calculated). No ratio is given before 2016/17.
+The Statistical Abstract of the Bureau gives the same amounts of PAYE for 2020/21 to 2024/25, from 3,109.1
+to 5,385.6 billion shillings [@ubos-abstract-2025-a66].
 
 {{< include _gen/pit-yield-rendement.md >}}
 

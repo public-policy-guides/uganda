@@ -91,5 +91,35 @@
     },
     "URL": "https://www.ubos.org/wp-content/uploads/statistics/06_2026AGDP_Publication_Tables_2025_26_June_Release.xls",
     "note": "Table 2.1, GDP at market prices, current prices, 2016/17-2025/26, base 2016/17. Date of issue: last saved date of the file."
+  },
+  {
+    "id": "ubos-abstract-2025-a66",
+    "type": "dataset",
+    "title": "Statistical Abstract 2025, Table A.66: Classification of Central Government Revenue 2020/21 – 2024/25 (Billion Shs.)",
+    "author": [
+      {
+        "literal": "Uganda Bureau of Statistics"
+      }
+    ],
+    "publisher": "UBOS",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "URL": "https://www.ubos.org/wp-content/uploads/statistics/12_2026Statistical_Abstract_2025_A.66_Classification_of_Central_Government_Revenue_2020_21_-_2024_25_(Billion_Shs.).xlsx",
+    "note": "Excel table of the Statistical Abstract 2025 (appendix to chapter 14, PDF page 283): PAYE; VAT on imported goods, local goods and local services, less refunds."
   }
 ]
