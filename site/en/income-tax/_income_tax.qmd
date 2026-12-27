@@ -167,11 +167,14 @@ not in it.
 PAYE brought in 48.4 billion shillings in 1997/98, 6.0% of tax revenue, and 5,385.6 billion shillings in
 2024/25, 18.2% of tax revenue. Its share rose steadily until 2013/14 (17.3%) and has since stayed between
 16.3% and 19.0%. The ratio to GDP uses the national accounts of the Uganda Bureau of Statistics, in base
-2016/17 for 2008/09 to 2019/20 [@ubos-agdp-2019, table 2.1; @ubos-agdp-2026, table 2.1] and in base
-2023/24 from 2020/21 [@ubos-gdp-rebased-2026, table 2.1], without linking the two bases. PAYE rises from
-1.2% of GDP in 2008/09 to 2.2% in 2019/20 (base 2016/17), and is 1.8% to 2.1% from 2020/21 (base
-2023/24). For 2020/21, the same receipts are 2.1% of GDP in base 2016/17 and 1.8% in base 2023/24
-(calculated). No ratio is given before 2008/09.
+1997/98 for 1997/98 to 1999/00 [@ubos-abstract-2002, table 4.1 M(a)], in base 2002 for 2000/01 to 2007/08
+[@ubos-abstract-2010, table 4.1 A], in base 2016/17 for 2008/09 to 2019/20 [@ubos-agdp-2019, table 2.1;
+@ubos-agdp-2026, table 2.1] and in base 2023/24 from 2020/21 [@ubos-gdp-rebased-2026, table 2.1], without
+linking the bases. PAYE rises from 0.6% of GDP in 1997/98 to 1.8% in 2007/08 (older bases), from 1.2% in
+2008/09 to 2.2% in 2019/20 (base 2016/17), and is 1.8% to 2.1% from 2020/21 (base 2023/24). The drop in
+2008/09 comes from the rebasing, which raised GDP for that year by 60%: the same receipts are 1.8% of GDP
+in base 2002 and 1.2% in base 2016/17; for 2020/21, they are 2.1% in base 2016/17 and 1.8% in base 2023/24
+(calculated).
 The Statistical Abstract of the Bureau gives the same amounts of PAYE for 2020/21 to 2024/25, from 3,109.1
 to 5,385.6 billion shillings [@ubos-abstract-2025-a66].
 

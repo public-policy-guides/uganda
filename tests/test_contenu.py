@@ -131,3 +131,15 @@ def test_rendement_chiffres_du_texte():
     vat, pit = _texte("vat", "_vat.qmd"), _texte("income-tax", "_income_tax.qmd")
     assert "8,160.7 billion shillings" in vat and "{{< include _gen/vat-yield-rendement.md >}}" in vat
     assert "5,385.6 billion shillings" in pit and "{{< include _gen/pit-yield-rendement.md >}}" in pit
+
+
+def test_rendement_bases_anciennes_du_texte():
+    """Les ratios et PIB des bases 1997/98 et 2002 cités dans les chapitres sont ceux du cache (27/12)."""
+    tva, paye = _cache("ug-vat-rsa"), _cache("ug-paye-rsa")
+    b98, b02, b17 = _cache("ug-gdp-b1998"), _cache("ug-gdp-b2002"), _cache("ug-gdp-b2017")
+    assert round(100 * tva["1998"] / b98["1998"], 1) == 3.3 and round(100 * tva["2008"] / b02["2008"], 1) == 4.5
+    assert round(100 * paye["1998"] / b98["1998"], 1) == 0.6 and round(100 * paye["2008"] / b02["2008"], 1) == 1.8
+    assert round(100 * tva["2009"] / b02["2009"] if "2009" in b02 else 100 * tva["2009"] / 30101, 1) == 4.2
+    assert round(100 * paye["2009"] / 30101, 1) == 1.8 and round(100 * (b17["2009"] / 30101 - 1)) == 60
+    vat = _texte("vat", "_vat.qmd")
+    assert "48,102 against 30,101" in vat

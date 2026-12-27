@@ -1,155 +1,213 @@
 [
-  {
-    "id": "oecd-rsa-ug",
-    "type": "dataset",
-    "title": "Revenue Statistics in Africa: Uganda – tax and non-tax revenues (SDMX data flow DF_REVUGA)",
-    "author": [
-      {
-        "literal": "OECD, African Tax Administration Forum and African Union Commission"
-      }
-    ],
-    "publisher": "OECD Data Explorer",
-    "issued": {
-      "date-parts": [
-        [
-          2026,
-          11,
-          24
-        ]
-      ]
-    },
-    "accessed": {
-      "date-parts": [
-        [
-          2026,
-          12,
-          27
-        ]
-      ]
-    },
-    "URL": "https://data-explorer.oecd.org/",
-    "note": "Flow OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA, general government (S13): value added taxes (5111), Pay-As-You-Earn (1110, national line L_1416), total tax revenue. Year Y = fiscal year (Y-1)/Y."
+ {
+  "id": "oecd-rsa-ug",
+  "type": "dataset",
+  "title": "Revenue Statistics in Africa: Uganda – tax and non-tax revenues (SDMX data flow DF_REVUGA)",
+  "author": [
+   {
+    "literal": "OECD, African Tax Administration Forum and African Union Commission"
+   }
+  ],
+  "publisher": "OECD Data Explorer",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
   },
-  {
-    "id": "ubos-gdp-rebased-2026",
-    "type": "dataset",
-    "title": "Rebased Gross Domestic Product FY 2023/24: Excel tables",
-    "author": [
-      {
-        "literal": "Uganda Bureau of Statistics"
-      }
-    ],
-    "publisher": "UBOS",
-    "issued": {
-      "date-parts": [
-        [
-          2026,
-          12,
-          3
-        ]
-      ]
-    },
-    "accessed": {
-      "date-parts": [
-        [
-          2026,
-          12,
-          27
-        ]
-      ]
-    },
-    "URL": "https://www.ubos.org/wp-content/uploads/statistics/12_2026Rebased_Gross_Domestic_Product_FY_2023-24_Excel_Tables.xls",
-    "note": "Table 2.1, GDP at market prices, current prices, 2020/21-2025/26, base 2023/24."
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
   },
-  {
-    "id": "ubos-agdp-2026",
-    "type": "dataset",
-    "title": "Annual GDP publication tables 2025/26, June release",
-    "author": [
-      {
-        "literal": "Uganda Bureau of Statistics"
-      }
-    ],
-    "publisher": "UBOS",
-    "issued": {
-      "date-parts": [
-        [
-          2026,
-          6,
-          4
-        ]
-      ]
-    },
-    "accessed": {
-      "date-parts": [
-        [
-          2026,
-          12,
-          27
-        ]
-      ]
-    },
-    "URL": "https://www.ubos.org/wp-content/uploads/statistics/06_2026AGDP_Publication_Tables_2025_26_June_Release.xls",
-    "note": "Table 2.1, GDP at market prices, current prices, 2016/17-2025/26, base 2016/17. Date of issue: last saved date of the file."
+  "URL": "https://data-explorer.oecd.org/",
+  "note": "Flow OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA, general government (S13): value added taxes (5111), Pay-As-You-Earn (1110, national line L_1416), total tax revenue. Year Y = fiscal year (Y-1)/Y."
+ },
+ {
+  "id": "ubos-gdp-rebased-2026",
+  "type": "dataset",
+  "title": "Rebased Gross Domestic Product FY 2023/24: Excel tables",
+  "author": [
+   {
+    "literal": "Uganda Bureau of Statistics"
+   }
+  ],
+  "publisher": "UBOS",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     3
+    ]
+   ]
   },
-  {
-    "id": "ubos-abstract-2025-a66",
-    "type": "dataset",
-    "title": "Statistical Abstract 2025, Table A.66: Classification of Central Government Revenue 2020/21 – 2024/25 (Billion Shs.)",
-    "author": [
-      {
-        "literal": "Uganda Bureau of Statistics"
-      }
-    ],
-    "publisher": "UBOS",
-    "issued": {
-      "date-parts": [
-        [
-          2026,
-          12
-        ]
-      ]
-    },
-    "accessed": {
-      "date-parts": [
-        [
-          2026,
-          12,
-          27
-        ]
-      ]
-    },
-    "URL": "https://www.ubos.org/wp-content/uploads/statistics/12_2026Statistical_Abstract_2025_A.66_Classification_of_Central_Government_Revenue_2020_21_-_2024_25_(Billion_Shs.).xlsx",
-    "note": "Excel table of the Statistical Abstract 2025 (appendix to chapter 14, PDF page 283): PAYE; VAT on imported goods, local goods and local services, less refunds."
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
   },
-  {
-    "id": "ubos-agdp-2019",
-    "type": "dataset",
-    "title": "Annual GDP publication tables, October 2019 release (rebased)",
-    "author": [
-      {
-        "literal": "Uganda Bureau of Statistics"
-      }
-    ],
-    "publisher": "UBOS",
-    "issued": {
-      "date-parts": [
-        [
-          2019,
-          10
-        ]
-      ]
-    },
-    "accessed": {
-      "date-parts": [
-        [
-          2026,
-          12,
-          27
-        ]
-      ]
-    },
-    "URL": "https://www.ubos.org/wp-content/uploads/statistics/AGDP_Publication_Tables_Oct_201819.xls",
-    "note": "Table 2.1, GDP at market prices, current prices, 2008/09-2018/19, base 2016/17 (first release after the rebasing)."
-  }
+  "URL": "https://www.ubos.org/wp-content/uploads/statistics/12_2026Rebased_Gross_Domestic_Product_FY_2023-24_Excel_Tables.xls",
+  "note": "Table 2.1, GDP at market prices, current prices, 2020/21-2025/26, base 2023/24."
+ },
+ {
+  "id": "ubos-agdp-2026",
+  "type": "dataset",
+  "title": "Annual GDP publication tables 2025/26, June release",
+  "author": [
+   {
+    "literal": "Uganda Bureau of Statistics"
+   }
+  ],
+  "publisher": "UBOS",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     4
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
+  },
+  "URL": "https://www.ubos.org/wp-content/uploads/statistics/06_2026AGDP_Publication_Tables_2025_26_June_Release.xls",
+  "note": "Table 2.1, GDP at market prices, current prices, 2016/17-2025/26, base 2016/17. Date of issue: last saved date of the file."
+ },
+ {
+  "id": "ubos-abstract-2025-a66",
+  "type": "dataset",
+  "title": "Statistical Abstract 2025, Table A.66: Classification of Central Government Revenue 2020/21 – 2024/25 (Billion Shs.)",
+  "author": [
+   {
+    "literal": "Uganda Bureau of Statistics"
+   }
+  ],
+  "publisher": "UBOS",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
+  },
+  "URL": "https://www.ubos.org/wp-content/uploads/statistics/12_2026Statistical_Abstract_2025_A.66_Classification_of_Central_Government_Revenue_2020_21_-_2024_25_(Billion_Shs.).xlsx",
+  "note": "Excel table of the Statistical Abstract 2025 (appendix to chapter 14, PDF page 283): PAYE; VAT on imported goods, local goods and local services, less refunds."
+ },
+ {
+  "id": "ubos-agdp-2019",
+  "type": "dataset",
+  "title": "Annual GDP publication tables, October 2019 release (rebased)",
+  "author": [
+   {
+    "literal": "Uganda Bureau of Statistics"
+   }
+  ],
+  "publisher": "UBOS",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     10
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
+  },
+  "URL": "https://www.ubos.org/wp-content/uploads/statistics/AGDP_Publication_Tables_Oct_201819.xls",
+  "note": "Table 2.1, GDP at market prices, current prices, 2008/09-2018/19, base 2016/17 (first release after the rebasing)."
+ },
+ {
+  "id": "ubos-abstract-2002",
+  "type": "book",
+  "title": "Statistical Abstract 2002",
+  "author": [
+   {
+    "literal": "Uganda Bureau of Statistics"
+   }
+  ],
+  "publisher": "UBOS",
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
+  },
+  "URL": "https://www.ubos.org/wp-content/uploads/publications/11_20262002_Statistical_Abstract.pdf",
+  "note": "Table 4.1 M(a), GDP at current market prices, fiscal years 1997/98-2001/02, base 1997/98 (million shillings)."
+ },
+ {
+  "id": "ubos-abstract-2010",
+  "type": "book",
+  "title": "Statistical Abstract 2010",
+  "author": [
+   {
+    "literal": "Uganda Bureau of Statistics"
+   }
+  ],
+  "publisher": "UBOS",
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
+  },
+  "URL": "https://web.archive.org/web/20141020062437id_/http://www.ubos.org/onlinefiles/uploads/ubos/pdf%20documents/2010StatAbstract.pdf",
+  "note": "Table 4.1 A, summary of GDP at market prices, fiscal years 2000/01-2009/10, base 2002 (billion shillings); copy in the Internet Archive."
+ }
 ]

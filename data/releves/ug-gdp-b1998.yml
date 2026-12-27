@@ -1,0 +1,14 @@
+# Manual series (ppg-manual-series): nominal GDP of Uganda at market prices, base 1997/98, fiscal years (July-June).
+# Read from the text layer of the UBOS Statistical Abstract 2002, Table 4.1 M(a) (PDF p. 186), SHA256 in
+# sources/tiers/provenance.yml. Published in million shillings, written here in billions (one decimal).
+# Only 1997/98-1999/00 are kept: 2000/01 onwards come from base 2002 (ug-gdp-b2002), so that no period sits in two
+# bases. Later Abstracts (2003-2006) revise these years; no UBOS value found for 1996/97.
+serie: ug-gdp-b1998
+titre: Nominal GDP at market prices, base 1997/98 (UBOS)
+unite: bn UGX
+perimetre: Uganda, GDP at market prices, current prices, fiscal year July-June
+base: "1997/98"
+valeurs:
+  - {periode: 1998, valeur: 7564.4, document: "UBOS, Statistical Abstract 2002", url: "https://www.ubos.org/wp-content/uploads/publications/11_20262002_Statistical_Abstract.pdf", page: "186 (PDF)", tableau: "Table 4.1 M(a), GDP at current market prices, fiscal years, GDP at market prices, 1997/98", lecture: couche_texte, releve_le: 2026-12-27, note: "printed 7,564,402 million shillings, FY 1997/98"}
+  - {periode: 1999, valeur: 8145.4, document: "UBOS, Statistical Abstract 2002", url: "https://www.ubos.org/wp-content/uploads/publications/11_20262002_Statistical_Abstract.pdf", page: "186 (PDF)", tableau: "Table 4.1 M(a), GDP at current market prices, fiscal years, GDP at market prices, 1998/99", lecture: couche_texte, releve_le: 2026-12-27, note: "printed 8,145,380 million shillings, FY 1998/99"}
+  - {periode: 2000, valeur: 8905.9, document: "UBOS, Statistical Abstract 2002", url: "https://www.ubos.org/wp-content/uploads/publications/11_20262002_Statistical_Abstract.pdf", page: "186 (PDF)", tableau: "Table 4.1 M(a), GDP at current market prices, fiscal years, GDP at market prices, 1999/00", lecture: couche_texte, releve_le: 2026-12-27, note: "printed 8,905,911 million shillings, FY 1999/00"}

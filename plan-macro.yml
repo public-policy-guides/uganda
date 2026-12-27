@@ -2,12 +2,16 @@
 # macro frame and declares the yield series. Decision Q143 a (author, 27/12/2026): VAT and PAYE only.
 # Series: data/sdmx/ (Revenue Statistics in Africa, ppg-sdmx) and data/releves/ (UBOS GDP, ppg-manual-series).
 # Years: Y = fiscal year (Y-1)/Y (July-June). English labels: they show in the tables of the English edition.
-# GDP by base: ratios are computed within a base only (base 2016/17 for 2008/09-2025/26, base 2023/24 for
-# 2020/21-2025/26); no linking of the two bases.
+# GDP by base: ratios are computed within a base only (base 1997/98 for 1997/98-1999/00, base 2002 for
+# 2000/01-2007/08, base 2016/17 for 2008/09-2025/26, base 2023/24 for 2020/21-2025/26); no linking of bases.
+# NSSF and SCG series (27/12/2026) are attached here as data; their chapters carry no yield block (Q143 a: VAT
+# and PAYE only).
 
 titre: National accounts plan — Uganda
 pays: UG
 series_pib:
+  "1997/98": ug-gdp-b1998
+  "2002": ug-gdp-b2002
   "2016/17": ug-gdp-b2017
   "2023/24": ug-gdp-b2024
 base_pib: "2023/24"
@@ -22,6 +26,8 @@ rattachements:
     libelle_operation: taxes on income
     serie_rendement: ug-paye-rsa
     ruptures:
+      "2001": "GDP in base 2002 for 2000/01-2007/08, in base 1997/98 before (no linking)"
+      "2009": "GDP in base 2016/17 for 2008/09-2019/20, in base 2002 before (no linking)"
       "2021": "GDP in base 2023/24 from 2020/21, in base 2016/17 for 2008/09-2019/20 (no linking)"
     denominateurs: [recettes_fiscales]
     volume: income-tax
@@ -33,6 +39,8 @@ rattachements:
     libelle_operation: value added type taxes
     serie_rendement: ug-vat-rsa
     ruptures:
+      "2001": "GDP in base 2002 for 2000/01-2007/08, in base 1997/98 before (no linking)"
+      "2009": "GDP in base 2016/17 for 2008/09-2019/20, in base 2002 before (no linking)"
       "2021": "GDP in base 2023/24 from 2020/21, in base 2016/17 for 2008/09-2019/20 (no linking)"
     denominateurs: [recettes_fiscales]
     volume: vat
@@ -41,10 +49,10 @@ rattachements:
   - ref: nssf
     libelle: NSSF contributions
     operation: D.61
-    serie_rendement:     # a_reconstituer: NSSF outside general government; Revenue Statistics in Africa records no contribution
+    serie_rendement: ug-nssf-contributions   # NSSF accounts; outside general government, not in RSA tax revenue
 
   - ref: senior-citizens-grant
     libelle: Senior Citizens' Grant
     categorie: prestation
     operation: D.62
-    serie_rendement:     # a_reconstituer: amounts in budget documents and ministry statements only
+    serie_rendement: ug-scg-paid   # SAGE funds paid, MGLSD Statistical Abstract 2023/24 (2021/22-2023/24 only)

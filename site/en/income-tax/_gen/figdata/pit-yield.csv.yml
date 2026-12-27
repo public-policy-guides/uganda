@@ -1,4 +1,4 @@
-series: [ug-paye-rsa, ug-tax-revenue-rsa, ug-gdp-b2017, ug-gdp-b2024]
+series: [ug-paye-rsa, ug-tax-revenue-rsa, ug-gdp-b1998, ug-gdp-b2002, ug-gdp-b2017, ug-gdp-b2024]
 sources: []
 fiches: []
 caveats: []

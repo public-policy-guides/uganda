@@ -1,3 +1,3 @@
 volume,slug,nature,verdict,denominateurs,vues,series,unites,libelles,exemption,defects
-en/income-tax,pit-yield,taux,sans_objet,,,ug-paye-rsa ug-tax-revenue-rsa ug-gdp-b2017 ug-gdp-b2024,bn UGX ; bn UGX ; bn UGX ; bn UGX, :: Shares (%),,
-en/vat,vat-yield,taux,sans_objet,,,ug-vat-rsa ug-tax-revenue-rsa ug-gdp-b2017 ug-gdp-b2024,bn UGX ; bn UGX ; bn UGX ; bn UGX, :: Shares (%),,
+en/income-tax,pit-yield,taux,sans_objet,,,ug-paye-rsa ug-tax-revenue-rsa ug-gdp-b1998 ug-gdp-b2002 ug-gdp-b2017 ug-gdp-b2024,bn UGX ; bn UGX ; bn UGX ; bn UGX ; bn UGX ; bn UGX, :: Shares (%),,
+en/vat,vat-yield,taux,sans_objet,,,ug-vat-rsa ug-tax-revenue-rsa ug-gdp-b1998 ug-gdp-b2002 ug-gdp-b2017 ug-gdp-b2024,bn UGX ; bn UGX ; bn UGX ; bn UGX ; bn UGX ; bn UGX, :: Shares (%),,

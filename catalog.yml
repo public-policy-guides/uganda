@@ -73,3 +73,59 @@
     - "2008/09-2015/16 from the October 2019 release (back-cast of the rebasing, not republished by later releases); 2016/17 identical in both releases, later years revised (2017/18: 119 906.7 in 2019, 120 484.8 in 2026)."
     - "Manual series data/releves/ug-gdp-b2017.yml (cells read from the Excel file, SHA256 in sources/tiers/provenance.yml)."
     - "Last release in base 2016/17 before the rebasing of December 2026; base 2009/10 and earlier bases not read."
+
+- id: ug.gdp_b2002
+  titre: Nominal GDP at market prices, base 2002
+  unite: bn UGX
+  perimetre: Uganda, fiscal years 2000/01-2007/08
+  frequence: A
+  base: "2002"
+  famille: pib_nominal
+  sources:
+    - nom: UBOS, Statistical Abstract 2010, Table 4.1 A (fiscal year, current prices)
+      url: https://web.archive.org/web/20141020062437id_/http://www.ubos.org/onlinefiles/uploads/ubos/pdf%20documents/2010StatAbstract.pdf
+      consulte_le: 2026-12-27
+  caveats:
+    - "Manual series data/releves/ug-gdp-b2002.yml (text layer of the PDF, SHA256 in sources/tiers/provenance.yml)."
+    - "Kept for 2000/01-2007/08 only (2008/09 onwards: base 2016/17). The Statistical Abstract 2008 gives identical values for 2000/01-2005/06 and earlier estimates for 2006/07-2007/08."
+
+- id: ug.gdp_b1998
+  titre: Nominal GDP at market prices, base 1997/98
+  unite: bn UGX
+  perimetre: Uganda, fiscal years 1997/98-1999/00
+  frequence: A
+  base: "1997/98"
+  famille: pib_nominal
+  sources:
+    - nom: UBOS, Statistical Abstract 2002, Table 4.1 M(a) (fiscal years, million shillings)
+      url: https://www.ubos.org/wp-content/uploads/publications/11_20262002_Statistical_Abstract.pdf
+      consulte_le: 2026-12-27
+  caveats:
+    - "Manual series data/releves/ug-gdp-b1998.yml; published in million UGX, converted to billions."
+    - "Kept for 1997/98-1999/00 only (2000/01 onwards: base 2002); later Abstracts (2003-2006) revise these years. No UBOS value found for 1996/97."
+
+- id: ug.nssf_contributions
+  titre: Contributions received by the NSSF
+  unite: bn UGX
+  perimetre: "Uganda, National Social Security Fund, members' contributions received, fiscal years 2011/12-2024/25"
+  frequence: A
+  sources:
+    - nom: NSSF Uganda, Annual Reports 2016-2017 and audited financial statements 2018/19-2024/25
+      url: https://www.nssfug.org/media-center/reports/annual-reports/
+      consulte_le: 2026-12-27
+  caveats:
+    - "Manual series data/releves/ug-nssf-contributions.yml (text layer, SHA256 in sources/tiers/provenance.yml)."
+    - "NSSF is outside general government: Revenue Statistics in Africa records no social contribution for Uganda; the series is not a tax and is not part of tax revenue."
+    - "2025/26 not kept: the statements split mandatory and voluntary contributions from 2025/26 and restate 2024/25."
+
+- id: ug.scg_paid
+  titre: SAGE funds paid to beneficiaries (Senior Citizens' Grant)
+  unite: bn UGX
+  perimetre: "Uganda, Senior Citizens' Grant (SAGE programme), amounts paid, fiscal years 2021/22-2023/24"
+  frequence: A
+  sources:
+    - nom: MGLSD, Statistical Abstract 2023/24, Table 66
+      url: https://web.archive.org/web/20260312152106id_/https://mglsd.go.ug/wp-content/uploads/2026/01/Final-Copy_Statistical-Abstract-2023-24-1.pdf
+      consulte_le: 2026-12-27
+  caveats:
+    - "Manual series data/releves/ug-scg-paid.yml; amounts paid, not budgeted; only three years published as an annual series."

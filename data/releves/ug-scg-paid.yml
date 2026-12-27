@@ -1,0 +1,13 @@
+# Manual series (ppg-manual-series): SAGE funds paid to beneficiaries (Senior Citizens' Grant), fiscal years (July-June),
+# billion shillings, one decimal. Read from the Ministry of Gender, Labour and Social Development, Statistical Abstract
+# 2023/24, Table 66 (PDF p. 85, source of the table: MGLSD SAGE Programme), Wayback copy of 12/03/2026, SHA256 in
+# sources/tiers/provenance.yml. Amounts paid (not budgeted). Only three years published as an annual series; the
+# budget speeches give cumulative figures only (not comparable).
+serie: ug-scg-paid
+titre: SAGE funds paid to beneficiaries (Senior Citizens' Grant)
+unite: bn UGX
+perimetre: Uganda, Senior Citizens' Grant (SAGE programme), amounts paid to beneficiaries in the fiscal year
+valeurs:
+  - {periode: 2022, valeur: 103.1, document: "MGLSD, Statistical Abstract 2023/24", url: "https://web.archive.org/web/20260312152106id_/https://mglsd.go.ug/wp-content/uploads/2026/01/Final-Copy_Statistical-Abstract-2023-24-1.pdf", page: "85 (PDF)", tableau: "Table 66, Amount of SAGE funds paid to beneficiaries, Grand Total, 2021/22", lecture: couche_texte, releve_le: 2026-12-27, note: "printed 103,140,607,200 shillings"}
+  - {periode: 2023, valeur: 102.1, document: "MGLSD, Statistical Abstract 2023/24", url: "https://web.archive.org/web/20260312152106id_/https://mglsd.go.ug/wp-content/uploads/2026/01/Final-Copy_Statistical-Abstract-2023-24-1.pdf", page: "85 (PDF)", tableau: "Table 66, Amount of SAGE funds paid to beneficiaries, Grand Total, 2022/23", lecture: couche_texte, releve_le: 2026-12-27, note: "printed 102,120,489,900 shillings"}
+  - {periode: 2024, valeur: 101.3, document: "MGLSD, Statistical Abstract 2023/24", url: "https://web.archive.org/web/20260312152106id_/https://mglsd.go.ug/wp-content/uploads/2026/01/Final-Copy_Statistical-Abstract-2023-24-1.pdf", page: "85 (PDF)", tableau: "Table 66, Amount of SAGE funds paid to beneficiaries, Grand Total, 2023/24", lecture: couche_texte, releve_le: 2026-12-27, note: "printed 101,253,122,550 shillings"}
