@@ -1,0 +1,10 @@
+series: ug-paye-rsa
+url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA/all?format=csvfilewithlabels&startPeriod=1998&endPeriod=2025
+retrieved_at: '2026-12-27T09:02:06'
+last_modified: '2026-11-24'
+vintage: '2026-11-24'
+raw_sha256: 6ebceff52e0dc85cdf16db026f4d3dadd7922338e0a23b690ed11bff07e2d975
+raw_path: ~/.cache/ppg/sdmx/6ebceff52e0dc85cdf16db026f4d3dadd7922338e0a23b690ed11bff07e2d975.csv
+spec_sha256: 508b792346ad3a110bb0c050c0148d58dcd97cbdc41f74b937df8f3d48d36286
+cache_sha256: 65a73d392be1005ea6013e3b0f93119391c4f6a24a43afa05d4594e117500b47
+observations: 28

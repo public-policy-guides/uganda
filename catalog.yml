@@ -1,0 +1,71 @@
+# Catalogue of the macro series of Uganda (socle.serie.charger_catalogue). Decision Q143 a (author, 27/12/2026).
+# Covers every series in data/seriescache/: SDMX flows (data/sdmx/, ppg-sdmx) and manual series (data/releves/,
+# ppg-manual-series). Years: Y = fiscal year (Y-1)/Y (July-June) everywhere.
+
+- id: ug.vat_rsa
+  titre: Value added tax, Revenue Statistics in Africa
+  unite: bn UGX
+  perimetre: "Uganda, general government (S13), VAT total (5111), fiscal years; VAT replaced the sales tax and the commercial transactions levy on 1 July 1996, so the series starts with 1996/97"
+  frequence: A
+  sources:
+    - nom: OECD/ATAF/AUC, Revenue Statistics in Africa, SDMX flow DF_REVUGA, T_5111/_T/S13
+      url: https://data-explorer.oecd.org/
+      consulte_le: 2026-12-27
+  caveats:
+    - "Spec data/sdmx/ug-vat-rsa.yml, provenance data/sdmx/provenance/ug-vat-rsa.yml; published in million UGX, converted to billions."
+    - "Line 5111 before 1996/97 holds the taxes that VAT replaced: not kept."
+
+- id: ug.paye_rsa
+  titre: Pay-As-You-Earn (PAYE), Revenue Statistics in Africa
+  unite: bn UGX
+  perimetre: "Uganda, general government (S13), national line L_1416 « Pay-As-You-Earn (PAYE) » of 1110 (taxes on income of individuals), fiscal years"
+  frequence: A
+  sources:
+    - nom: OECD/ATAF/AUC, Revenue Statistics in Africa, SDMX flow DF_REVUGA, T_1110/L_1416/S13
+      url: https://data-explorer.oecd.org/
+      consulte_le: 2026-12-27
+  caveats:
+    - "Spec data/sdmx/ug-paye-rsa.yml; published in million UGX, converted to billions."
+    - "PAYE only: withholding taxes on individuals and the income tax of individuals by assessment are other lines of 1110. Local service tax (local governments) not included."
+
+- id: ug.tax_revenue_rsa
+  titre: Total tax revenue, Revenue Statistics in Africa
+  unite: bn UGX
+  perimetre: "Uganda, general government (S13), total tax revenue, fiscal years; no social security contributions recorded (NSSF outside general government)"
+  frequence: A
+  sources:
+    - nom: OECD/ATAF/AUC, Revenue Statistics in Africa, SDMX flow DF_REVUGA, _T/_T/S13
+      url: https://data-explorer.oecd.org/
+      consulte_le: 2026-12-27
+  caveats:
+    - "Spec data/sdmx/ug-tax-revenue-rsa.yml; published in million UGX, converted to billions."
+
+- id: ug.gdp_b2024
+  titre: Nominal GDP at market prices, base 2023/24
+  unite: bn UGX
+  perimetre: Uganda, fiscal years 2020/21-2025/26
+  frequence: A
+  base: "2023/24"
+  famille: pib_nominal
+  sources:
+    - nom: UBOS, Rebased Gross Domestic Product FY 2023/24, Excel tables (3 December 2026), sheet « GDP CP », Table 2.1
+      url: https://www.ubos.org/wp-content/uploads/statistics/12_2026Rebased_Gross_Domestic_Product_FY_2023-24_Excel_Tables.xls
+      consulte_le: 2026-12-27
+  caveats:
+    - "Manual series data/releves/ug-gdp-b2024.yml (cells read from the Excel file, SHA256 in sources/tiers/provenance.yml)."
+    - "Rebasing raised GDP 2023/24 from 203 708 to 235 592 bn UGX (+15.7 %): ratios are never computed across bases."
+
+- id: ug.gdp_b2017
+  titre: Nominal GDP at market prices, base 2016/17
+  unite: bn UGX
+  perimetre: Uganda, fiscal years 2016/17-2025/26
+  frequence: A
+  base: "2016/17"
+  famille: pib_nominal
+  sources:
+    - nom: UBOS, Annual GDP publication tables 2025/26, June release, sheet « GDP CP », Table 2.1
+      url: https://www.ubos.org/wp-content/uploads/statistics/06_2026AGDP_Publication_Tables_2025_26_June_Release.xls
+      consulte_le: 2026-12-27
+  caveats:
+    - "Manual series data/releves/ug-gdp-b2017.yml (cells read from the Excel file, SHA256 in sources/tiers/provenance.yml)."
+    - "Last release in base 2016/17 before the rebasing of December 2026; earlier bases (2009/10 and before) not read."

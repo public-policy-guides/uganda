@@ -114,3 +114,20 @@ def test_scg_conforme_au_dispositif():
     texte = _texte("senior-citizens-grant", "_senior_citizens_grant.qmd")
     assert f"{p['montant_mensuel']:,} shillings" in texte
     assert f"aged {p['age_eligibilite']} and above" in texte or f"{p['age_eligibilite']} and above" in texte
+
+
+def _cache(serie):
+    lignes = (RACINE / "data" / "seriescache" / f"{serie}.csv").read_text(encoding="utf-8").splitlines()[1:]
+    return {l.split(",")[0]: float(l.split(",")[1]) for l in lignes}
+
+
+def test_rendement_chiffres_du_texte():
+    """Les montants du rendement cités dans les chapitres sont ceux du cache (Q143 a)."""
+    tva, paye, rf = _cache("ug-vat-rsa"), _cache("ug-paye-rsa"), _cache("ug-tax-revenue-rsa")
+    assert (tva["1997"], tva["2025"]) == (213.7, 8160.7)
+    assert (paye["1998"], paye["2025"]) == (48.4, 5385.6)
+    assert round(100 * tva["2025"] / rf["2025"], 1) == 27.6
+    assert round(100 * paye["2025"] / rf["2025"], 1) == 18.2
+    vat, pit = _texte("vat", "_vat.qmd"), _texte("income-tax", "_income_tax.qmd")
+    assert "8,160.7 billion shillings" in vat and "{{< include _gen/vat-yield-rendement.md >}}" in vat
+    assert "5,385.6 billion shillings" in pit and "{{< include _gen/pit-yield-rendement.md >}}" in pit

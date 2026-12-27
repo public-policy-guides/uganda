@@ -1,0 +1,15 @@
+# SDMX series (ppg-sdmx refresh): Pay-As-You-Earn (PAYE) of Uganda, OECD/ATAF/AUC, Revenue Statistics in Africa
+# (classified in 1110 « taxes on income and profits of individuals », national line L_1416).
+# Decision Q143 a (author, 27/12/2026): yield of the `income-tax` attachment (plan-macro.yml).
+# Year Y of the flow = fiscal year (Y-1)/Y (July-June). Starts with 1997/98, the first year of the Income Tax Act 1997
+# (the chapter covers the Act from 1997; earlier amounts not shown).
+series: ug-paye-rsa
+dataflow: OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA
+filters: {MEASURE: TAX_REV, STANDARD_REVENUE: T_1110, SECTOR: S13, CTRY_SPECIFIC_REVENUE: L_1416, UNIT_MEASURE: UGX, FREQ: A}
+expect: {UNIT_MULT: "6"}
+start: 1998
+end: 2025
+scale: 0.001
+decimals: 1
+source: OECD/ATAF/AUC, Revenue Statistics in Africa, flow DF_REVUGA, T_1110/L_1416/S13 (PAYE)
+checks: {2000: 83471, 2010: 657920, 2015: 1613243, 2020: 3039830, 2024: 4959743}

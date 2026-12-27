@@ -154,6 +154,26 @@ The 2026 schedule removes the tax on a wage of 300,000 shillings and lowers it b
 on every wage above 485,000. Where the Local Service Tax is assessed net of PAYE, a lower PAYE can move the
 wage into a higher bracket of the local tax, as at 1,000,000 shillings.
 
+## What PAYE yields {#sec-pit-yield}
+
+The revenue statistics that the OECD, the African Tax Administration Forum and the African Union
+Commission publish for Uganda record PAYE as a line of its own among the taxes on the income of
+individuals [@oecd-rsa-ug]. The series starts here with 1997/98, the first year of the Income Tax Act
+1997. Each year is a fiscal year, July to June, labelled in the figure by the year in which it ends
+(2025 for 2024/25). The line covers the tax withheld on employment income only: the Local Service Tax,
+levied by local governments, and the tax of individuals paid on assessment or by other withholdings are
+not in it.
+
+PAYE brought in 48.4 billion shillings in 1997/98, 6.0% of tax revenue, and 5,385.6 billion shillings in
+2024/25, 18.2% of tax revenue. Its share rose steadily until 2013/14 (17.3%) and has since stayed between
+16.3% and 19.0%. The ratio to GDP uses the national accounts of the Uganda Bureau of Statistics, in base
+2016/17 for 2016/17 to 2019/20 [@ubos-agdp-2026, table 2.1] and in base 2023/24 from 2020/21
+[@ubos-gdp-rebased-2026, table 2.1], without linking the two bases: PAYE is about 2% of GDP in both,
+1.9% to 2.2% from 2016/17 to 2019/20 and 1.8% to 2.1% from 2020/21. For 2020/21, the same receipts are
+2.1% of GDP in base 2016/17 and 1.8% in base 2023/24 (calculated). No ratio is given before 2016/17.
+
+{{< include _gen/pit-yield-rendement.md >}}
+
 ## Not covered {#sec-pit-limits}
 
 This chapter does not yet cover the Act of 1997 as published in the Acts Supplement (the schedule is read

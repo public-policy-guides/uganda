@@ -1,0 +1,10 @@
+series: ug-tax-revenue-rsa
+url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA/all?format=csvfilewithlabels&startPeriod=1992&endPeriod=2025
+retrieved_at: '2026-12-27T09:02:06'
+last_modified: '2026-11-24'
+vintage: '2026-11-24'
+raw_sha256: 471f533517f64030d1777721f7304eed1bffd08dbd1ddffd81a6165559be704d
+raw_path: ~/.cache/ppg/sdmx/471f533517f64030d1777721f7304eed1bffd08dbd1ddffd81a6165559be704d.csv
+spec_sha256: 4ae3b086a439bbeeedbdd7e705bfd990ebb49000464da55947a036e68e53a27e
+cache_sha256: c60bc0f90f04c5aefda2f04d32c986c4eb5c9610a567cc81dc2dfc19f5d10d1a
+observations: 34

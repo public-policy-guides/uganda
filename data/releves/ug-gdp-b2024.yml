@@ -1,0 +1,16 @@
+# Manual series (ppg-manual-series): nominal GDP of Uganda at market prices, base 2023/24, fiscal years (July-June).
+# Read from the cells of 12_2026Rebased_Gross_Domestic_Product_FY_2023-24_Excel_Tables.xls (sheet « GDP CP », Table 2.1, row « GDP at market prices »), SHA256 c9fe603990de90a0…
+# (sources/tiers/provenance.yml). Period Y = fiscal year (Y-1)/Y, as in Revenue Statistics in Africa (decision Q143 a).
+# Values as published, in billion shillings, rounded to one decimal.
+serie: ug-gdp-b2024
+titre: Nominal GDP at market prices, base 2023/24 (UBOS)
+unite: bn UGX
+perimetre: Uganda, GDP at market prices, current prices, fiscal year July-June
+base: "2023/24"
+valeurs:
+  - {periode: 2021, valeur: 171523.1, document: "UBOS, Rebased Gross Domestic Product FY 2023/24, Excel tables (released 3 December 2026)", url: "https://www.ubos.org/wp-content/uploads/statistics/12_2026Rebased_Gross_Domestic_Product_FY_2023-24_Excel_Tables.xls", page: "GDP CP", tableau: "Table 2.1, GDP at market prices, 2020/21", lecture: couche_texte, releve_le: 2026-12-27, note: "cell value 171523.0705, FY 2020/21"}
+  - {periode: 2022, valeur: 188222.8, document: "UBOS, Rebased Gross Domestic Product FY 2023/24, Excel tables (released 3 December 2026)", url: "https://www.ubos.org/wp-content/uploads/statistics/12_2026Rebased_Gross_Domestic_Product_FY_2023-24_Excel_Tables.xls", page: "GDP CP", tableau: "Table 2.1, GDP at market prices, 2021/22", lecture: couche_texte, releve_le: 2026-12-27, note: "cell value 188222.8040, FY 2021/22"}
+  - {periode: 2023, valeur: 211647.4, document: "UBOS, Rebased Gross Domestic Product FY 2023/24, Excel tables (released 3 December 2026)", url: "https://www.ubos.org/wp-content/uploads/statistics/12_2026Rebased_Gross_Domestic_Product_FY_2023-24_Excel_Tables.xls", page: "GDP CP", tableau: "Table 2.1, GDP at market prices, 2022/23", lecture: couche_texte, releve_le: 2026-12-27, note: "cell value 211647.3726, FY 2022/23"}
+  - {periode: 2024, valeur: 235591.2, document: "UBOS, Rebased Gross Domestic Product FY 2023/24, Excel tables (released 3 December 2026)", url: "https://www.ubos.org/wp-content/uploads/statistics/12_2026Rebased_Gross_Domestic_Product_FY_2023-24_Excel_Tables.xls", page: "GDP CP", tableau: "Table 2.1, GDP at market prices, 2023/24", lecture: couche_texte, releve_le: 2026-12-27, note: "cell value 235591.1506, FY 2023/24"}
+  - {periode: 2025, valeur: 262420.2, document: "UBOS, Rebased Gross Domestic Product FY 2023/24, Excel tables (released 3 December 2026)", url: "https://www.ubos.org/wp-content/uploads/statistics/12_2026Rebased_Gross_Domestic_Product_FY_2023-24_Excel_Tables.xls", page: "GDP CP", tableau: "Table 2.1, GDP at market prices, 2024/25", lecture: couche_texte, releve_le: 2026-12-27, note: "cell value 262420.2436, FY 2024/25"}
+  - {periode: 2026, valeur: 288021.0, document: "UBOS, Rebased Gross Domestic Product FY 2023/24, Excel tables (released 3 December 2026)", url: "https://www.ubos.org/wp-content/uploads/statistics/12_2026Rebased_Gross_Domestic_Product_FY_2023-24_Excel_Tables.xls", page: "GDP CP", tableau: "Table 2.1, GDP at market prices, 2025/26", lecture: couche_texte, releve_le: 2026-12-27, note: "cell value 288020.9890, FY 2025/26"}

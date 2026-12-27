@@ -288,10 +288,30 @@ value added tax measure that the Budget Speech lists as approved by Parliament i
 deferment of tax to inputs used in iron ore processing [@ug-budget-speech-2026, para. 143 ii)]. Whether
 the measures of the Bill were enacted in these terms is not established.
 
+## What the tax yields {#sec-vat-yield}
+
+The revenue statistics that the OECD, the African Tax Administration Forum and the African Union
+Commission publish for Uganda give the receipts of value added tax from its first year, 1996/97
+[@oecd-rsa-ug]. Each year is a fiscal year, July to June; the figure labels it by the year in which it
+ends (2025 for 2024/25). In 1996/97 the tax brought in 213.7 billion shillings, 29.1% of tax revenue;
+in 2024/25, 8,160.7 billion shillings, 27.6% of tax revenue. Its share stayed between 31.3% and 34.3% from
+1997/98 to 2017/18 and has declined since, to 30.8% in 2018/19 and 27.6% in 2024/25.
+
+The ratio to GDP uses the national accounts of the Uganda Bureau of Statistics, which give GDP in two
+bases over the period: base 2016/17 for 2016/17 to 2025/26 [@ubos-agdp-2026, table 2.1] and base 2023/24,
+published in December 2026, for 2020/21 to 2025/26 [@ubos-gdp-rebased-2026, table 2.1]. Each year
+takes the most recent base that covers it, without linking the two: the ratio is 3.4% to 3.8% of GDP from
+2016/17 to 2019/20 (base 2016/17) and 3.1% to 3.3% from 2020/21 (base 2023/24). Part of the fall comes
+from the rebasing itself, which raised the level of GDP: for 2020/21, the same receipts are 3.7% of GDP
+in base 2016/17 and 3.2% in base 2023/24 (calculated). No ratio is given before 2016/17, the GDP of
+earlier bases not having been read.
+
+{{< include _gen/vat-yield-rendement.md >}}
+
 ## Not covered {#sec-vat-limits}
 
 This chapter does not yet cover the tax that value added tax replaced in 1996; the Statute of 1996 as
 originally published and the rate applied between 1996 and 2005; the official text of the 2023 revised
 edition (the Act is read in a consolidation as at 1 July 2025); the Acts of 2025 and 2026 as assented;
 the date of introduction of the 6% withholding; the deferment of tax on equipment and the refund
-schemes; and the yield of the tax.
+schemes; and the ratio of its yield to GDP before 2016/17.

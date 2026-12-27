@@ -1,0 +1,14 @@
+# SDMX series (ppg-sdmx refresh): value added tax (5111) of Uganda, OECD/ATAF/AUC, Revenue Statistics in Africa.
+# Decision Q143 a (author, 27/12/2026): yield of the `vat` attachment (plan-macro.yml).
+# Year Y of the flow = fiscal year (Y-1)/Y (July-June). VAT replaced the sales tax and the commercial transactions
+# levy on 1 July 1996: the series starts with FY 1996/97 (year 1997); earlier 5111 amounts are the replaced taxes.
+series: ug-vat-rsa
+dataflow: OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA
+filters: {MEASURE: TAX_REV, STANDARD_REVENUE: T_5111, SECTOR: S13, CTRY_SPECIFIC_REVENUE: _T, UNIT_MEASURE: UGX, FREQ: A}
+expect: {UNIT_MULT: "6"}
+start: 1997
+end: 2025
+scale: 0.001
+decimals: 1
+source: OECD/ATAF/AUC, Revenue Statistics in Africa, flow DF_REVUGA, T_5111/S13 (VAT, total)
+checks: {2000: 329755, 2010: 1371561, 2015: 3151723, 2020: 4767650, 2024: 7320878}

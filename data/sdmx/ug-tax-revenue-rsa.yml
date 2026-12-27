@@ -1,0 +1,12 @@
+# SDMX series (ppg-sdmx refresh): total tax revenue of Uganda (general government), OECD/ATAF/AUC, Revenue Statistics
+# in Africa. Denominator « tax revenue » of plan-macro.yml (decision Q143 a). Year Y = fiscal year (Y-1)/Y.
+series: ug-tax-revenue-rsa
+dataflow: OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA
+filters: {MEASURE: TAX_REV, STANDARD_REVENUE: _T, SECTOR: S13, CTRY_SPECIFIC_REVENUE: _T, UNIT_MEASURE: UGX, FREQ: A}
+expect: {UNIT_MULT: "6"}
+start: 1992
+end: 2025
+scale: 0.001
+decimals: 1
+source: OECD/ATAF/AUC, Revenue Statistics in Africa, flow DF_REVUGA, total tax revenue/S13
+checks: {2000: 999659, 2010: 4252022, 2015: 9762430, 2020: 16019865, 2024: 26079241}
