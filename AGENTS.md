@@ -1,19 +1,26 @@
 # Consignes pour les agents — repères socio-fiscaux : Uganda
 
-Dépôt de rédaction du recueil « repères » (Uganda) sur le socle `ppg-core`.
-Dépôts voisins : `ghana`, `ethiopia`.
+Dépôt de rédaction du recueil « repères » (Ouganda) sur le socle `ppg-core` (`../core`), édition principale en
+anglais. Dépôts voisins : `ghana`, `ethiopia`.
 
-## Invariants
+**Règles générales** : `~/.pi/agent/AGENTS.md` (suivi des tâches, questions à l'auteur, délégation, mémoire, `~/data`,
+mode autonome) et les conventions du socle, `../core/docs/conventions/` : `socle-et-surcharges.md` (agents, scripts),
+`rendre-compte.md`, `sources-citations-datation.md`, `sources-tierces.md`, `chiffrement.md`, `structure-volume.md`, `arborescence-multi-book.md` (manifeste `structure-en.yml`),
+`verification.md`. Ce fichier ne garde que ce qui est propre à l'Ouganda.
 
-- **Toujours `uv run`** pour Python.
-- **Aucune affirmation sans source vérifiée.** Un chiffre n'entre dans une page que si sa source
-  est vérifiée (page ou PDF ouvert) ; les sources et leurs statuts sont tenus dans le dépôt de
-  sources, pas ici.
-- **Le manifeste est la structure** : `structure-<langue>.yml` ; `ppg-structure` en tire les
-  `_quarto.yml` et l'accueil. Ne pas éditer les `_quarto.yml` à la main.
-- **Titres et vocabulaire non français** : propositions à relire par un locuteur du pays ; ne
-  rien inventer sans source (texte officiel dans la langue).
-- **Agents du socle** : déclarés dans `socle.toml`, configurés par `ppg-agents --configure .` ;
-  ne jamais éditer `.claude/agents/`, `opencode.json` ni `.pi/settings.json` à la main.
-- **Backlog** : `docs/notes/backlog.md`, à tenir à chaque point d'arrêt.
-- **Ne committe pas** sans relecture humaine, sauf consigne explicite.
+## Particularités du dépôt
+
+- **Dépôt privé ; trois régimes de fichiers** (convention `chiffrement.md`) : en clair, `site/`, `dispositifs/`,
+  `glossaire.yml` et les `references.json` ; chiffrés par git-crypt, `docs/notes/` (backlog compris),
+  `sources/registre.yml` et `sources/tiers/**` ; locaux et ignorés, les PDF de `sources/tiers/` et `.claude/`.
+- **Sources** : les documents sont rangés dans `sources/tiers/`, leur provenance (URL, date, octets, SHA256) dans
+  `sources/tiers/provenance.yml`. Il n'y a pas de dépôt de sources sous `~/data` pour l'Ouganda.
+- **Rapports de modèles tiers** (UGAMOD/SOUTHMOD, CEQ) : pistes seulement, jamais cités (`citable: false`) ; les
+  recoupements sont dans `docs/notes/comparaison-sources-secondaires.md`.
+- **Veille des données** (catalogues, accès, lignée des enquêtes UNHS et UNPS) : dans le dépôt privé roadmap,
+  `docs/notes/donnees/uganda/` (décision Q134 a), pas ici.
+- **Textes officiels** : la Gazette est payante sur le portail UPPC (compte de l'auteur ; aucun achat sans sa
+  décision) ; ULII est souvent bloqué aux outils. Copies gratuites d'abord (Parlement, ministères, URA, Wayback).
+- **Contrôles** : `uv run pytest -q tests` et
+  `uv run ppg-verify-all --repo . --manifest structure-en.yml --root site --no-render`.
+- **Backlog** : `docs/notes/backlog.md`, tenu à chaque point d'arrêt.
