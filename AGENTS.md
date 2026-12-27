@@ -14,7 +14,8 @@ mode autonome) et les conventions du socle, `../core/docs/conventions/` : `socle
   `glossaire.yml` et les `references.json` ; chiffrés par git-crypt, `docs/notes/` (backlog compris),
   `sources/registre.yml` et `sources/tiers/**` ; locaux et ignorés, les PDF de `sources/tiers/` et `.claude/`.
 - **Sources** : les documents sont rangés dans `sources/tiers/`, leur provenance (URL, date, octets, SHA256) dans
-  `sources/tiers/provenance.yml`. Il n'y a pas de dépôt de sources sous `~/data` pour l'Ouganda.
+  `sources/tiers/provenance.yml`. Dépôt de sources du pays créé le 27/12 (GUI-33) : `~/data/policy-guides-sources/uganda` (dépôt privé
+  benjello/policy-guides-sources-uganda, vide ; migration éventuelle des PDF de `sources/tiers/` non décidée).
 - **Rapports de modèles tiers** (UGAMOD/SOUTHMOD, CEQ) : pistes seulement, jamais cités (`citable: false`) ; les
   recoupements sont dans `docs/notes/comparaison-sources-secondaires.md`.
 - **Veille des données** (catalogues, accès, lignée des enquêtes UNHS et UNPS) : dans le dépôt privé roadmap,
