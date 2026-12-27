@@ -312,8 +312,12 @@ goods, on local goods and on local services, less refunds [@ubos-abstract-2025-a
 than those of the revenue statistics in each year: 5,438.5 against 5,517.6 billion shillings in 2020/21,
 7,957.5 against 8,160.7 in 2024/25. The table is not consistent for two years: in 2021/22 the components
 add up to 6,147.3 billion shillings against a total of 6,227.7, and in 2022/23 the total repeats that of
-2021/22 (6,227.7) while the components add up to 6,972.0 (calculated). Neither source explains the gap
-between them.
+2021/22 (6,227.7) while the components add up to 6,972.0 (calculated). The revenue statistics break the tax
+down by lines of their own, among them value added tax on imports and refunds [@oecd-rsa-ug]. Their
+amounts on imports are those of the Statistical Abstract in every year, and their domestic amounts are the
+same in 2021/22 and 2022/23 and close in the other years (within 2%); but the refunds they deduct are
+smaller in every year, by 71 to 111 billion shillings, which accounts for most of the gap (calculated).
+Neither source says why the refunds differ.
 
 {{< include _gen/vat-yield-rendement.md >}}
 
