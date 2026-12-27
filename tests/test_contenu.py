@@ -170,3 +170,12 @@ def test_montants_nssf_scg_du_texte():
     scg = _texte("senior-citizens-grant", "_senior_citizens_grant.qmd")
     assert "2,127.8 billion" in pen and "{{< include _gen/pen-amounts-rendement.md >}}" in pen
     assert "101.3 billion in 2023/24" in scg and "{{< include _gen/scg-amounts-rendement.md >}}" in scg
+
+
+def test_prestations_nssf_du_texte():
+    """Prestations NSSF citées au chapitre (27/12 soir) : celles du cache ; rupture de 2021/22."""
+    b = _cache("ug-nssf-benefits")
+    assert (b["2012"], b["2021"], b["2022"], b["2025"]) == (101.4, 642.3, 1189.5, 1322.6)
+    pen = _texte("pension-contributions", "_pensions.qmd")
+    for t in ("101.4 billion", "1,322.6 billion", "from 642.3 to 1,189.5 billion", "436.1 billion"):
+        assert t in pen

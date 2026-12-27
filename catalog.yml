@@ -118,6 +118,19 @@
     - "NSSF is outside general government: Revenue Statistics in Africa records no social contribution for Uganda; the series is not a tax and is not part of tax revenue."
     - "2025/26 not kept: the statements split mandatory and voluntary contributions from 2025/26 and restate 2024/25."
 
+- id: ug.nssf_benefits
+  titre: Benefits paid by the NSSF to members
+  unite: bn UGX
+  perimetre: "Uganda, National Social Security Fund, benefits paid to members, fiscal years 2011/12-2024/25"
+  frequence: A
+  sources:
+    - nom: NSSF Uganda, Annual Reports 2016 and 2018 and audited financial statements 2018/19-2024/25
+      url: https://www.nssfug.org/media-center/reports/annual-reports/
+      consulte_le: 2026-12-27
+  caveats:
+    - "Manual series data/releves/ug-nssf-benefits.yml (text layer, SHA256 in sources/tiers/provenance.yml)."
+    - "Break in 2021/22: mid-term benefits (NSSF (Amendment) Act 2022) paid 440.6 bn that year (financial statements 2021/22, members' fund note)."
+
 - id: ug.scg_paid
   titre: SAGE funds paid to beneficiaries (Senior Citizens' Grant)
   unite: bn UGX

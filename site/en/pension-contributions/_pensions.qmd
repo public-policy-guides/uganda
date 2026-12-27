@@ -119,9 +119,15 @@ table 2.1]. For 2020/21 the same contributions are 0.9% of GDP in base 2016/17 a
 
 {{< include _gen/pen-amounts-rendement.md >}}
 
+The same statements give the benefits the Fund paid to its members: 101.4 billion shillings in 2011/12
+[@nssf-ar-2016] and 1,322.6 billion in 2024/25 [@nssf-afs-2025]. The payments nearly doubled in 2021/22,
+from 642.3 to 1,189.5 billion. The NSSF (Amendment) Act 2022, in force on 7 January 2022
+[@ug-nssf-amend-2022], opened mid-term benefits; in 2021/22 the Fund paid 436.1 billion of them at age 45
+and 4.5 billion on disability [@nssf-afs-2022, note on the members' fund].
+
 ## Not covered {#sec-pen-limits}
 
-This chapter does not yet cover the Social Security Act 1967 and the 1985 Act as published; the benefits
-of the National Social Security Fund; the commencement instrument of the Public Service Pension Fund Act;
+This chapter does not yet cover the Social Security Act 1967 and the 1985 Act as published; the benefit
+rules of the National Social Security Fund (only the amounts paid are given); the commencement instrument of the Public Service Pension Fund Act;
 the pensions of the armed forces, the police and the judiciary; or occupational schemes regulated by the
 Uganda Retirement Benefits Regulatory Authority.

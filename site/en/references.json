@@ -237,7 +237,36 @@
    ]
   },
   "URL": "https://www.nssfug.org/site/assets/files/1737/nssf_uganda_annual_report_2016.pdf",
-  "note": "Summary of the Fund's last 5-year performance (PDF p. 44): contributions collected, 2011/12-2015/16, UShs million."
+  "note": "Summary of the Fund's last 5-year performance (PDF p. 44): contributions collected and benefits paid, 2011/12-2015/16, UShs million."
+ },
+ {
+  "id": "nssf-afs-2022",
+  "type": "report",
+  "title": "Financial statements for the year ended 30 June 2022",
+  "author": [
+   {
+    "literal": "National Social Security Fund"
+   }
+  ],
+  "publisher": "National Social Security Fund",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
+  },
+  "URL": "https://www.nssfug.org/site/assets/files/1759/financial_statements_june_2022.pdf",
+  "note": "Statement of changes in net assets (PDF p. 11): contributions received and benefits paid, 2020/21 and 2021/22; members' fund note (PDF p. 62): benefits paid by type, mid-term benefits from 2021/22. UShs thousand."
  },
  {
   "id": "nssf-afs-2025",
@@ -266,7 +295,7 @@
    ]
   },
   "URL": "https://www.nssfug.org/site/assets/files/78815/financial-statements-june2025-1.pdf",
-  "note": "Statement of changes in net assets available for benefits (PDF p. 12): contributions received, 2023/24 and 2024/25, UShs thousand."
+  "note": "Statement of changes in net assets available for benefits (PDF p. 12): contributions received and benefits paid, 2023/24 and 2024/25, UShs thousand."
  },
  {
   "id": "nssf-afs-2026",
