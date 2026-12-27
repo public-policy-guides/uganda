@@ -12,10 +12,11 @@ mode autonome) et les conventions du socle, `../core/docs/conventions/` : `socle
 
 - **Dépôt privé ; trois régimes de fichiers** (convention `chiffrement.md`) : en clair, `site/`, `dispositifs/`,
   `glossaire.yml` et les `references.json` ; chiffrés par git-crypt, `docs/notes/` (backlog compris),
-  `sources/registre.yml` et `sources/tiers/**` ; locaux et ignorés, les PDF de `sources/tiers/` et `.claude/`.
-- **Sources** : les documents sont rangés dans `sources/tiers/`, leur provenance (URL, date, octets, SHA256) dans
-  `sources/tiers/provenance.yml`. Dépôt de sources du pays créé le 27/12 (GUI-33) : `~/data/policy-guides-sources/uganda` (dépôt privé
-  benjello/policy-guides-sources-uganda, vide ; migration éventuelle des PDF de `sources/tiers/` non décidée).
+  `sources/registre.yml` et `sources/tiers/**` ; locaux et ignorés, les liens (PDF) de `sources/tiers/` et `.claude/`.
+- **Sources** : provenance (URL, date, octets, SHA256) dans `sources/tiers/provenance.yml`. Dépôt de sources du pays (GUI-33, 27/12) : `~/data/policy-guides-sources/uganda` (privé,
+  benjello/policy-guides-sources-uganda). Les documents y sont rangés dans `corpus/<organisme>/` (provenance.csv) ;
+  `sources/tiers/` du guide n'en garde que des liens symboliques et `provenance.yml`. Tout nouveau document va au corpus,
+  avec sa ligne de provenance, puis son lien et son entrée dans `sources/tiers/provenance.yml`.
 - **Rapports de modèles tiers** (UGAMOD/SOUTHMOD, CEQ) : pistes seulement, jamais cités (`citable: false`) ; les
   recoupements sont dans `docs/notes/comparaison-sources-secondaires.md`.
 - **Veille des données** (catalogues, accès, lignée des enquêtes UNHS et UNPS) : dans le dépôt privé roadmap,
