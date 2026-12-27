@@ -240,7 +240,13 @@ etapes:
       sommaire : s. 1 commencement, s. 2 modification de la loi, s. 3 Schedule 3, s. 4 Schedule 4 ;
       le titre long vise à « prescribe the United Nations » (agences). Le texte des articles n'est pas
       lisible (page du document bloquée) : le sort de la règle anti-fractionnement (s. 47) du projet
-      n'est pas établi.
+      n'est pas établi. Source secondaire (EY, alerte 2025-1509 du 17/07/2025, lue le 27/12/2026) :
+      assentiment le 30/06/2025, effet le 1/07/2025 ; l'alerte décrit les Nations unies ajoutées à
+      la Schedule 2 (institutions listées, et AIEA renommée), la Schedule 3 (batteries et lanternes
+      solaires, granulés de biomasse ajoutés, billettes retirées) et le taux zéro des aéronefs
+      (Schedule 4), mais aucune modification de la s. 47 ; la s. 2 du sommaire ULII (« modification
+      de la loi ») pourrait viser la Schedule 2 ou la s. 47 : cela suggère que la règle anti-fractionnement n'a pas été
+      adoptée, sans l'établir sur le texte.
     portee: ajustement
     statut: a_reconstituer
     textes:
@@ -253,6 +259,9 @@ etapes:
         article: "cl. 1-5"
         url: "https://bills.parliament.ug/uploads/1824Value_Added_Tax%28Amendment%29_Bill%2C2025.pdf"
         fichier: sources/tiers/parl-vat-bill-2025.pdf
+      - titre: "EY Global Tax Alert 2025-1509, Uganda issues Tax Amendment Acts for 2025 (17/07/2025)"
+        url: https://taxnews.ey.com/news/2025-1509-uganda-issues-tax-amendment-acts-for-2025
+        note: source secondaire ; non conservée
 
   - id: act-2026
     periode: "1er juillet 2026 — en vigueur"
