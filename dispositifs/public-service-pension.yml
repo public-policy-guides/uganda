@@ -7,7 +7,11 @@
 # Les autres salariés relèvent du NSSF (dispositifs/nssf.yml).
 # Fiscalité : la pension est un revenu exonéré d'IR (ITA Cap. 338, s. 21(1)(m)) ; sous le PSPF Act,
 # cotisations, rendements et prestations sont exonérés (s. 62), à la différence de la cotisation
-# salariale NSSF, non déductible (ITA s. 22(3)(h)).
+# salariale NSSF, non déductible (ITA s. 22(3)(h)). L'exonération repose sur la seule s. 62 du PSPF Act
+# (« notwithstanding any written law ») : l'ITA n'a pas été modifié en ce sens (vérifié le 27/12 sur
+# l'Act 13 of 2025 et sur l'Income Tax (Amendment) Act 2026, OCR du scan MRT : ni « pension » ni
+# « retirement » ; Acts 13 et 18 of 2025 résumés ensemble par EY, source secondaire : s. 21 — Bujagali,
+# entreprises nouvelles de citoyens, s. 21(1)(ae)(vii) —, rien sur le PSPF ; corps de l'Act 18 non lu).
 
 id: public-service-pension
 titre: Pension de la fonction publique (Pensions Act, puis Public Service Pension Fund)
