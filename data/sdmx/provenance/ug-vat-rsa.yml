@@ -1,6 +1,6 @@
 series: ug-vat-rsa
 url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA/all?format=csvfilewithlabels&startPeriod=1997&endPeriod=2025
-retrieved_at: '2026-12-27T09:02:07'
+retrieved_at: '2026-12-27T09:42:58'
 last_modified: '2026-11-24'
 vintage: '2026-11-24'
 raw_sha256: 73af83926aed66fda3307d9e4140653102a41bd11ca0212973e4d2df65b4d3da

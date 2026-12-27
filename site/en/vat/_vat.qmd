@@ -322,7 +322,12 @@ down by lines of their own, among them value added tax on imports and refunds [@
 amounts on imports are those of the Statistical Abstract in every year, and their domestic amounts are the
 same in 2021/22 and 2022/23 and close in the other years (within 2%); but the refunds they deduct are
 smaller in every year, by 71 to 111 billion shillings, which accounts for most of the gap (calculated).
-Neither source says why the refunds differ.
+The revenue statistics record, apart from the refunds of value added tax, a line of tax refunds allocated
+to no tax, under other taxes: 77 to 99 billion shillings a year from 2020/21 to 2024/25 [@oecd-rsa-ug].
+Added to the refunds of value added tax, it brings the refunds of the two sources within 11 billion
+shillings of each other in 2020/21, 2021/22 and 2024/25, and within 28 billion in 2022/23 and 2023/24
+(calculated): the Statistical Abstract appears to deduct from value added tax refunds that the revenue
+statistics leave unallocated. Neither source states this treatment.
 
 {{< include _gen/vat-yield-rendement.md >}}
 

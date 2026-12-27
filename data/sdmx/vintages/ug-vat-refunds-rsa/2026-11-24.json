@@ -1,0 +1,21 @@
+{
+ "cle": "ug-vat-refunds-rsa",
+ "millesime": "2026-11-24",
+ "source": "OECD/ATAF/AUC, Revenue Statistics in Africa, flow DF_REVUGA, T_5111/L_1018/S13 (VAT refunds)",
+ "base": null,
+ "indicateur": "ug-vat-refunds-rsa",
+ "extrait_le": "2026-12-27T09:42:57",
+ "observations": {
+  "2019": -228090.262907,
+  "2020": -324360.0,
+  "2021": -303710.0,
+  "2022": -342200.0,
+  "2023": -443469.0,
+  "2024": -526000.0,
+  "2025": -618000.0
+ },
+ "couverture": {
+  "debut": "2019",
+  "fin": "2025"
+ }
+}

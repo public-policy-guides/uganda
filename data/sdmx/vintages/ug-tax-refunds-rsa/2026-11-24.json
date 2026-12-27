@@ -1,0 +1,21 @@
+{
+ "cle": "ug-tax-refunds-rsa",
+ "millesime": "2026-11-24",
+ "source": "OECD/ATAF/AUC, Revenue Statistics in Africa, flow DF_REVUGA, T_6200/L_1574/S13 (tax refunds)",
+ "base": null,
+ "indicateur": "ug-tax-refunds-rsa",
+ "extrait_le": "2026-12-27T09:42:57",
+ "observations": {
+  "2019": -105310.592305,
+  "2020": -36570.0,
+  "2021": -77170.0,
+  "2022": -96490.0,
+  "2023": -98577.0,
+  "2024": -88611.736149,
+  "2025": -94910.341694
+ },
+ "couverture": {
+  "debut": "2019",
+  "fin": "2025"
+ }
+}

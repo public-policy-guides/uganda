@@ -1,0 +1,13 @@
+# SDMX series (ppg-sdmx refresh): VAT refunds of Uganda (national line L_1018 of 5111), OECD/ATAF/AUC, Revenue
+# Statistics in Africa. Cross-check of the VAT of the UBOS Statistical Abstract (table A.66), 27/12/2026; not drawn.
+# Year Y of the flow = fiscal year (Y-1)/Y (July-June). Negative amounts (deducted from VAT).
+series: ug-vat-refunds-rsa
+dataflow: OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA
+filters: {MEASURE: TAX_REV, STANDARD_REVENUE: T_5111, SECTOR: S13, CTRY_SPECIFIC_REVENUE: L_1018, UNIT_MEASURE: UGX, FREQ: A}
+expect: {UNIT_MULT: "6"}
+start: 2019
+end: 2025
+scale: 0.001
+decimals: 1
+source: OECD/ATAF/AUC, Revenue Statistics in Africa, flow DF_REVUGA, T_5111/L_1018/S13 (VAT refunds)
+checks: {2021: -303710, 2023: -443469, 2025: -618000}

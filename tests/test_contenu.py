@@ -143,3 +143,14 @@ def test_rendement_bases_anciennes_du_texte():
     assert round(100 * paye["2009"] / 30101, 1) == 1.8 and round(100 * (b17["2009"] / 30101 - 1)) == 60
     vat = _texte("vat", "_vat.qmd")
     assert "48,102 against 30,101" in vat
+
+
+def test_remboursements_tva_du_texte():
+    """Écart des remboursements TVA RSA / UBOS A.66 et ligne « tax refunds » (6200) cités au chapitre (27/12)."""
+    vr, tr = _cache("ug-vat-refunds-rsa"), _cache("ug-tax-refunds-rsa")
+    ubos = {"2021": -386.9, "2022": -440.2, "2023": -514.7, "2024": -637.3, "2025": -723.4}  # A.66, ligne Tax refunds
+    ans = ["2021", "2022", "2023", "2024", "2025"]
+    assert round(min(-tr[a] for a in ans)) == 77 and round(max(-tr[a] for a in ans)) == 99
+    ecarts = {a: abs(ubos[a] - (vr[a] + tr[a])) for a in ans}
+    assert all(ecarts[a] < 11 for a in ("2021", "2022", "2025")) and all(10 < ecarts[a] < 28 for a in ("2023", "2024"))
+    assert round(min(vr[a] - ubos[a] for a in ans)) == 71 and round(max(vr[a] - ubos[a] for a in ans)) == 111

@@ -1,0 +1,10 @@
+series: ug-tax-refunds-rsa
+url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA/all?format=csvfilewithlabels&startPeriod=2019&endPeriod=2025
+retrieved_at: '2026-12-27T09:42:57'
+last_modified: '2026-11-24'
+vintage: '2026-11-24'
+raw_sha256: 9256e20230b98887a4cc3b2ab198485cdb9f59ce3da8f191dbbf62bb93431afd
+raw_path: ~/.cache/ppg/sdmx/9256e20230b98887a4cc3b2ab198485cdb9f59ce3da8f191dbbf62bb93431afd.csv
+spec_sha256: 0c8913b0395cabdaa9e9391b4732f09cd21cc92830f9b07d831fbb4d891a110c
+cache_sha256: 803d1d5a2d56a4488b27c3449faf85c26c4af0d98ad9f310f080c3047cec95f1
+observations: 7

@@ -1,0 +1,10 @@
+series: ug-vat-refunds-rsa
+url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA/all?format=csvfilewithlabels&startPeriod=2019&endPeriod=2025
+retrieved_at: '2026-12-27T09:42:57'
+last_modified: '2026-11-24'
+vintage: '2026-11-24'
+raw_sha256: 9256e20230b98887a4cc3b2ab198485cdb9f59ce3da8f191dbbf62bb93431afd
+raw_path: ~/.cache/ppg/sdmx/9256e20230b98887a4cc3b2ab198485cdb9f59ce3da8f191dbbf62bb93431afd.csv
+spec_sha256: 8d5e50a6e907c2c5f4e88821e3e15e80e85d83c763b10ca2e33d93a3d57764f7
+cache_sha256: e152d38322200fb348722a49fb1287e13861229004f64e1e551d3d7c2ed2cf46
+observations: 7

@@ -1,0 +1,13 @@
+# SDMX series (ppg-sdmx refresh): tax refunds not allocated to a tax (national line L_1574 of 6200 « other taxes »),
+# Uganda, OECD/ATAF/AUC, Revenue Statistics in Africa. Cross-check of the VAT of the UBOS Statistical Abstract
+# (table A.66, whose VAT refunds include them), 27/12/2026; not drawn. Year Y = fiscal year (Y-1)/Y. Negative amounts.
+series: ug-tax-refunds-rsa
+dataflow: OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA
+filters: {MEASURE: TAX_REV, STANDARD_REVENUE: T_6200, SECTOR: S13, CTRY_SPECIFIC_REVENUE: L_1574, UNIT_MEASURE: UGX, FREQ: A}
+expect: {UNIT_MULT: "6"}
+start: 2019
+end: 2025
+scale: 0.001
+decimals: 1
+source: OECD/ATAF/AUC, Revenue Statistics in Africa, flow DF_REVUGA, T_6200/L_1574/S13 (tax refunds)
+checks: {2021: -77170, 2023: -98577}

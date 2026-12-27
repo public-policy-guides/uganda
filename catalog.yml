@@ -129,3 +129,27 @@
       consulte_le: 2026-12-27
   caveats:
     - "Manual series data/releves/ug-scg-paid.yml; amounts paid, not budgeted; only three years published as an annual series."
+
+- id: ug.vat_refunds_rsa
+  titre: VAT refunds, Revenue Statistics in Africa
+  unite: bn UGX
+  perimetre: "Uganda, general government (S13), national line L_1018 « VAT refunds » of 5111, fiscal years 2018/19-2024/25 (negative)"
+  frequence: A
+  sources:
+    - nom: OECD/ATAF/AUC, Revenue Statistics in Africa, SDMX flow DF_REVUGA, T_5111/L_1018/S13
+      url: https://data-explorer.oecd.org/
+      consulte_le: 2026-12-27
+  caveats:
+    - "Cross-check series (UBOS table A.66), not drawn; spec data/sdmx/ug-vat-refunds-rsa.yml."
+
+- id: ug.tax_refunds_rsa
+  titre: Tax refunds (other taxes), Revenue Statistics in Africa
+  unite: bn UGX
+  perimetre: "Uganda, general government (S13), national line L_1574 « Tax refunds » of 6200 (other taxes), fiscal years 2018/19-2024/25 (negative)"
+  frequence: A
+  sources:
+    - nom: OECD/ATAF/AUC, Revenue Statistics in Africa, SDMX flow DF_REVUGA, T_6200/L_1574/S13
+      url: https://data-explorer.oecd.org/
+      consulte_le: 2026-12-27
+  caveats:
+    - "Cross-check series, not drawn; the UBOS Statistical Abstract (table A.66) deducts these refunds from VAT."
