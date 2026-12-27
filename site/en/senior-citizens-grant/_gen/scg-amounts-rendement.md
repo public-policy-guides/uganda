@@ -128,9 +128,9 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
       <th style="border:1px solid #ddd;padding:8px">Spending, current prices (bn UGX)</th>
       <th style="border:1px solid #ddd;padding:8px">% of GDP</th>
     </tr></thead><tbody>
-<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">103.1</td><td style="border:1px solid #ddd;padding:8px">0.1</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">102.1</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">101.3</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">103.1</td><td style="border:1px solid #ddd;padding:8px">0.05</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">102.1</td><td style="border:1px solid #ddd;padding:8px">0.05</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">101.3</td><td style="border:1px solid #ddd;padding:8px">0.04</td></tr>
 </tbody></table></div><script>document.getElementById("itables_scg_amounts")?.removeAttribute("hidden");document.getElementById("itables_scg_amounts_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
@@ -144,7 +144,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
           "buttons": ["csvHtml5", "excelHtml5"],
           "classes": ["display", "compact", "nowrap"],
           "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [1, 2]}],
-          "data_json": "[[\"2022\", [\"103.1\", 103.1], [\"0.1\", 0.1]], [\"2023\", [\"102.1\", 102.1], [\"0.0\", 0.0]], [\"2024\", [\"101.3\", 101.3], [\"0.0\", 0.0]]]",
+          "data_json": "[[\"2022\", [\"103.1\", 103.1], [\"0.05\", 0.05]], [\"2023\", [\"102.1\", 102.1], [\"0.05\", 0.05]], [\"2024\", [\"101.3\", 101.3], [\"0.04\", 0.04]]]",
           "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
           "layout": {"bottomEnd": null, "bottomStart": null, "topEnd": null, "topStart": "buttons"},
           "order": [],
