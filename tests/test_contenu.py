@@ -154,3 +154,19 @@ def test_remboursements_tva_du_texte():
     ecarts = {a: abs(ubos[a] - (vr[a] + tr[a])) for a in ans}
     assert all(ecarts[a] < 11 for a in ("2021", "2022", "2025")) and all(10 < ecarts[a] < 28 for a in ("2023", "2024"))
     assert round(min(vr[a] - ubos[a] for a in ans)) == 71 and round(max(vr[a] - ubos[a] for a in ans)) == 111
+
+
+def test_montants_nssf_scg_du_texte():
+    """Montants NSSF et SCG cités dans les chapitres (Q149 a, 27/12) : ceux du cache."""
+    n, s = _cache("ug-nssf-contributions"), _cache("ug-scg-paid")
+    b17, b24 = _cache("ug-gdp-b2017"), _cache("ug-gdp-b2024")
+    assert (n["2012"], n["2025"]) == (472.9, 2127.8)
+    assert round(100 * n["2012"] / b17["2012"], 1) == 0.7
+    assert all(round(100 * n[a] / b17[a], 1) == 0.9 for a in ("2018", "2019", "2020", "2021"))
+    assert all(round(100 * n[a] / b24[a], 1) == 0.8 for a in ("2021", "2022", "2023", "2024", "2025"))
+    assert (s["2022"], s["2023"], s["2024"]) == (103.1, 102.1, 101.3)
+    assert [round(100 * s[a] / b24[a], 2) for a in ("2022", "2023", "2024")] == [0.05, 0.05, 0.04]
+    pen = _texte("pension-contributions", "_pensions.qmd")
+    scg = _texte("senior-citizens-grant", "_senior_citizens_grant.qmd")
+    assert "2,127.8 billion" in pen and "{{< include _gen/pen-amounts-rendement.md >}}" in pen
+    assert "101.3 billion in 2023/24" in scg and "{{< include _gen/scg-amounts-rendement.md >}}" in scg

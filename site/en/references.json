@@ -209,5 +209,121 @@
   },
   "URL": "https://web.archive.org/web/20141020062437id_/http://www.ubos.org/onlinefiles/uploads/ubos/pdf%20documents/2010StatAbstract.pdf",
   "note": "Table 4.1 A, summary of GDP at market prices, fiscal years 2000/01-2009/10, base 2002 (billion shillings); copy in the Internet Archive."
+ },
+ {
+  "id": "nssf-ar-2016",
+  "type": "report",
+  "title": "Annual Report 2016",
+  "author": [
+   {
+    "literal": "National Social Security Fund"
+   }
+  ],
+  "publisher": "National Social Security Fund",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
+  },
+  "URL": "https://www.nssfug.org/site/assets/files/1737/nssf_uganda_annual_report_2016.pdf",
+  "note": "Summary of the Fund's last 5-year performance (PDF p. 44): contributions collected, 2011/12-2015/16, UShs million."
+ },
+ {
+  "id": "nssf-afs-2025",
+  "type": "report",
+  "title": "Financial statements for the year ended 30 June 2025",
+  "author": [
+   {
+    "literal": "National Social Security Fund"
+   }
+  ],
+  "publisher": "National Social Security Fund",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
+  },
+  "URL": "https://www.nssfug.org/site/assets/files/78815/financial-statements-june2025-1.pdf",
+  "note": "Statement of changes in net assets available for benefits (PDF p. 12): contributions received, 2023/24 and 2024/25, UShs thousand."
+ },
+ {
+  "id": "nssf-afs-2026",
+  "type": "report",
+  "title": "Financial statements for the year 2025/26",
+  "author": [
+   {
+    "literal": "National Social Security Fund"
+   }
+  ],
+  "publisher": "National Social Security Fund",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
+  },
+  "URL": "https://www.nssfug.org/site/assets/files/191597/nssf_2026_afs_fy2025-26.pdf",
+  "note": "Statement of changes in net assets (PDF p. 13): mandatory and voluntary contributions shown separately; 2024/25 restated."
+ },
+ {
+  "id": "mglsd-abstract-2024",
+  "type": "report",
+  "title": "Statistical Abstract 2023/24",
+  "author": [
+   {
+    "literal": "Ministry of Gender, Labour and Social Development"
+   }
+  ],
+  "publisher": "Ministry of Gender, Labour and Social Development",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
+  },
+  "URL": "https://web.archive.org/web/20260312152106id_/https://mglsd.go.ug/wp-content/uploads/2026/01/Final-Copy_Statistical-Abstract-2023-24-1.pdf",
+  "note": "Tables 66 (SAGE funds paid, 2021/22-2023/24, PDF p. 85) and 67 (beneficiaries, 2019/20-2023/24, PDF p. 86); copy in the Internet Archive."
  }
 ]

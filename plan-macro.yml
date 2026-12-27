@@ -4,8 +4,7 @@
 # Years: Y = fiscal year (Y-1)/Y (July-June). English labels: they show in the tables of the English edition.
 # GDP by base: ratios are computed within a base only (base 1997/98 for 1997/98-1999/00, base 2002 for
 # 2000/01-2007/08, base 2016/17 for 2008/09-2025/26, base 2023/24 for 2020/21-2025/26); no linking of bases.
-# NSSF and SCG series (27/12/2026) are attached here as data; their chapters carry no yield block (Q143 a: VAT
-# and PAYE only).
+# NSSF and SCG series (27/12/2026): amounts and share of GDP in their chapters (decision Q149 a).
 
 titre: National accounts plan — Uganda
 pays: UG
@@ -50,9 +49,15 @@ rattachements:
     libelle: NSSF contributions
     operation: D.61
     serie_rendement: ug-nssf-contributions   # NSSF accounts; outside general government, not in RSA tax revenue
+    denominateurs: []   # amount and share of GDP only (Q149 a): not a tax, no share of tax revenue
+    volume: pension-contributions
+    chapitre: _pensions
 
   - ref: senior-citizens-grant
     libelle: Senior Citizens' Grant
     categorie: prestation
     operation: D.62
     serie_rendement: ug-scg-paid   # SAGE funds paid, MGLSD Statistical Abstract 2023/24 (2021/22-2023/24 only)
+    denominateurs: []   # amount and share of GDP only (Q149 a)
+    volume: senior-citizens-grant
+    chapitre: _senior_citizens_grant

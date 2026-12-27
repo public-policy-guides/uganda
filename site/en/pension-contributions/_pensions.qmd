@@ -102,6 +102,23 @@ fund in operation on 1 July 2026 and contributions collected from 1 July 2027 [@
 press report dates the start of implementation to 1 February 2026 [@ug-ugstandard-2026], so that the
 press accounts disagree.
 
+## What the Fund collects {#sec-pen-amounts}
+
+The annual reports and audited financial statements of the National Social Security Fund give the
+contributions it received each fiscal year, July to June. They rose from 472.9 billion shillings in
+2011/12 [@nssf-ar-2016] to 2,127.8 billion in 2024/25 [@nssf-afs-2025], members' contributions only,
+without the special contributions credited to the reserves. The Fund is outside general government: the
+revenue statistics of the OECD, the African Tax Administration Forum and the African Union Commission
+record no social security contribution for Uganda [@oecd-rsa-ug], and the contributions are therefore
+shown here as an amount and as a share of GDP, not as a share of tax revenue. Measured against the GDP of
+the Uganda Bureau of Statistics, they were 0.7% of GDP in 2011/12, 0.9% from 2017/18 to 2019/20 (base
+2016/17) and 0.8% from 2020/21 (base 2023/24) [@ubos-agdp-2026, table 2.1; @ubos-gdp-rebased-2026,
+table 2.1]. For 2020/21 the same contributions are 0.9% of GDP in base 2016/17 and 0.8% in base 2023/24
+(calculated). The statements for 2025/26 separate mandatory and voluntary contributions and restate
+2024/25 accordingly [@nssf-afs-2026]; the series stops at 2024/25 until the two presentations are matched.
+
+{{< include _gen/pen-amounts-rendement.md >}}
+
 ## Not covered {#sec-pen-limits}
 
 This chapter does not yet cover the Social Security Act 1967 and the 1985 Act as published; the benefits

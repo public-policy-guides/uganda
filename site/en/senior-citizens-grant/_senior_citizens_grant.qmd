@@ -121,9 +121,8 @@ that varied during the year. The Budget Speech of June 2026 gives a cumulative 4
 and 836.1 billion shillings [@ug-budget-speech-2026, para. 115(i)], figures that are lower and do not
 state the date to which they are counted.
 
-<!-- TODO (rédacteur) : série des montants (25 000 Sh) en shillings courants et constants, et série des
-bénéficiaires et des dépenses par exercice (part de la dépense de l'État, puis du PIB) — aucune série
-datée dans les sources lues ; à construire. -->
+<!-- TODO (rédacteur) : montant de 25 000 Sh en monnaie constante ; dépenses avant 2021/22 et budget voté
+(Ministerial Policy Statements du MGLSD) — non lus. -->
 
 ## The approved reform of the age, and a proposed rise to 35,000 shillings {#sec-scg-reform}
 
@@ -151,9 +150,24 @@ and the new Public Service Pension Fund, on contributions (see the
 documents read excludes a pensioner of these schemes from the grant, nor reduces the grant by the
 amount of another pension.
 
+## What the grant costs {#sec-scg-amounts}
+
+The Statistical Abstract of the Ministry of Gender, Labour and Social Development gives, from the records
+of the programme, the funds paid to beneficiaries in three fiscal years: 103.1 billion shillings in
+2021/22, 102.1 billion in 2022/23 and 101.3 billion in 2023/24 [@mglsd-abstract-2024, table 66]. These are
+amounts paid, not amounts budgeted. Against the GDP of the Uganda Bureau of Statistics in base 2023/24
+[@ubos-gdp-rebased-2026, table 2.1], they are 0.05% of GDP in 2021/22 and 2022/23 and 0.04% in 2023/24
+(calculated). The same Abstract counts 302,113 beneficiaries in 2019/20, 346,882 in 2020/21, 329,632 in
+2021/22, 325,102 in 2022/23 and 325,095 in 2023/24 [@mglsd-abstract-2024, table 67], against 12,274 at the
+start of the programme [@mglsd-abstract-2024, p. 35]. The cumulative figures of the Budget Speeches and of
+the Minister quoted above count every person ever paid since 2011 and are not comparable with these
+yearly figures.
+
+{{< include _gen/scg-amounts-rendement.md >}}
+
 ## Not covered {#sec-scg-limits}
 
 This chapter does not yet cover the Cabinet decisions on the grant, the National Social Protection
 Policy and the documents of the programme on registration and payment; the Special Enterprise Grant
-for Older Persons; the other grants of the SAGE programme; or the number of beneficiaries and the
-spending on the grant year by year.
+for Older Persons; the other grants of the SAGE programme; or the spending on the grant before 2021/22,
+the beneficiaries before 2019/20 and the amounts budgeted.
