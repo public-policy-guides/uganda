@@ -121,8 +121,9 @@ that varied during the year. The Budget Speech of June 2026 gives a cumulative 4
 and 836.1 billion shillings [@ug-budget-speech-2026, para. 115(i)], figures that are lower and do not
 state the date to which they are counted.
 
-<!-- TODO (rédacteur) : montant de 25 000 Sh en monnaie constante ; dépenses payées avant 2021/22 — non
-lues ; budget voté 2019/20-2025/26 relevé (@tbl-scg-budget, GUI-41). -->
+<!-- TODO (rédacteur) : montant de 25 000 Sh en monnaie constante ; dépenses payées du SCG seul avant
+2021/22 non trouvées (dépense État du SAGE 2011/12-2020/21 relevée, @tbl-scg-paid-legacy, Q263 a) ; budget
+voté 2019/20-2025/26 relevé (@tbl-scg-budget, GUI-41). -->
 
 ## The approved reform of the age, and a proposed rise to 35,000 shillings {#sec-scg-reform}
 
@@ -175,9 +176,24 @@ not separate the two.
 
 {{< include _gen/scg-budget.md >}}
 
+Before 2021/22, no yearly series of the grant alone has been found; the budget performance reports of the
+Ministry of Finance give only what the Government itself spent on the programme, and on lines wider than
+the grant. To 2016/17, they show the SAGE project (project 1157), which also paid the Vulnerable Family
+Grant of the pilot: 0.03 billion shillings in 2011/12 and 0.02 billion in 2012/13, 1.80 billion in
+2013/14, 1.99 billion in 2014/15, 5.09 billion in 2015/16 and 13.92 billion in 2016/17 [@mofped-abpr].
+From 2017/18, the project disappears from the tables, and the reports show the sub-programme « Disability
+and Elderly », which also pays the Disability Grant: 29.57 billion in 2017/18, 33.95 billion in 2018/19,
+66.00 billion in 2019/20, the year of the national roll-out, and 57.32 billion in 2020/21
+[@mofped-abpr] (@tbl-scg-paid-legacy). These are not the cost of the programme: the reports do not record the donor funding, which was
+off budget, and in 2016/17 the report counts 148,752 beneficiaries paid, of whom 49,658 were funded by the
+Government and 99,094 by donors [@mofped-abpr, FY 2016/17, PDF p. 70]. The two lines are not
+comparable with each other, nor with the funds paid to beneficiaries from 2021/22.
+
+{{< include _gen/scg-paid-legacy.md >}}
+
 ## Not covered {#sec-scg-limits}
 
 This chapter does not yet cover the Cabinet decisions on the grant, the National Social Protection
 Policy and the documents of the programme on registration and payment; the Special Enterprise Grant
-for Older Persons; the other grants of the SAGE programme; or the spending on the grant before 2021/22,
-the beneficiaries before 2019/20 and the amounts budgeted before 2019/20 or for 2026/27.
+for Older Persons; the other grants of the SAGE programme; or the spending on the grant alone and the
+donor funding before 2021/22, the beneficiaries before 2019/20 and the amounts budgeted before 2019/20 or for 2026/27.

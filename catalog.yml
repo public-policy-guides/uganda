@@ -156,6 +156,32 @@
     - "Manual series data/releves/ug-scg-budget.yml; budgeted, not paid; includes the operations of the ESP secretariat, so it exceeds the grants paid (ug.scg_paid)."
     - "Line label changes from year to year; 2017/18 (ESP secretariat only) and 2018/19 (beneficiaries only, 32.88 bn) are not comparable and left out."
 
+- id: ug.scg_paid_sage_project
+  titre: SAGE project 1157 spending, GoU funding (Senior Citizens' Grant)
+  unite: bn UGX
+  perimetre: "Uganda, Vote 018 (MGLSD), project 1157 Social Assistance Grant for Empowerment, GoU spending, fiscal years 2011/12-2016/17"
+  frequence: A
+  sources:
+    - nom: MoFPED, Annual Budget Performance Reports FY 2011/12 to 2016/17, Vote 018
+      url: https://budget.finance.go.ug/content/national-budget-performance-reports-51
+      consulte_le: 2026-12-28
+  caveats:
+    - "Manual series data/releves/ug-scg-paid-sage-project.yml; GoU funding only, donor funding (off budget) not recorded; the project covers the whole SAGE pilot (Senior Citizens' Grant and Vulnerable Family Grant)."
+    - "2011/12: the appendix of the same report prints 0.83 bn instead of 0.03 bn (discrepancy in the source)."
+
+- id: ug.scg_paid_disability_elderly
+  titre: Sub-programme Disability and Elderly spending, GoU funding (Senior Citizens' Grant and Disability Grant)
+  unite: bn UGX
+  perimetre: "Uganda, Vote 018 (MGLSD), sub-programme 03 Disability and Elderly, GoU spending, fiscal years 2017/18-2020/21"
+  frequence: A
+  sources:
+    - nom: MoFPED, Annual Budget Performance Reports FY 2017/18 to 2020/21, Vote 018
+      url: https://budget.finance.go.ug/content/national-budget-performance-reports-51
+      consulte_le: 2026-12-28
+  caveats:
+    - "Manual series data/releves/ug-scg-paid-disability-elderly.yml; wider than the Senior Citizens' Grant (Disability Grant, recurrent costs); GoU funding only."
+    - "Not comparable with ug.scg_paid_sage_project (change of budget structure in 2017/18)."
+
 - id: ug.vat_refunds_rsa
   titre: VAT refunds, Revenue Statistics in Africa
   unite: bn UGX

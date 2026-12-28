@@ -189,3 +189,14 @@ def test_budget_scg_du_texte():
     assert all(18 <= b[a] - s[a] <= 20 for a in ("2022", "2023", "2024"))
     scg = _texte("senior-citizens-grant", "_senior_citizens_grant.qmd")
     assert "{{< include _gen/scg-budget.md >}}" in scg and "18 to 20 billion" in scg
+
+
+def test_depense_sage_ancienne_du_texte():
+    """Dépense État du SAGE 2011/12-2020/21 (Q263 a) : montants du texte = cache, deux périmètres sans recouvrement."""
+    p, d = _cache("ug-scg-paid-sage-project"), _cache("ug-scg-paid-disability-elderly")
+    assert sorted(p) == [str(a) for a in range(2012, 2018)] and sorted(d) == [str(a) for a in range(2018, 2022)]
+    scg = _texte("senior-citizens-grant", "_senior_citizens_grant.qmd")
+    assert "{{< include _gen/scg-paid-legacy.md >}}" in scg
+    for a, v in {**p, **d}.items():
+        if a not in ("2012", "2013"):
+            assert f"{v:.2f} billion" in scg, (a, v)
