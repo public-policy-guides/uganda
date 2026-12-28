@@ -179,3 +179,13 @@ def test_prestations_nssf_du_texte():
     pen = _texte("pension-contributions", "_pensions.qmd")
     for t in ("101.4 billion", "1,322.6 billion", "from 642.3 to 1,189.5 billion", "436.1 billion"):
         assert t in pen
+
+
+def test_budget_scg_du_texte():
+    """Budget approuvé SAGE + ESP (GUI-41, Q248 b) : montants du texte = cache ; écart au payé 18-20 Md."""
+    b, s = _cache("ug-scg-budget"), _cache("ug-scg-paid")
+    assert (b["2020"], b["2021"], b["2025"], b["2026"]) == (62.9, 62.9, 100.2, 121.2)
+    assert all(round(b[a]) == 121 for a in ("2022", "2023", "2024"))
+    assert all(18 <= b[a] - s[a] <= 20 for a in ("2022", "2023", "2024"))
+    scg = _texte("senior-citizens-grant", "_senior_citizens_grant.qmd")
+    assert "{{< include _gen/scg-budget.md >}}" in scg and "18 to 20 billion" in scg

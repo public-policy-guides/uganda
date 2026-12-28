@@ -121,8 +121,8 @@ that varied during the year. The Budget Speech of June 2026 gives a cumulative 4
 and 836.1 billion shillings [@ug-budget-speech-2026, para. 115(i)], figures that are lower and do not
 state the date to which they are counted.
 
-<!-- TODO (rédacteur) : montant de 25 000 Sh en monnaie constante ; dépenses avant 2021/22 et budget voté
-(Ministerial Policy Statements du MGLSD) — non lus. -->
+<!-- TODO (rédacteur) : montant de 25 000 Sh en monnaie constante ; dépenses payées avant 2021/22 — non
+lues ; budget voté 2019/20-2025/26 relevé (@tbl-scg-budget, GUI-41). -->
 
 ## The approved reform of the age, and a proposed rise to 35,000 shillings {#sec-scg-reform}
 
@@ -165,9 +165,19 @@ yearly figures.
 
 {{< include _gen/scg-amounts-rendement.md >}}
 
+The budget gives the amounts approved, not paid. In the Approved Budget Estimates, the grant is funded by a
+transfer of the Ministry of Gender, Labour and Social Development (Vote 018) that also pays for the
+operations of the Expanding Social Protection secretariat: 62.9 billion shillings in 2019/20 and 2020/21,
+about 121 billion from 2021/22 to 2023/24, 100.2 billion in 2024/25 and 121.2 billion in 2025/26
+(@tbl-scg-budget). In the three years where both are known, the approved line exceeds the funds paid to
+beneficiaries by 18 to 20 billion shillings, which is the order of the secretariat's share; the books do
+not separate the two.
+
+{{< include _gen/scg-budget.md >}}
+
 ## Not covered {#sec-scg-limits}
 
 This chapter does not yet cover the Cabinet decisions on the grant, the National Social Protection
 Policy and the documents of the programme on registration and payment; the Special Enterprise Grant
 for Older Persons; the other grants of the SAGE programme; or the spending on the grant before 2021/22,
-the beneficiaries before 2019/20 and the amounts budgeted.
+the beneficiaries before 2019/20 and the amounts budgeted before 2019/20 or for 2026/27.
