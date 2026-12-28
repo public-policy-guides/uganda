@@ -143,6 +143,19 @@
   caveats:
     - "Manual series data/releves/ug-scg-paid.yml; amounts paid, not budgeted; only three years published as an annual series."
 
+- id: ug.scg_budget
+  titre: Approved budget, transfer to SAGE and the ESP secretariat (Senior Citizens' Grant)
+  unite: bn UGX
+  perimetre: "Uganda, Vote 018 (MGLSD), Department Disability and Elderly, approved transfer to SAGE and the ESP secretariat, fiscal years 2019/20-2025/26"
+  frequence: A
+  sources:
+    - nom: MoFPED, Approved Budget Estimates, Volume 1 (Central Government), FY 2019/20 to 2025/26, Vote 018
+      url: https://budget.finance.go.ug/content/approved-budget-estimates-1245
+      consulte_le: 2026-12-28
+  caveats:
+    - "Manual series data/releves/ug-scg-budget.yml; budgeted, not paid; includes the operations of the ESP secretariat, so it exceeds the grants paid (ug.scg_paid)."
+    - "Line label changes from year to year; 2017/18 (ESP secretariat only) and 2018/19 (beneficiaries only, 32.88 bn) are not comparable and left out."
+
 - id: ug.vat_refunds_rsa
   titre: VAT refunds, Revenue Statistics in Africa
   unite: bn UGX
