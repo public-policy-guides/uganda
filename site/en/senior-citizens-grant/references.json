@@ -110,5 +110,27 @@
     "publisher": "Ministry of Gender, Labour and Social Development",
     "URL": "https://web.archive.org/web/2024id_/https://socialprotection.go.ug/eps-key-dates/",
     "note": "Programme chronology (archived copy; live site in error): June 2010 Cabinet approval of ESP including the pilot SCG; September–October 2011 first payments launched in Kaberamaido, Kyenjojo and Kiboga (the first in Bululu sub-county, Kaberamaido); October 2011 national launch of payments by the Vice President; July 2017, 47 districts; November 2018 approval of national roll-out to 135 districts; September 2019 MoUs with 74 new districts."
+  },
+  {
+    "id": "mofped-abpr",
+    "type": "report",
+    "title": "Annual Budget Performance Report, FY 2011/12 to FY 2020/21",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Planning and Economic Development"
+      }
+    ],
+    "publisher": "Ministry of Finance, Planning and Economic Development",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "URL": "https://budget.finance.go.ug/content/national-budget-performance-reports-51",
+    "note": "One report per fiscal year; Vote 018 (Ministry of Gender, Labour and Social Development), tables of GoU releases and expenditure: project 1157 Social Assistance Grant for Empowerment (2011/12-2016/17), sub-programme 03 Disability and Elderly (2017/18-2020/21)."
   }
 ]

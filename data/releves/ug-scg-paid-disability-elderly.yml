@@ -1,0 +1,16 @@
+# Manual series (ppg-manual-series): spending of the sub-programme 03 « Disability and Elderly » of Vote 018, Government of Uganda (GoU) funding only, fiscal years (July-June),
+# billion shillings, two decimals. Read from the MoFPED Annual Budget Performance Reports (budget.finance.go.ug), Vote 018
+# (MGLSD), table « GoU Releases and Expenditure by Sub Programme » (V3.3 in 2017/18, V3.1 after), column « Spent ». The sub-
+# programme pays the Senior Citizens' Grant, the Disability Grant (cited from 2019/20) and some recurrent costs; the SCG
+# alone is not shown in 2017/18-2020/21.
+# Donor funding (off budget, the larger part before 2016) is not recorded. Page extracts in the sources corpus
+# (mofped/mofped-abpr-*-vote018-*.pdf, decision Q263 a), SHA256 of the reports in sources/tiers/provenance.yml. Q263 a, 28/12/2026.
+serie: ug-scg-paid-disability-elderly
+titre: Sub-programme Disability and Elderly spending, GoU funding (Senior Citizens' Grant and Disability Grant)
+unite: bn UGX
+perimetre: Uganda, Vote 018 (MGLSD), sub-programme 03 Disability and Elderly, GoU spending, fiscal year
+valeurs:
+  - {periode: 2018, valeur: 29.57, document: "MoFPED, Annual Budget Performance Report FY 2017/18", url: "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Annual%20Budget%20Performance%20Report%20%28ABPR%29%20FY%202017-18.pdf", page: "533 (PDF)", tableau: "Vote 018, Table V3.3 GoU Releases and Expenditure by Sub Programme, 03 Disability and Elderly, column Spent", lecture: couche_texte, releve_le: 2026-12-28, note: "printed 16.74 approved, 29.59 released, 29.57 spent (bn): released at 176.7% of the budget"}
+  - {periode: 2019, valeur: 33.95, document: "MoFPED, Annual Budget Performance Report FY 2018/19", url: "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Annual%20Budget%20Performance%20Report%20FY%202018-19.pdf", page: "551 (PDF)", tableau: "Vote 018, Table V3.1 GoU Releases and Expenditure by Sub Programme, 03 Disability and Elderly, column Spent", lecture: couche_texte, releve_le: 2026-12-28, note: "printed 35.51 approved, 33.95 released, 33.95 spent (bn)"}
+  - {periode: 2020, valeur: 66.00, document: "MoFPED, Annual Budget Performance Report FY 2019/20", url: "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/ABPR%20FY%202019-20.pdf", page: "579 (PDF)", tableau: "Vote 018, Table V3.1 GoU Releases and Expenditure by Sub Programme, 03 Disability and Elderly, column Spent", lecture: couche_texte, releve_le: 2026-12-28, note: "printed 67.27 approved, 66.13 released, 66.00 spent (bn)"}
+  - {periode: 2021, valeur: 57.32, document: "MoFPED, Annual Budget Performance Report FY 2020/21", url: "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Final%20ABPR%20FY%202020-21%281%29.pdf", page: "617 (PDF)", tableau: "Vote 018, Table V3.1 GoU Releases and Expenditure by Sub Programme, 03 Disability and Elderly, column Spent", lecture: couche_texte, releve_le: 2026-12-28, note: "printed 69.80 approved, 69.41 released, 57.32 spent (bn); p. 609: 12.093 bn unspent on sub-programme 03"}
