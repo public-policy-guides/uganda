@@ -6,7 +6,8 @@ anglais. Dépôts voisins : `ghana`, `ethiopia`.
 **Règles générales** : `~/.pi/agent/AGENTS.md` (suivi des tâches, questions à l'auteur, délégation, mémoire, `~/data`,
 mode autonome) et les conventions de core, `../core/docs/conventions/` : `core-et-surcharges.md` (agents, scripts),
 `rendre-compte.md`, `sources-citations-datation.md`, `sources-tierces.md`, `chiffrement.md`, `structure-volume.md`, `arborescence-multi-book.md` (manifeste `structure-en.yml`),
-`verification.md`. Ce fichier ne garde que ce qui est propre à l'Ouganda.
+`verification.md`, `politique-ia.md` (Q308 a : trailer « Assisted-by: <modèle> » sur tout commit fait avec un agent,
+sous-agents compris ; phrase type dans `site/en/about.qmd`). Ce fichier ne garde que ce qui est propre à l'Ouganda.
 
 ## Particularités du dépôt
 

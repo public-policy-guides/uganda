@@ -73,7 +73,14 @@ schedule applied to wages paid before the law existed.
 The new Part I opens with "The income tax rates applicable to resident individuals are" and contains no
 schedule for non-residents, while section 6(1) still charges "an individual" at the rates of Part I. Read
 literally, the Act no longer sets separate rates for non-resident individuals. How the Uganda Revenue
-Authority taxes them since 1 July 2026 is not established from the texts read for this chapter.
+Authority taxes them since 1 July 2026 is not established from the texts read for this chapter. A
+non-national source, used for want of a national text consulted, still gives the former schedule for
+non-residents after the Act: PwC's Worldwide Tax Summaries, reviewed on 22 October 2026, show the 2026
+schedule for residents and, for non-residents, 10% from the first shilling up to 4,020,000 shillings a
+year, 20% up to 4,920,000, 30% above and 40% above 120,000,000 [@pwc-wwts-ug-pit-2026]. This is the
+paragraph for non-residents of the schedule in force from 2012, which the Act did not re-enact; the
+summary does not say on what text it rests, and no notice of the Uganda Revenue Authority on the point
+has been read.
 
 | Rate | 1 Jul 2012 – 30 Jun 2026 | From 1 Jul 2026 |
 |---|---|---|
@@ -184,5 +191,5 @@ to 5,385.6 billion shillings [@ubos-abstract-2025-a66].
 
 This chapter does not yet cover the Act of 1997 as published in the Acts Supplement (the schedule is read
 in the Bill and in the 2000 revised edition); the date from which the 2002 correction applies; the
-schedule for non-residents after 1 July 2026; exempt income and the valuation of benefits in kind; or the
+legal basis of the schedule for non-residents after 1 July 2026 (reported only by a non-national source); exempt income and the valuation of benefits in kind; or the
 Local Service Tax on the self-employed, professionals and traders.

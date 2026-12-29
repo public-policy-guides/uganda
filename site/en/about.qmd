@@ -1,0 +1,24 @@
+---
+title: "About this guide"
+---
+
+## What the guide covers
+
+The guide follows Uganda's value added tax since 1996, its income tax on employment income (PAYE) since 1997 with
+the Local Service Tax, its pension contributions (National Social Security Fund since 1985, Public Service Pension
+Fund from 2025) and its Senior Citizens' Grant. Each rate, threshold or amount is dated and tied to the Act,
+Statutory Instrument or official document that set it.
+
+## The sources
+
+Acts are cited by their number and year, from the copies published by Parliament, ministries, the Uganda Revenue
+Authority or the Uganda Legal Information Institute; the *Uganda Gazette* itself is a paid service and is cited when
+a copy was read. Fiscal years run from 1 July to 30 June. When no national text could be consulted, a non-national
+source is used as a last resort, and the page says so. How each value is checked is set out in
+[How this guide is verified](verification.html).
+
+## How the guide is written
+
+This guide is written and programmed with the help of artificial intelligence agents, under the direction of its
+author. Figures and legal references point to kept sources. Texts not yet reviewed by a person are marked as first
+drafts.
