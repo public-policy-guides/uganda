@@ -186,7 +186,7 @@ and Elderly », which also pays the Disability Grant: 29.57 billion in 2017/18, 
 66.00 billion in 2019/20, the year of the national roll-out, and 57.32 billion in 2020/21
 [@mofped-abpr] (@tbl-scg-paid-legacy). These are not the cost of the programme: the reports do not record the donor funding, which was
 off budget, and in 2016/17 the report counts 148,752 beneficiaries paid, of whom 49,658 were funded by the
-Government and 99,094 by donors [@mofped-abpr, FY 2016/17, PDF p. 70]. The two lines are not
+Government and 99,094 by donors [@mofped-abpr, FY 2016/17, p. 70]. The two lines are not
 comparable with each other, nor with the funds paid to beneficiaries from 2021/22.
 
 {{< include _gen/scg-paid-legacy.md >}}
