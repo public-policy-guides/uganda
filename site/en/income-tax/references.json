@@ -276,5 +276,37 @@
     },
     "URL": "https://www.nssfug.org/site/assets/files/1501/nssf_act_cap_230.pdf",
     "note": "s. 6 (p. 8213), s. 10 (pp. 8214–8215), s. 11 (pp. 8215–8216), s. 12 (pp. 8217–8218). Read by OCR on the scan published by the Fund."
+  },
+  {
+    "id": "pwc-wwts-ug-pit-2026",
+    "type": "webpage",
+    "title": "Uganda: Individual – Taxes on personal income",
+    "container-title": "Worldwide Tax Summaries",
+    "author": [
+      {
+        "literal": "PwC"
+      }
+    ],
+    "publisher": "PwC",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          22
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "URL": "https://taxsummaries.pwc.com/uganda/individual/taxes-on-personal-income",
+    "note": "Non-national source, used for want of a national text consulted. « Last reviewed – 22 October 2026 »: schedules for resident individuals (Act 2026) and non-resident individuals."
   }
 ]

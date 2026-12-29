@@ -214,6 +214,28 @@ etapes:
       - titre: "Budget Speech, Financial Year 2026/27 (MoFPED, 11 juin 2026)"
         article: "mesure ii) (seuil PAYE porté à 335 000 UGX par mois, coût estimé 96 Md UGX)"
         url: "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Budget%20Speech%20FY%202026-27.pdf"
+  - id: non-residents-2026
+    date_effet: "2026-07-01"
+    nature: >
+      Barème des non-résidents après l'Act 2026, d'après une source non nationale faute de texte
+      national consulté : PwC, Worldwide Tax Summaries (revue du 22/10/2026), donne encore pour les
+      non-résidents 10 % dès le premier shilling jusqu'à 4 020 000 UGX par an, 20 % jusqu'à
+      4 920 000, 30 % au-delà, 40 % au-delà de 120 000 000, soit l'ancien para. 2 de la Part I
+      (2012), que l'Act 2026 n'a pas repris (s. 16(a), voir act-2026). Base légale non établie :
+      ni avis URA ni amendement ultérieur lu ; Act 21 of 2026 et Acts Supplement inaccessibles
+      (ULII 403, 29/12/2026).
+    controle: >
+      Cumuls PwC : 10 % × 4 020 000 = 402 000 ; 402 000 + 20 % × 900 000 = 582 000 ;
+      582 000 + 30 % × 115 080 000 = 35 106 000 : cohérents avec le barème de 2012 (40 % = 30 % + 10 %
+      additionnels au-delà de 120 000 000).
+    rupture: false
+    statut: annonce
+    textes:
+      - titre: "PwC, Worldwide Tax Summaries, Uganda, Individual - Taxes on personal income (revue du 22/10/2026)"
+        article: "Personal income tax (PIT) rates, Non-resident individuals (source non nationale)"
+        url: https://taxsummaries.pwc.com/uganda/individual/taxes-on-personal-income
+        fichier: sources/tiers/pwc-wwts-uganda-individual-income-2026-10-22.html
+        lecture: "page HTML capturée le 29/12/2026 (corpus pwc/)"
 
 parametres:
   - id: bareme_residents
@@ -231,9 +253,11 @@ parametres:
     libelle: Barème de l'impôt sur le revenu des non-résidents
     champ: >
       revenu imposable annuel ; depuis le 1/07/2026, la Part I ne prescrit plus de barème des
-      non-résidents (Act 2026, s. 16(a)) : valeur postérieure à reconstituer (voir étape act-2026)
+      non-résidents (Act 2026, s. 16(a)) : valeur postérieure d'après une source non nationale
+      (étape non-residents-2026, statut annonce), base légale non établie
     unite: UGX
-    etapes: {"1997-07-01": origine-1997, "2012-07-01": act-2012}
+    etapes: {"1997-07-01": origine-1997, "2012-07-01": act-2012, "2026-07-01": non-residents-2026}
     valeurs:
       "1997-07-01": [[0, 0.10], [2820000, 0.20], [4920000, 0.30]]
       "2012-07-01": [[0, 0.10], [4020000, 0.20], [4920000, 0.30], [120000000, 0.40]]
+      "2026-07-01": [[0, 0.10], [4020000, 0.20], [4920000, 0.30], [120000000, 0.40]]

@@ -28,6 +28,9 @@ site:
   - index
   - id: verification
     menu: true
+  - id: about
+    titre: About this guide
+    menu: true
   verification: true
 parties:
 - titre: III. Generation and allocation of primary income

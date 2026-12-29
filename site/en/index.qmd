@@ -49,5 +49,6 @@ Current taxes on income, social contributions paid by employees and employers, a
 ::: {.pages-generales}
 
 - [How this guide is verified](verification.html)
+- [About this guide](about.html)
 
 :::
