@@ -5,11 +5,8 @@ exonérations, retenue par les personnes désignées). Chaque valeur est reliée
 statut : voir dispositifs/vat.yml. Plan par élément du dispositif (création, taux, champ, seuil,
 retenue, règles de comptabilisation), chacun avec son histoire de 1996 à 2026. -->
 
-This chapter follows the value added tax of Uganda from the Act of 1996 to the amendments of 2026: the
-standard rate, which the Minister fixes by order; the supplies that are charged at a rate of zero or
-left outside the tax; the annual turnover above which a trader must register; and the share of the
-tax that designated buyers withhold at source. Each value is tied to the text that set it and to its
-date of effect. Where the text in force has not been read, the value is qualified as such.
+Uganda has taxed value added since 1 July 1996. This chapter dates every change of the tax from that
+first Statute to the amending Acts of 2026, and qualifies any value whose text in force has not been read.
 
 ## Overview {#sec-vat-overview}
 
@@ -36,22 +33,22 @@ statutory order, an order that lapses unless Parliament confirms it within three
 18% since 1 July 2005 [@ug-vat-order-2005, para. 2-3]. The threshold, by contrast, is written in the
 Act, and moves only by an amending Act: 50 million shillings in the 2000 revised edition, 150 million
 from 1 July 2015, and 300 million from 1 July 2026 according to the Budget Speech, the Act itself not
-having been read (@tbl-vat-texts).
+having been read (@tbl-vat-texts lists the texts, @tbl-vat-threshold the amounts).
 
-| Text | In force from | What it changes | Standard rate | Annual registration threshold (shillings) |
-|---|---|---|---|---|
-| Value Added Tax Statute 1996, Cap. 349 (2000 revised edition) | [1 July 1996]{.insecable} | creates the tax | rate by ministerial order; 1996 rate not established | 50,000,000 (2000 edition; earlier amount not established) |
-| Value Added Tax (Rate of Tax) Order 2005, confirmed by the Order of 2006 | [1 July 2005]{.insecable} | rate | 18% | unchanged |
-| Value Added Tax (Amendment) Act 2014 | [1 July 2014]{.insecable} | narrows the exemptions | 18% | unchanged |
-| Value Added Tax (Amendment) Act 2015 | [1 July 2015]{.insecable} | threshold; mining and petroleum | 18% | 150,000,000 |
-| Value Added Tax (Amendment) Act 2018 | [1 July 2018]{.insecable} | withholding by designated persons | 18% | unchanged |
-| Value Added Tax (Amendment) Acts 2022, 2023 and 2024 | 1 July of each year | cash basis, electronic services, input tax, schedules | 18% | unchanged |
-| Value Added Tax Act, Cap. 344 (2023 revised edition) | [31 December 2023]{.insecable} | renumbering, no change of substance | 18% | 150,000,000 |
-| Value Added Tax (Amendment) Act 2025 (Act 17) | [1 July 2025]{.insecable} (per the Bill; Act not read in full) | zero rate for aircraft; other measures proposed by the Bill | 18% | unchanged |
-| Value Added Tax (Amendment) Act 2026 (Act 14) | [1 July 2026]{.insecable} | threshold; other measures proposed by the Bill | 18% | 300,000,000 |
+| Text | In force from | What it changes | Standard rate |
+|---|---|---|---|
+| Value Added Tax Statute 1996, Cap. 349 (2000 revised edition) | [1 July 1996]{.insecable} | creates the tax | rate by ministerial order; 1996 rate not established |
+| Value Added Tax (Rate of Tax) Order 2005, confirmed by the Order of 2006 | [1 July 2005]{.insecable} | rate | 18% |
+| Value Added Tax (Amendment) Act 2014 | [1 July 2014]{.insecable} | narrows the exemptions | 18% |
+| Value Added Tax (Amendment) Act 2015 | [1 July 2015]{.insecable} | threshold; mining and petroleum | 18% |
+| Value Added Tax (Amendment) Act 2018 | [1 July 2018]{.insecable} | withholding by designated persons | 18% |
+| Value Added Tax (Amendment) Acts 2022, 2023 and 2024 | 1 July of each year | cash basis, electronic services, input tax, schedules | 18% |
+| Value Added Tax Act, Cap. 344 (2023 revised edition) | [31 December 2023]{.insecable} | renumbering, no change of substance | 18% |
+| Value Added Tax (Amendment) Act 2025 (Act 17) | [1 July 2025]{.insecable} (per the Bill; Act not read in full) | zero rate for aircraft; other measures proposed by the Bill | 18% |
+| Value Added Tax (Amendment) Act 2026 (Act 14) | [1 July 2026]{.insecable} | threshold; other measures proposed by the Bill | 18% |
 
-: Successive texts of the value added tax and their main values. "Announced": value given by the
-Budget Speech of June 2026, the Act as assented not having been read. {#tbl-vat-texts}
+: Successive texts of the value added tax and the standard rate. The registration threshold is in
+@tbl-vat-threshold. {#tbl-vat-texts}
 
 The chapter takes the elements of the tax one by one, each with its history: the Statute of 1996
 (@sec-vat-1996); the standard rate (@sec-vat-rate); the scope of the tax, between exemption and zero
@@ -71,6 +68,9 @@ listed in the Second Schedule are exempt; the exemption section of Chapter 349 w
 fiche dispositifs/vat.yml ; à sourcer avant d'écrire le paragraphe « ce qui existait avant ». -->
 
 ## The standard rate {#sec-vat-rate}
+
+The rate has had two regimes: an order of the Minister whose content for 1996 is not established, then
+18% since 2005.
 
 ### 1996–2005: a rate set by order {#sec-vat-rate-1996}
 
@@ -175,10 +175,10 @@ quarterly: registration is due when the taxable sales of three calendar months, 
 one-quarter of the annual threshold, or are expected to [@ug-vat-cap344, s. 7(1)].
 
 | Period | Annual threshold (shillings) | Quarterly test: one-quarter of the threshold (shillings) | Text | Status |
-|---|---|---|---|---|
-| until [30 June 2015]{.insecable} | 50,000,000 | 12,500,000 | Cap. 349, s. 7(2) (2000 edition) | read in the 2000 revised edition; amount of 1996 not established |
-| [1 July 2015]{.insecable} – [30 June 2026]{.insecable} | 150,000,000 | 37,500,000 | Act 5 of 2015, s. 3(a) | text read |
-| from [1 July 2026]{.insecable} | 300,000,000 | 75,000,000 | Act 14 of 2026 | the Bill proposed 250,000,000 |
+|---|---|---|---|
+| until [30 June 2015]{.insecable} | 50,000,000 | 12,500,000 | Cap. 349, s. 7(2) (2000 edition) |
+| [1 July 2015]{.insecable} – [30 June 2026]{.insecable} | 150,000,000 | 37,500,000 | Act 5 of 2015, s. 3(a) |
+| from [1 July 2026]{.insecable} | 300,000,000 | 75,000,000 | Act 14 of 2026 |
 
 : Annual registration threshold of the value added tax (shillings, taxable supplies net of tax;
 nominal amounts) {#tbl-vat-threshold}
@@ -297,6 +297,8 @@ ends (2025 for 2024/25). In 1996/97 the tax brought in 213.7 billion shillings, 
 in 2024/25, 8,160.7 billion shillings, 27.6% of tax revenue. Its share stayed between 31.3% and 34.3% from
 1997/98 to 2017/18 and has declined since, to 30.8% in 2018/19 and 27.6% in 2024/25.
 
+### Receipts as a share of GDP {#sec-vat-yield-gdp}
+
 The ratio to GDP uses the national accounts of the Uganda Bureau of Statistics, which give GDP in four
 bases over the period: base 1997/98 for 1997/98 to 1999/00 [@ubos-abstract-2002, table 4.1 M(a)], base 2002
 for 2000/01 to 2007/08 [@ubos-abstract-2010, table 4.1 A], base 2016/17 from 2008/09 [@ubos-agdp-2019,
@@ -305,12 +307,18 @@ table 2.1; @ubos-agdp-2026, table 2.1], and base 2023/24, published in December 
 the bases. In the two older bases the ratio rises from 3.3% of GDP in 1997/98 to 4.5% in 2007/08. The
 break in 2008/09 is large: base 2016/17 puts GDP for that year 60% above base 2002 (48,102 against 30,101
 billion shillings), so that the same receipts are 4.2% of GDP in base 2002 and 2.6% in base 2016/17
-(calculated); the series before and after 2008/09 cannot be read as one trend. In base 2016/17 the ratio rises
+(calculated); the series before and after 2008/09 cannot be read as one trend.
+
+In base 2016/17 the ratio rises
 from 2.6% of GDP in 2008/09 to 2010/11 to 3.8% in 2018/19; in base 2023/24 it is 3.1% to 3.3% from
 2020/21. Part of the fall between the two comes from the rebasing itself, which raised the level of GDP:
 for 2020/21, the same receipts are 3.7% of GDP in base 2016/17 and 3.2% in base 2023/24 (calculated).
 For 2008/09 to 2015/16, GDP is that of the first release in base 2016/17 (October 2019), which later
 releases do not repeat. No ratio is given for 1996/97, for which no GDP of the Bureau has been found.
+
+{{< include _gen/vat-yield-rendement.md >}}
+
+### Two sources for the receipts since 2020/21 {#sec-vat-yield-sources}
 
 The Statistical Abstract of the Bureau gives value added tax for 2020/21 to 2024/25 by origin: on imported
 goods, on local goods and on local services, less refunds [@ubos-abstract-2025-a66]. Its totals are lower
@@ -322,14 +330,13 @@ down by lines of their own, among them value added tax on imports and refunds [@
 amounts on imports are those of the Statistical Abstract in every year, and their domestic amounts are the
 same in 2021/22 and 2022/23 and close in the other years (within 2%); but the refunds they deduct are
 smaller in every year, by 71 to 111 billion shillings, which accounts for most of the gap (calculated).
+
 The revenue statistics record, apart from the refunds of value added tax, a line of tax refunds allocated
 to no tax, under other taxes: 77 to 99 billion shillings a year from 2020/21 to 2024/25 [@oecd-rsa-ug].
 Added to the refunds of value added tax, it brings the refunds of the two sources within 11 billion
 shillings of each other in 2020/21, 2021/22 and 2024/25, and within 28 billion in 2022/23 and 2023/24
 (calculated): the Statistical Abstract appears to deduct from value added tax refunds that the revenue
 statistics leave unallocated. Neither source states this treatment.
-
-{{< include _gen/vat-yield-rendement.md >}}
 
 ## Not covered {#sec-vat-limits}
 

@@ -78,9 +78,15 @@ def test_cas_types_conformes_aux_dispositifs():
     for salaire in (300_000, 500_000, 1_000_000, 5_000_000):
         avant = _impot(12 * salaire, v["2012-07-01"]) / 12
         apres = _impot(12 * salaire, v["2026-07-01"]) / 12
-        ligne = (f"| {salaire:,} | {avant:,.0f} | {_pct(avant / salaire)} | {apres:,.0f} | {_pct(apres / salaire)} "
-                 f"| {_lst(salaire):,} | {_lst(salaire - avant):,} | {_lst(salaire - apres):,} |")
+        ligne = f"| {salaire:,} | {avant:,.0f} | {_pct(avant / salaire)} | {apres:,.0f} | {_pct(apres / salaire)} |"
         assert ligne in texte, ligne
+        meme = _lst(salaire) == _lst(salaire - avant) == _lst(salaire - apres)
+        assert meme == (salaire != 1_000_000), salaire  # LST : seul 1 000 000 change de tranche (texte)
+    avant = _impot(12_000_000, v["2012-07-01"]) / 12
+    apres = _impot(12_000_000, v["2026-07-01"]) / 12
+    phrase = (f"is {_lst(1_000_000):,} shillings on gross salary; net of PAYE, it is {_lst(1_000_000 - avant):,} under "
+              f"the 2012 schedule and {_lst(1_000_000 - apres):,} under\nthe 2026 schedule")
+    assert phrase in texte, phrase
 
 
 def test_bareme_mensuel_conforme_au_dispositif():
