@@ -130,6 +130,7 @@
   caveats:
     - "Manual series data/releves/ug-nssf-benefits.yml (text layer, SHA256 in sources/tiers/provenance.yml)."
     - "Break in 2021/22: mid-term benefits (NSSF (Amendment) Act 2022) paid 440.6 bn that year (financial statements 2021/22, members' fund note)."
+    - "Control series: quoted by hand in the chapter « Pension contributions » (benefits paragraph), not drawn."
 
 - id: ug.scg_paid
   titre: SAGE funds paid to beneficiaries (Senior Citizens' Grant)
@@ -192,7 +193,7 @@
       url: https://data-explorer.oecd.org/
       consulte_le: 2026-12-27
   caveats:
-    - "Cross-check series (UBOS table A.66), not drawn; spec data/sdmx/ug-vat-refunds-rsa.yml."
+    - "Control series (cross-check of UBOS table A.66), not drawn; spec data/sdmx/ug-vat-refunds-rsa.yml."
 
 - id: ug.tax_refunds_rsa
   titre: Tax refunds (other taxes), Revenue Statistics in Africa
@@ -204,4 +205,4 @@
       url: https://data-explorer.oecd.org/
       consulte_le: 2026-12-27
   caveats:
-    - "Cross-check series, not drawn; the UBOS Statistical Abstract (table A.66) deducts these refunds from VAT."
+    - "Control series (cross-check), not drawn; the UBOS Statistical Abstract (table A.66) deducts these refunds from VAT."
