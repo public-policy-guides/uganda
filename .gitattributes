@@ -3,3 +3,6 @@ docs/notes/** filter=git-crypt diff=git-crypt
 sources/registre.yml filter=git-crypt diff=git-crypt
 sources/tiers/** filter=git-crypt diff=git-crypt
 # <<< ppg-crypt
+# Plans de chapitre (ppg-generate, ppg-verification) : en clair, lus par la CI sans clé ; contenu publié
+# (structure du chapitre), rien de sensible. Exception à docs/notes/** (30/12/2026, publication Q394 a).
+docs/notes/*-plan.yml !filter !diff
