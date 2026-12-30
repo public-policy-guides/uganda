@@ -18,6 +18,9 @@ langue = "en"
 # Dépôt GitHub du repère (lu par `ppg-deploy publish`).
 [publication]
 depot = "public-policy-guides/uganda"
+optimiser = true
+quarto_version = "1.6.39"
+manifestes = ["structure-en.yml"]
 
 # Contrôles éditoriaux bloquants (lus par `ppg-verify-all`) : un guide neuf n'a pas d'écart à résorber.
 [verifier]
