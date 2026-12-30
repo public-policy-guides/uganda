@@ -14,15 +14,11 @@ Uganda's value added tax since 1996, its income tax on employment income (PAYE) 
 
 ::: {.sommaire-parties}
 
-### III. Generation and allocation of primary income {#partie-1}
+### III. [Value added tax](./vat/) {#partie-1}
 
 [Generation and allocation of primary income accounts]{.etiquette-compte}
 
-Taxes on products, levied on sales and imports of goods and services.
-
-- [Value added tax](./vat/)
-
-  The VAT Act of 1996, its standard rate and its registration threshold, Act by Act.
+The VAT Act of 1996, its standard rate and its registration threshold, Act by Act.
 
 ### IV. Secondary distribution of income {#partie-2}
 
