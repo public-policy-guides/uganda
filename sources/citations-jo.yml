@@ -50,10 +50,11 @@ citations:
   - dispositifs/income-tax.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/legalreports/legalreports-ita-cap338.pdf
   sha256: 7c859055f3d8c677304d14cd1e5f37a483f10bb8b8ea09df02fd1c0a7fa175ae
-  statut: a_verifier
+  statut: verifie
   page_constatee: '1 ; 38 ; 135-136'
+  verifie_le: '2026-12-30'
   note: >
-    Semée par ppg-verification --seed-citations le 2026-12-30. Édition révisée 2023 (copie legalreports.ug) : s. 22(1)(d) p. 38 ; Schedule 4, Part I (barème) pp. 135-136 (pagination imprimée 11707-11708). Q389 b (30/12) : copie relayée par un tiers (legalreports.ug), pas une preuve ; à vérifier sur une copie officielle (site de l'institution, ULRC, Gazette).
+    Semée par ppg-verification --seed-citations le 2026-12-30. Édition révisée 2023 (copie legalreports.ug) : s. 22(1)(d) p. 38 ; Schedule 4, Part I (barème) pp. 135-136 (pagination imprimée 11707-11708). Q389 b (30/12) : copie relayée par un tiers (legalreports.ug), pas une preuve ; à vérifier sur une copie officielle (site de l'institution, ULRC, Gazette). Q404 c (30/12) : copie de tiers concordante avec une source officielle — compendium officiel de l'URA « as of July, 2021 » (ura/ura-domestic-tax-laws-2021-07.pdf) : barème des résidents et non-résidents (2 820 000 / 4 020 000 / 4 920 000 / 120 000 000) p. 116, s. 22(1)(d) « local service tax paid by an individual » p. 38 (Cap. 340, numérotation antérieure). Concordance limitée à ces dispositions.
 - texte_cite: Income Tax (Amendment) Act, 2023
   url: https://cmis.parliament.go.ug/cmis/views/26614456-d3bf-42da-a144-56d3bf32da28;1.0
   fichiers:
@@ -125,10 +126,11 @@ citations:
   - dispositifs/income-tax.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/mrt/mrt-ita-amendment-act-2026.pdf
   sha256: 2ca48d56dce6ced7faee4400100be3fe5f3ea5f2dfc7cacf78f243f9eac7b69c
-  statut: a_verifier
+  statut: verifie
   page_constatee: '1-4 ; 11 ; 15-16'
+  verifie_le: '2026-12-30'
   note: >
-    Semée par ppg-verification --seed-citations le 2026-12-30. Scan sans couche texte, relu par OCR tesseract le 2026-12-30 : page d'assentiment signée p. 2 (date manuscrite, 20/08/2026) ; s. 1 (effet 1/07/2026) p. 4 ; s. 16(a) (Schedule 4, Part 1) p. 11 ; certificat du Clerk (adopté à nouveau le 4/08/2026) p. 15, authentification p. 16. Q389 b (30/12) : copie relayée par un tiers (MRT Tax (scan de l'exemplaire sanctionné)), pas une preuve ; à vérifier sur une copie officielle (site de l'institution, ULRC, Gazette).
+    Semée par ppg-verification --seed-citations le 2026-12-30. Scan sans couche texte, relu par OCR tesseract le 2026-12-30 : page d'assentiment signée p. 2 (date manuscrite, 20/08/2026) ; s. 1 (effet 1/07/2026) p. 4 ; s. 16(a) (Schedule 4, Part 1) p. 11 ; certificat du Clerk (adopté à nouveau le 4/08/2026) p. 15, authentification p. 16. Q389 b (30/12) : copie relayée par un tiers (MRT Tax (scan de l'exemplaire sanctionné)), pas une preuve ; à vérifier sur une copie officielle (site de l'institution, ULRC, Gazette). Q404 c (30/12) : copie de tiers concordante avec une source officielle — URA, « Changes to PAYE return form following the Income Tax (Amendment) Act, 2026 » (7/09/2026, ura/ura-paye-return-ita-2026-2026-09-07.html) et page « PAYE rates » : barème mensuel des résidents dès le 1/07/2026 (0-335 000 nul ; 20 % ; 25 % au-delà de 410 000 ; 30 % au-delà de 485 000 ; 10 % additionnels au-delà de 10 000 000), soit ×12 exactement la s. 16(a) (4 020 000 / 4 920 000 / 5 820 000 / 120 000 000 ; 180 000 ; 405 000). Concordance limitée au barème et à la date d'effet.
 - jo: Bills Supplement n° 2 à la Uganda Gazette n° 33, vol. CXIX, 27 mars 2026
   texte_cite: Income Tax (Amendment) Bill, 2026 (Bill No. 6)
   url: https://pwatch-backend-production.up.railway.app/media/bill_documents/Income_Tax_Amendment_Bill_2026_1.pdf
@@ -169,10 +171,11 @@ citations:
   - dispositifs/local-service-tax.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/legalreports/legalreports-ita-cap338.pdf
   sha256: 7c859055f3d8c677304d14cd1e5f37a483f10bb8b8ea09df02fd1c0a7fa175ae
-  statut: a_verifier
+  statut: verifie
   page_constatee: '1 ; 38 ; 135-136'
+  verifie_le: '2026-12-30'
   note: >
-    Semée par ppg-verification --seed-citations le 2026-12-30. Même copie que l'entrée précédente du Cap. 338 : s. 22(1)(d) p. 38 ; Schedule 4, Part I pp. 135-136. Q389 b (30/12) : copie relayée par un tiers (legalreports.ug), pas une preuve ; à vérifier sur une copie officielle (site de l'institution, ULRC, Gazette).
+    Semée par ppg-verification --seed-citations le 2026-12-30. Même copie que l'entrée précédente du Cap. 338 : s. 22(1)(d) p. 38 ; Schedule 4, Part I pp. 135-136. Q389 b (30/12) : copie relayée par un tiers (legalreports.ug), pas une preuve ; à vérifier sur une copie officielle (site de l'institution, ULRC, Gazette). Q404 c (30/12) : même concordance que l'entrée précédente du Cap. 338 — compendium officiel de l'URA « as of July, 2021 » (ura/ura-domestic-tax-laws-2021-07.pdf), barème p. 116 et s. 22(1)(d) p. 38.
 - texte_cite: Local Governments Act, Chapter 138 (consolidation au 31/12/2023)
   url: https://media.ulii.org/media/legislation/120257/source_file/558bd636254a631b/1997-5.pdf
   fichiers:
@@ -379,20 +382,22 @@ citations:
   - dispositifs/vat.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/lawsafrica/lawsafrica-vat-amendment-act-2015.pdf
   sha256: 612df50995d182009e29c063b144395bd891bc4ebc86db0d4f4bba896d7fd784
-  statut: a_verifier
+  statut: verifie
   page_constatee: '1-4'
+  verifie_le: '2026-12-30'
   note: >
-    Semée par ppg-verification --seed-citations le 2026-12-30. Acts Supplement n° 4, Gazette n° 30 du 5/06/2015 (p. 1) ; s. 1 p. 2 ; s. 3 (s. 7) pp. 3-4. Q389 b (30/12) : copie relayée par un tiers (Laws.Africa via Wayback), pas une preuve ; à vérifier sur une copie officielle (site de l'institution, ULRC, Gazette).
+    Semée par ppg-verification --seed-citations le 2026-12-30. Acts Supplement n° 4, Gazette n° 30 du 5/06/2015 (p. 1) ; s. 1 p. 2 ; s. 3 (s. 7) pp. 3-4. Q389 b (30/12) : copie relayée par un tiers (Laws.Africa via Wayback), pas une preuve ; à vérifier sur une copie officielle (site de l'institution, ULRC, Gazette). Q404 c (30/12) : copie de tiers concordante avec une source officielle — compendium officiel de l'URA « as of July, 2021 » (ura/ura-domestic-tax-laws-2021-07.pdf), s. 7(2) « one hundred and fifty million shillings » p. 419 (texte modifié par la s. 3(a) de l'Act). Concordance limitée à la s. 7(2).
 - texte_cite: Value Added Tax (Amendment) Act, 2018
   url: https://web.archive.org/web/2024id_/https://tradebarriers.org/library/regulations/Uganda/VALUE%20ADDED%20TAX%20(AMENDMENT)%20ACT,%202018.pdf
   fichiers:
   - dispositifs/vat.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/tradebarriers/tradebarriers-vat-amendment-act-2018.pdf
   sha256: 0e2355eb58355225e47179bc9466d9afb8a459a1720b40f2315a7ae3e7fa2490
-  statut: a_verifier
+  statut: verifie
   page_constatee: '1 ; 4-5'
+  verifie_le: '2026-12-30'
   note: >
-    Semée par ppg-verification --seed-citations le 2026-12-30. Copie tradebarriers.org via Wayback (adresse citée), conservée le 2026-12-30 : s. 1 (effet 1/07/2018) p. 4 ; s. 3 (s. 5) p. 5. Q389 b (30/12) : copie relayée par un tiers (tradebarriers.org via Wayback), pas une preuve ; à vérifier sur une copie officielle (site de l'institution, ULRC, Gazette).
+    Semée par ppg-verification --seed-citations le 2026-12-30. Copie tradebarriers.org via Wayback (adresse citée), conservée le 2026-12-30 : s. 1 (effet 1/07/2018) p. 4 ; s. 3 (s. 5) p. 5. Q389 b (30/12) : copie relayée par un tiers (tradebarriers.org via Wayback), pas une preuve ; à vérifier sur une copie officielle (site de l'institution, ULRC, Gazette). Q404 c (30/12) : copie de tiers concordante avec une source officielle — compendium officiel de l'URA « as of July, 2021 » (ura/ura-domestic-tax-laws-2021-07.pdf), s. 5(2)-(3) (retenue par les personnes désignées par avis au Journal officiel, quart du seuil de la s. 7(2)) p. 418. Concordance limitée à la s. 5.
 - texte_cite: Value Added Tax (Amendment) Act, 2022
   url: https://bills.parliament.ug/attachments/The%20Value%20Added%20Tax%20%28Amendment%29%20Act%2C%202022.pdf
   fichiers:
