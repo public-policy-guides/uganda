@@ -1,0 +1,476 @@
+citations:
+- texte_cite: Income Tax Act, Chapter 340 (Laws of Uganda, édition révisée 2000)
+  url: https://media.ulii.org/files/legislation/akn-ug-act-1997-11-eng-2000-12-31.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/lawsafrica/lawsafrica-ita-cap340-2000.pdf
+  sha256: 156c137b952a35c4761c55cda781b64faa00c3eae3747bcc2aa763d0a767a2f2
+  statut: verifie
+  page_constatee: '1 ; 87-88'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Consolidation Laws.Africa « as at 31 December 2000 » (copie Wayback de l'adresse citée) : Third Schedule, Part I, barème (1 560 000 / 2 820 000 / 4 920 000, coquille « exceeds shs. 1,560,000 » comprise) p. 87 ; Part VI p. 88.
+- texte_cite: Income Tax Bill, 1997 (Bill No. 8)
+  url: https://bills.parliament.ug/uploads/0035THE_INCOME_TAX_BILL,_1997.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-ita-hist-1997bill.pdf
+  sha256: 1f3b315519732d9a68523a5c0392d8f98b2418985843c08fbee90c294baee56a
+  statut: verifie
+  page_constatee: '1 ; 11 ; 151'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Bills Supplement n° 5 du 12/05/1997 (p. 1) ; cl. 1(2) p. 11 ; Third Schedule, Part I p. 151 (pagination imprimée 149).
+- texte_cite: Income Tax (Amendment) Act, 2002
+  url: https://bills.parliament.ug/attachments/Laws%20of%20Uganda%20%28Acts%29%20-%20THE%20INCOME%20%20TAX%20%28AMENDMENT%29%20ACT%202002.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-ita-hist-2002.pdf
+  sha256: 32e3865e6792499b35bd3c586c4c08c4a4bc752c416ab1aa69606ffc9b2423f5
+  statut: verifie
+  page_constatee: '1 ; 4'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Titre p. 1 ; s. 6 p. 4 (« exceeds Shs 2,820,000 », couche texte du scan). Page de la s. 1 absente du scan.
+- texte_cite: Income Tax (Amendment) Act, 2012
+  url: https://bills.parliament.ug/attachments/Laws%20of%20Uganda%20%28Acts%29%20-%20THE%20INCOME%20TAX%20%28AMENDMENT%29%20ACT%202012.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-ita-hist-2012.pdf
+  sha256: 541f92608c725fcb05f136fc49d46d3588456761529958605fff80a2a7b588df
+  statut: verifie
+  page_constatee: '1 ; 4-6'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Titre p. 1 ; s. 1 « come into force on 1st July, 2012 » p. 4 ; s. 3, Third Schedule Part I (4 020 000, 120 000 000) pp. 5-6.
+- jo: Revised Edition 2023, pp. 11707–11708 (barème), 11610 (s. 22(3)(h))
+  texte_cite: Income Tax Act, Cap. 338 (Laws of Uganda, Revised Edition 2023)
+  url: https://legalreports.ug/wp-content/uploads/2026/10/Income-Tax-Act-Cap-338.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/legalreports/legalreports-ita-cap338.pdf
+  sha256: 7c859055f3d8c677304d14cd1e5f37a483f10bb8b8ea09df02fd1c0a7fa175ae
+  statut: verifie
+  page_constatee: '1 ; 38 ; 135-136'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Édition révisée 2023 (copie legalreports.ug) : s. 22(1)(d) p. 38 ; Schedule 4, Part I (barème) pp. 135-136 (pagination imprimée 11707-11708).
+- texte_cite: Income Tax (Amendment) Act, 2023
+  url: https://cmis.parliament.go.ug/cmis/views/26614456-d3bf-42da-a144-56d3bf32da28;1.0
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-ita-amendment-2023-cmis.pdf
+  sha256: a15c2baf2d1da024698a581beeb07157e220950a007005f9f89558ded4408750
+  statut: verifie
+  page_constatee: '1 ; 4 ; 6-7'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Titre p. 1 ; s. 1 (effet 1/07/2023) p. 4 ; s. 13 (Third Schedule) pp. 6-7 (couche texte dégradée).
+- texte_cite: Income Tax (Amendment) Act, 2024
+  url: https://bills.parliament.ug/attachments/Income%20Tax%20(Amendment)%20Act,%202024.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-ita-amendment-2024.pdf
+  sha256: 8f608b64aa7a2fc903319249ed562eb407d953f67d07892766e4d7650c514026
+  statut: verifie
+  page_constatee: '4 ; 12-13'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. s. 1 (effet 1/07/2024) p. 4 ; s. 12 (Part XIV) pp. 12-13.
+- jo: Acts Supplement n° 9 à la Uganda Gazette n° 54, vol. CXVIII, 4 juillet 2025
+  texte_cite: Income Tax (Amendment) Act, 2025 (Act 13)
+  url: https://bills.parliament.ug/attachments/The%20Income%20Tax%20(Amendment)%20Act,%202025.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-ita-amendment-act-2025.pdf
+  sha256: 6322c93db167285b04dbe81335df00a7b9a4ebe53dd05cb032ebe383ced3e44f
+  statut: verifie
+  page_constatee: '1-4'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Acts Supplement n° 9, Gazette n° 54 du 4/07/2025 (p. 1) ; s. 1 (effet 1/07/2025) pp. 2-3 ; ss. 2-5 (Schedule 2) pp. 3-4.
+- texte_cite: Income Tax (Amendment) (No. 2) Act, 2025 (Act 18 of 2025)
+  url: https://ulii.org/en/akn/ug/act/2025/18/eng@2025-07-18
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: a_verifier
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Aucune copie conservée : ULII renvoie 403 aux outils (2026-12-30) ; à conserver puis vérifier.
+- texte_cite: Income Tax (Amendment) (No. 2) Bill, 2025
+  url: https://bills.parliament.ug/uploads/5439Income_Tax_(Amendment)(No.2)Bill,2025.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-ita-amendment-no2-bill-2025.pdf
+  sha256: 2dee1ad0a3418db05820d7b83c1a141504374f33c6bc270b439b9020426a3f47
+  statut: verifie
+  page_constatee: '1 ; 4'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Bills Supplement n° 5 du 25/03/2025 (p. 1) ; cl. 2 et 5 (Schedule 2) p. 4.
+- texte_cite: Budget Speech, Financial Year 2026/27 (MoFPED, 11 juin 2026)
+  url: https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Budget%20Speech%20FY%202026-27.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/mofped/mofped-budget-speech-2026-27.pdf
+  sha256: 0bec7c759315751b86b8032c03fd978435cd7aa3459ecb1f4bdce93a05ddcae7
+  statut: verifie
+  page_constatee: '43'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Mesure ii) : seuil PAYE « from Shs 235,000 to Shs 335,000 per month » p. 43.
+- jo: 'Act 21 of 2026, daté du 28/08/2026 sur ULII (API de recherche, 27/12/2026 : sources/tiers/ulii-extraits-recherche-2026-12-27.txt
+    ; page du document bloquée) ; Acts Supplement non lu'
+  texte_cite: Income Tax (Amendment) Act, 2026 (Act 21 of 2026)
+  url: https://mrt.tax/wp-content/uploads/2026/08/The-Income-TaxAmendment-Act-2026.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/mrt/mrt-ita-amendment-act-2026.pdf
+  sha256: 2ca48d56dce6ced7faee4400100be3fe5f3ea5f2dfc7cacf78f243f9eac7b69c
+  statut: verifie
+  page_constatee: '1-4 ; 11 ; 15-16'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Scan sans couche texte, relu par OCR tesseract le 2026-12-30 : page d'assentiment signée p. 2 (date manuscrite, 20/08/2026) ; s. 1 (effet 1/07/2026) p. 4 ; s. 16(a) (Schedule 4, Part 1) p. 11 ; certificat du Clerk (adopté à nouveau le 4/08/2026) p. 15, authentification p. 16.
+- jo: Bills Supplement n° 2 à la Uganda Gazette n° 33, vol. CXIX, 27 mars 2026
+  texte_cite: Income Tax (Amendment) Bill, 2026 (Bill No. 6)
+  url: https://pwatch-backend-production.up.railway.app/media/bill_documents/Income_Tax_Amendment_Bill_2026_1.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/pwatch/pwatch-ita-amendment-bill-2026.pdf
+  sha256: ede5e7023170208c3a52925ec2d13bd517d496cacf3e57c9799fc9f13c59e008
+  statut: verifie
+  page_constatee: '1 ; 3 ; 8-10'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Bills Supplement n° 2, Gazette n° 33 du 27/03/2026 (p. 1) ; cl. 1 (effet 1/07/2026) p. 3 ; cl. 20 (Schedule 4) pp. 8-10.
+- texte_cite: 'Kampala Associated Advocates, Tax alert : Income Tax (Amendment) Act 2026 (août 2026)'
+  url: https://www.kaa.co.ug/wp-content/uploads/2026/08/KAA-TAX-ALERT-INCOME-TAX-AMENDMENT-ACT-2026.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/kaa/kaa-tax-alert-ita-2026.pdf
+  sha256: 334bd9d32e6612615ad6ae2b3becdd5cd7f1747da3a103b199932a9dc1bdce3e
+  statut: verifie
+  page_constatee: '1-2'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Source secondaire : assentiment le 20/08/2026 (p. 1) ; « Higher PAYE Threshold », tranche de 25 % p. 2.
+- jo: Acts Supplement n° 5 à la Uganda Gazette n° 35, vol. CI, 7 juillet 2008
+  texte_cite: Local Governments (Amendment) (No. 2) Act, 2008 (Act 8 of 2008)
+  url: https://faolex.fao.org/docs/pdf/uga151713.pdf
+  fichiers:
+  - dispositifs/local-service-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/faolex/faolex-lg-amendment-no2-act-2008.pdf
+  sha256: 3160d6b410eac54af4e9cada08057716050feaeb34e36376bf413e5b811870fd
+  statut: verifie
+  page_constatee: '1 ; 4 ; 6 ; 11'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Acts Supplement n° 5, Gazette n° 35 du 7/07/2008 (p. 1) ; s. 1 (s. 80) pp. 4-6 ; s. 2 (Fifth Schedule, Part II) p. 11.
+- texte_cite: Income Tax Act, Cap. 338 (Revised Edition 2023)
+  url: https://legalreports.ug/wp-content/uploads/2026/10/Income-Tax-Act-Cap-338.pdf
+  fichiers:
+  - dispositifs/local-service-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/legalreports/legalreports-ita-cap338.pdf
+  sha256: 7c859055f3d8c677304d14cd1e5f37a483f10bb8b8ea09df02fd1c0a7fa175ae
+  statut: verifie
+  page_constatee: '1 ; 38 ; 135-136'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Même copie que l'entrée précédente du Cap. 338 : s. 22(1)(d) p. 38 ; Schedule 4, Part I pp. 135-136.
+- texte_cite: Local Governments Act, Chapter 138 (consolidation au 31/12/2023)
+  url: https://media.ulii.org/media/legislation/120257/source_file/558bd636254a631b/1997-5.pdf
+  fichiers:
+  - dispositifs/local-service-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/ulii/ulii-lga-cap138-2023.pdf
+  sha256: ed97fb4313e97065736a038069456beef06d4c1db5709f5083fc42410d9c29f9
+  statut: verifie
+  page_constatee: '1 ; 42 ; 75'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Consolidation « as at 31 December 2023 » (copie Wayback de l'adresse citée) : s. 83 (local service tax) p. 42 ; s. 193 et liste des modificatifs p. 75.
+- texte_cite: Wakiso District Local Government, circulaire LST 2024/2025 (2/07/2024)
+  url: https://wakiso.go.ug/wp-content/uploads/2025/12/LOCAL-SERVICE-TAX-CIRCULAR-FOR-FINANCIAL-YEAR-2024-2025.pdf
+  fichiers:
+  - dispositifs/local-service-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/wakiso/wakiso-lst-circular-2024-25.pdf
+  sha256: 9f35740328730dd34bf5a71753964386b56d3de6440f185acddcf3d2b324b84d
+  statut: verifie
+  page_constatee: '1-3'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Scan sans couche texte, relu par OCR tesseract le 2026-12-30 : circulaire LST 2024/2025 p. 1, barème (base nette de PAYE, 100 000) p. 2. Source administrative secondaire.
+- texte_cite: KCCA, Local Service Tax (LST) (Assessment & Payment), février 2017
+  url: https://www.kcca.go.ug/uDocs/Local_Service_Tax_FAQs.pdf
+  fichiers:
+  - dispositifs/local-service-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/kcca/kcca-lst-faq-2017.pdf
+  sha256: 0373226762647118033541a032e9d30d42d330068598a3de6742faedfeaf51c2
+  statut: verifie
+  page_constatee: '1 ; 3-5'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Source administrative secondaire : tableaux de la LST pp. 3-5.
+- texte_cite: 'National Social Security Fund Act, Cap. 222 (édition révisée 2000 ; History : Act 8/1985)'
+  url: https://ulii.org/akn/ug/act/1985/8
+  fichiers:
+  - dispositifs/nssf.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/ulii/ulii-nssf-act-cap222-2000.pdf
+  sha256: 76bed6474edd2b2ba4b95e4fe374d813ef13859e6b4c2932f7261ae946e4479a
+  statut: verifie
+  page_constatee: '1 ; 11-14 ; 38'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Cap. 222 (copie Laws.Africa via Wayback) : cotisations (5 %, 10 %) pp. 11-14 ; note « History: Act 8/1985 » p. 38.
+- texte_cite: NSSF Uganda, « 40 Years of National Social Security Fund (1985–2025) »
+  url: https://www.nssfug.org/savings-digest/40-years-of-national-social-security-fund-1985-2025/
+  fichiers:
+  - dispositifs/nssf.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/nssfug/nssfug-40-years-nssf-1985-2025.html
+  sha256: d10a9d0e82f3839b50ed4a762dfea923749f247869ea194a4297481a1a38c391
+  statut: verifie
+  page_constatee: 'page web'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Source secondaire : « Contribution rate revised to 15% (10% employer, 5% employee) » (1985). Copie HTML conservée le 2026-12-30.
+- texte_cite: NSSF Uganda, « A history of Social Security in Uganda »
+  url: https://www.nssfug.org/savings-digest/a-history-of-social-security-in-uganda/
+  fichiers:
+  - dispositifs/nssf.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/nssfug/nssfug-history-social-security-uganda.html
+  sha256: 43df13e658729b60fda073b7a0a9a34f8a1f0ab50f1af6e943b050feabdba110
+  statut: verifie
+  page_constatee: 'page web'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Source secondaire : Social Security Act 1967, Decree n° 33 du 28/03/1972, projet de loi du 22/11/1984. Copie HTML conservée le 2026-12-30.
+- texte_cite: National Social Security Fund Act, Cap. 230 (Laws of Uganda, Revised Edition 2023)
+  url: https://www.nssfug.org/site/assets/files/1501/nssf_act_cap_230.pdf
+  fichiers:
+  - dispositifs/nssf.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/nssfug/nssfug-nssf-act-cap230.pdf
+  sha256: 61adbe80fd7e79883eec43a966fd1c88dfd837a62d05842661a38652b0abefb4
+  statut: verifie
+  page_constatee: '1 ; 6-11'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Scan sans couche texte, relu par OCR tesseract le 2026-12-30 : s. 6 p. 6 (pagination imprimée 8213), s. 10 pp. 7-8 (8214-8215), s. 11 pp. 8-9 (8215-8216), s. 12 pp. 10-11 (8217-8218).
+- jo: Acts Supplement n° 1 à la Uganda Gazette n° 1, vol. CXV, 7 janvier 2022
+  texte_cite: National Social Security Fund (Amendment) Act, 2022 (Act 1 of 2022)
+  url: https://www.nssfug.org/site/assets/files/1508/thenssfamendmentact2021.pdf
+  fichiers:
+  - dispositifs/nssf.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/nssfug/nssfug-nssf-amendment-act-2022.pdf
+  sha256: 2df485b940be7ba82dd3c0fd3df100ceace5e3a13472902bbb03491ad577cf27
+  statut: verifie
+  page_constatee: '1 ; 3-4'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Acts Supplement n° 1 du 7/01/2022 (p. 1) ; s. 1 (commencement) pp. 3-4.
+- texte_cite: Pensions Act, Cap. 286 (édition révisée 2000), consolidation ULII au 28/06/2018
+  url: https://ulii.org/akn/ug/act/ord/1951/13/eng@2018-06-28
+  fichiers:
+  - dispositifs/public-service-pension.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/ulii/ulii-pensions-act-cap286-2018.pdf
+  sha256: 117e5471c905cf27fe6e587c5183c1b7a90f17c65d937229c93b688cf7ce1146
+  statut: verifie
+  page_constatee: '1 ; 3-16'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Consolidation Laws.Africa « as at 28 June 2018 » (copie Wayback) : s. 10, 12, 13 et Premier annexe, à partir de la p. 3.
+- texte_cite: Pensions Act, Cap. 286, consolidation ULII au 28/06/2018
+  url: https://ulii.org/akn/ug/act/si/2018/33/eng@2018-06-28
+  fichiers:
+  - dispositifs/public-service-pension.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/ulii/ulii-pensions-act-cap286-2018.pdf
+  sha256: 117e5471c905cf27fe6e587c5183c1b7a90f17c65d937229c93b688cf7ce1146
+  statut: verifie
+  page_constatee: '1 ; 16'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Copie conservée : la consolidation au 28/06/2018 (adresse de l'Act, pas celle du S.I. 2018/33 citée) ; règl. 4A et 4B p. 16.
+- texte_cite: Public Service Pension Fund Act, 2025
+  url: https://www.publicservice.go.ug/download/the-public-service-pension-fund-act-2025/
+  fichiers:
+  - dispositifs/public-service-pension.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/mops/mops-pspf-act-2025.pdf
+  sha256: 447a992bd59d77ea36d6289426a33ab77c35a1d0275b98cfde7bab406fa228dd
+  statut: verifie
+  page_constatee: '1-49'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Public Service Pension Fund Act, 2025 (copie du ministère, 49 p.) : titre p. 1 ; sections citées dans le corps.
+- texte_cite: Public Service Pension Fund Bill, 2024 (Bill No. 79 of 2024), Bills Supplement No. 12 du
+    4/10/2024 à l'Uganda Gazette n° 66, vol. CXVII
+  url: https://bills.parliament.ug/uploads/0359The_Public_Service_Pension_Fund_Bill,2024.pdf
+  fichiers:
+  - dispositifs/public-service-pension.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-pspf-bill-2024.pdf
+  sha256: 37a2371ff209bf66cd25ed76c8098fc0594ec7afa864b20bcfe52db6def87f08
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Bills Supplement, Bill No. 79 of 2024 : en-tête p. 1 ; commencement par avis du ministre p. 9. Copie conservée le 2026-12-30.
+- texte_cite: Galaxy FM, « Public servants to surrender 5% of salaries as government rolls out new pension
+    scheme » (10/12/2026)
+  url: https://www.galaxyfm.co.ug/2026/12/10/public-servants-to-surrender-5-of-salaries-as-government-rolls-out-new-pension-scheme/
+  fichiers:
+  - dispositifs/public-service-pension.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/galaxyfm/galaxyfm-pspf-5pc-2026-12-10.html
+  sha256: 7c63aac28de75a17dc59132ebf06b32cf3050878a6c14c482d158ba674fccaf6
+  statut: verifie
+  page_constatee: 'page web'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Presse : titre conforme. Copie HTML conservée le 2026-12-30.
+- texte_cite: UG Standard, « Government introduces minimum monthly pay in landmark pension overhaul »
+    (7/03/2026)
+  url: https://www.ugstandard.com/government-introduces-minimum-monthly-pay-in-landmark-pension-overhaul/
+  fichiers:
+  - dispositifs/public-service-pension.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/ugstandard/ugstandard-pension-minimum-pay.html
+  sha256: 4a993b6d19ed6b24bad478c31ce0289cdfdb6a32bedef589427eac3df85b6ce9
+  statut: verifie
+  page_constatee: 'page web'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Presse : titre conforme. Copie HTML conservée le 2026-12-30.
+- texte_cite: URBRA, « Uganda ushers in a new era for public service pensions » (11/11/2025)
+  url: https://urbra.go.ug/2025/11/11/uganda-ushers-in-a-new-era-for-public-service-pensions/
+  fichiers:
+  - dispositifs/public-service-pension.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/urbra/urbra-new-era-public-service-pensions-2025-11-11.html
+  sha256: 8fcf504a7af1c5d7ae182caf9c44366639b71fae4edb1ecd488de2a8d4294ca4
+  statut: verifie
+  page_constatee: 'page web'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Page du régulateur, titre conforme. Copie HTML conservée le 2026-12-30.
+- texte_cite: Value Added Tax Act, Cap. 349 (Revised Edition 2000)
+  url: https://businesslicences.go.ug/kcfinder/upload/files/V_A_T_act_chapter_349.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/businesslicences/businesslicences-vat-act-cap349.pdf
+  sha256: 6feaa3a6e9c6a75e37d60d55c5ecbf0ae5e97e5d26cb6dcbd801f33c9e8639ae
+  statut: verifie
+  page_constatee: '1 ; 9-10'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Cap. 349 (copie businesslicences.go.ug) : s. 7(2) « annual registration threshold is fifty million shillings » p. 10.
+- texte_cite: Value Added Tax (Rate of Tax) Order, 2005 (S.I. 2005 No. 51)
+  url: https://assets.ctfassets.net/j3e6q038l6io/475MCkjyShCJR0Xi1LZRE3/9c5c0c3f649b7296482805f23ae668d9/eBook_Domestic_tax_Laws_of_Uganda_20252026_H_G_Advocates.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/hg/hg-domestic-tax-laws-2025-26.pdf
+  sha256: 36214234d517a8067fc6d8b7ebc33a7920bdd5364ef5ea2fe70b4b60f05ef218
+  statut: verifie
+  page_constatee: '3 ; 101-103'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Recueil H&G 2025/26 (tiers) : VAT (Rate of Tax) Order, 2005, para. 2-4 (18 %) pp. 101-103.
+- texte_cite: Value Added Tax (Amendment) Act, 2014
+  url: https://bills.parliament.ug/attachments/The%20Value%20Added%20Tax%20%28Amendment%29%20Act%2C%202014.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-vat-act-2014.pdf
+  sha256: 05081b849f909955cc5fdfd579797de9029461741a9f26647efd58073a0c6d83
+  statut: verifie
+  page_constatee: '1 ; 3-4'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Titre p. 1 ; titre long et s. 1 (commencement) pp. 3-4.
+- texte_cite: Value Added Tax (Amendment) Act, 2015 (Act 5)
+  url: https://ulii.org/akn/ug/act/2015/5/eng@2015-06-05
+  fichiers:
+  - dispositifs/vat.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/lawsafrica/lawsafrica-vat-amendment-act-2015.pdf
+  sha256: 612df50995d182009e29c063b144395bd891bc4ebc86db0d4f4bba896d7fd784
+  statut: verifie
+  page_constatee: '1-4'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Acts Supplement n° 4, Gazette n° 30 du 5/06/2015 (p. 1) ; s. 1 p. 2 ; s. 3 (s. 7) pp. 3-4.
+- texte_cite: Value Added Tax (Amendment) Act, 2018
+  url: https://web.archive.org/web/2024id_/https://tradebarriers.org/library/regulations/Uganda/VALUE%20ADDED%20TAX%20(AMENDMENT)%20ACT,%202018.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/tradebarriers/tradebarriers-vat-amendment-act-2018.pdf
+  sha256: 0e2355eb58355225e47179bc9466d9afb8a459a1720b40f2315a7ae3e7fa2490
+  statut: verifie
+  page_constatee: '1 ; 4-5'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Copie tradebarriers.org via Wayback (adresse citée), conservée le 2026-12-30 : s. 1 (effet 1/07/2018) p. 4 ; s. 3 (s. 5) p. 5.
+- texte_cite: Value Added Tax (Amendment) Act, 2022
+  url: https://bills.parliament.ug/attachments/The%20Value%20Added%20Tax%20%28Amendment%29%20Act%2C%202022.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-vat-act-2022.pdf
+  sha256: daac5bd45283c7a244c8e827c2c69eae59c79b161a4dc78900ed3cc8f30ceffd
+  statut: verifie
+  page_constatee: '1 ; 4-6'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Titre p. 1 ; s. 1 (commencement) p. 4 ; s. 3, 5, 6 pp. 4-6.
+- texte_cite: Value Added Tax (Amendment) Act, 2023
+  url: https://bills.parliament.ug/attachments/Value%20Added%20Tax%28Amendment%29Act%2C2023.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-vat-act-2023.pdf
+  sha256: eb59f36093620005e69e2754d245201d44af5d3611002da31a9aa9177820bdae
+  statut: verifie
+  page_constatee: '1 ; 3-4'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Titre p. 1 ; s. 1 (effet 1/07/2023, couche texte dégradée « l'' .Iulv. 1023 ») p. 4.
+- texte_cite: Value Added Tax (Amendment) Act, 2024
+  url: https://bills.parliament.ug/attachments/Value%20Added%20Tax%20%28Amendment%29%20Act%2C%202024.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-vat-act-2024.pdf
+  sha256: 5e738187d3a73029c47072be254c9a1dc1680a0bf2ff4f99fbdcf1e7441342af
+  statut: verifie
+  page_constatee: '1 ; 4-7'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Titre p. 1 ; s. 1 (commencement) p. 5 ; s. 4, 5, 7 pp. 5-7.
+- texte_cite: Value Added Tax Act, Cap. 344 (H&G Advocates, Domestic Tax Laws of Uganda 2025/2026)
+  url: https://assets.ctfassets.net/j3e6q038l6io/475MCkjyShCJR0Xi1LZRE3/9c5c0c3f649b7296482805f23ae668d9/eBook_Domestic_tax_Laws_of_Uganda_20252026_H_G_Advocates.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/hg/hg-domestic-tax-laws-2025-26.pdf
+  sha256: 36214234d517a8067fc6d8b7ebc33a7920bdd5364ef5ea2fe70b4b60f05ef218
+  statut: verifie
+  page_constatee: '3 ; 23 ; 101-103'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Recueil H&G 2025/26 (tiers) : VAT Act Cap. 344, s. 7(2) (« one hundred fifty million ») p. 23 ; Order de 2005 pp. 101-103.
+- texte_cite: Value Added Tax (Amendment) Act, 2026 (Act 14 of 2026)
+  url: https://ulii.org/en/akn/ug/act/2026/14/eng@2026-06-05
+  fichiers:
+  - dispositifs/vat.yml
+  statut: a_verifier
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Aucune copie conservée : ULII renvoie 403 aux outils (2026-12-30) ; à conserver puis vérifier.
+- texte_cite: Value Added Tax (Amendment) Bill, 2026 (Bill No. 8)
+  url: https://bills.parliament.ug/uploads/0109Value_Added_Tax_%28Amendment%29_Bill%2C_2026.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-vat-bill-2026.pdf
+  sha256: 93501ea6591fae07a14635cfc7ee27344aa0d25fd2defb16d71b290b5c739448
+  statut: verifie
+  page_constatee: '1-3'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Bills Supplement n° 2, Gazette n° 33 du 27/03/2026 (p. 1) ; cl. 1 p. 2 ; cl. 3 (s. 7(2) : 150 à 250 millions) p. 3.
+- texte_cite: EY Global Tax Alert 2026-1253, Uganda issues Tax Amendment Acts for 2026 (11/06/2026)
+  url: https://globaltaxnews.ey.com/news/2026-1253-uganda-issues-tax-amendment-acts-for-2026
+  fichiers:
+  - dispositifs/vat.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/ey/ey-gta-2026-1253.html
+  sha256: d878ba7fe664e67a1550e3baf7add0f5b4a31affd178398eac1008548087906c
+  statut: verifie
+  page_constatee: 'page web'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. Source secondaire : Document ID 2026-1253. Copie HTML conservée le 2026-12-30.
