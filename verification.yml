@@ -1,4 +1,59 @@
 # Verification status of each chapter (SOC-11, ppg-verification ; docs/conventions/verification.md of the socle).
 # Keys: <volume>/<file>.qmd relative to site/<lang>/. Names of third parties only with a dated `consent`.
+# source_checks (Q435 b, 31/12/2026): a figure of the chapter matching an independent official secondary source
+# (administration, World Bank), copy kept in the sources repository (policy-guides-sources-uganda, corpus/).
 version: 1
-chapters: {}
+chapters:
+  income-tax/_income_tax.qmd:
+    source_checks:
+      - id: pit-taxfree-2026
+        claim: "tax-free band of 335,000 shillings a month for residents from 1 July 2026"
+        value: "Residents: 0 to 335,000 UGX a month, Nil"
+        source: "Uganda Revenue Authority, « PAYE rates » page (residents' monthly schedule), captured 30/12/2026"
+        issuer: Uganda Revenue Authority
+        copy: ${POLICY_GUIDES_SOURCES}/uganda/corpus/ura/ura-paye-rates-2026-12-30.html
+        sha256: 9192fa9614a6a2f718989b1ed55d031db45c150e61940c8ffcdad77ca11b88e1
+        date: 2026-12-31
+        anchor: sec-pit-2026
+  pension-contributions/_pensions.qmd:
+    source_checks:
+      - id: pen-nssf-15
+        claim: "standard NSSF contribution of 15% of wages, of which 5% from the employee"
+        value: "total contribution of 15% of the employees' gross salary (employer contribution 10%, employee contribution 5%)"
+        source: "National Social Security Fund, audited financial statements for the year ended 30 June 2025, p. 16 of the PDF"
+        issuer: National Social Security Fund
+        copy: ${POLICY_GUIDES_SOURCES}/uganda/corpus/nssf/nssf-afs-2024-25.pdf
+        sha256: 672f242b991ebf7ceb7d16bd187eedc3488d13e46e6d5eb2410d71959b27e145
+        date: 2026-12-31
+        anchor: sec-pen-nssf
+  vat/_vat.qmd:
+    source_checks:
+      - id: vat-rate-18
+        claim: "standard rate of 18% since 1 July 2005"
+        value: "VAT is charged at a rate of 18%"
+        source: "Uganda Revenue Authority, Value Added Tax (VAT), Vol 2 Issue 4, FY 2023-24, p. 2"
+        issuer: Uganda Revenue Authority
+        copy: ${POLICY_GUIDES_SOURCES}/uganda/corpus/ura/ura-vat-vol2-issue4-2023-24.pdf
+        sha256: e60c69e36b5cdd4391feed09c2bbb067803fa5f8b379af993db7756b0246f59a
+        date: 2026-12-31
+        anchor: sec-vat-2005
+      - id: vat-threshold-2026
+        claim: "registration threshold of 300 million shillings from 1 July 2026"
+        value: "threshold increased from UGX 150,000,000 to UGX 300,000,000, effective July 01, 2026"
+        source: "Uganda Revenue Authority, « Revised Value Added Tax registration threshold » (public notice)"
+        issuer: Uganda Revenue Authority
+        copy: ${POLICY_GUIDES_SOURCES}/uganda/corpus/ura/ura-vat-threshold-2026.html
+        sha256: 08039f0606fceb322662b502cf24f36085e4456b8d4be9610b1cef37a4c8368d
+        date: 2026-12-31
+        anchor: sec-vat-2026
+  senior-citizens-grant/_senior_citizens_grant.qmd:
+    source_checks:
+      - id: scg-amount-25000
+        claim: "25,000 shillings a month per beneficiary"
+        value: "Senior Citizens Grant: benefit amount 25,000 USh per month (US$ 7)"
+        source: "World Bank, Uganda Economic Update, 14th Edition (February 2020), Table 7, p. 32 of the PDF"
+        issuer: World Bank
+        copy: ${POLICY_GUIDES_SOURCES}/uganda/corpus/worldbank/wb-ueu14-social-protection-2020.pdf
+        sha256: 70f32260e0e6dee96823afa8befac4c2997625fd8bb36227d43de5739a6d59bf
+        date: 2026-12-31
+        anchor: sec-scg-overview
