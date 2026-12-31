@@ -206,3 +206,29 @@
       consulte_le: 2026-12-27
   caveats:
     - "Control series (cross-check), not drawn; the UBOS Statistical Abstract (table A.66) deducts these refunds from VAT."
+
+- id: ug.excise_rsa
+  titre: Excises, Revenue Statistics in Africa
+  unite: bn UGX
+  perimetre: "Uganda, general government (S13), excises total (5121), fiscal years 1991/92-2024/25; excludes the petroleum duty (5123, L_2479) and the levies on mobile money, over-the-top services, bank charges and international calls (5126)"
+  frequence: A
+  sources:
+    - nom: OECD/ATAF/AUC, Revenue Statistics in Africa, SDMX flow DF_REVUGA, T_5121/_T/S13
+      url: https://data-explorer.oecd.org/
+      consulte_le: 2026-12-31
+  caveats:
+    - "Control series, not drawn yet: yield of the excise chapter pending roadmap Q443 (perimeter); spec data/sdmx/ug-excise-rsa.yml."
+    - "Published in million UGX, converted to billions."
+
+- id: ug.petroleum_duty_rsa
+  titre: Petroleum duty, Revenue Statistics in Africa
+  unite: bn UGX
+  perimetre: "Uganda, general government (S13), national line L_2479 « Petroleum duty » of 5123 (customs and import duties), fiscal years 1991/92-2024/25"
+  frequence: A
+  sources:
+    - nom: OECD/ATAF/AUC, Revenue Statistics in Africa, SDMX flow DF_REVUGA, T_5123/L_2479/S13
+      url: https://data-explorer.oecd.org/
+      consulte_le: 2026-12-31
+  caveats:
+    - "Control series, not drawn yet: yield of the excise chapter pending roadmap Q443 (perimeter); spec data/sdmx/ug-petroleum-duty-rsa.yml."
+    - "The flow classes it under customs over the whole period, although the Excise Duty Act 2014 lists fuel in Schedule 2 (item 8)."
