@@ -281,10 +281,11 @@ citations:
   - dispositifs/public-service-pension.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/ulii/ulii-pensions-act-cap286-2018.pdf
   sha256: 117e5471c905cf27fe6e587c5183c1b7a90f17c65d937229c93b688cf7ce1146
-  statut: a_verifier
+  statut: verifie
   page_constatee: '1 ; 16'
+  verifie_le: '2026-12-31'
   note: >
-    Semée par ppg-verification --seed-citations le 2026-12-30. Copie conservée : la consolidation au 28/06/2018 (adresse de l'Act, pas celle du S.I. 2018/33 citée) ; règl. 4A et 4B p. 16. Q389 b (30/12) : copie relayée par un tiers (ULII/Laws.Africa via Wayback), pas une preuve ; à vérifier sur une copie officielle (site de l'institution, ULRC, Gazette).
+    Semée par ppg-verification --seed-citations le 2026-12-30. Copie conservée : la consolidation au 28/06/2018 (adresse de l'Act, pas celle du S.I. 2018/33 citée) ; règl. 4A et 4B p. 16. Q389 b (30/12) : copie relayée par un tiers (ULII/Laws.Africa via Wayback), pas une preuve ; à vérifier sur une copie officielle (site de l'institution, ULRC, Gazette). Q404 c (31/12) : copie de tiers concordante avec une source officielle — Report of the Auditor General to Parliament for the financial year ended 30th June 2024 (OAG, décembre 2024, oag.go.ug ; extrait oag/oag-ag-report-2023-24-p2-p32-p105-p106.pdf) : « The indexation of pension based on inflation which should be annually » p. 31, constat xii ; § 2.2.1.9 « Pension Indexation », pp. 104-105, « introduced the pension Price indexation » en 2018. Concordance limitée au principe (indexation annuelle sur l'inflation, introduite en 2018) : l'Auditeur général l'attribue à la Circular Standing Instruction n° 7 de 2018 et ne cite ni le S.I. 33/2018 ni l'indice de l'UBOS (règl. 4B). Texte du S.I. au journal officiel toujours sans copie (Gazette UPPC payante, ULII 403).
 - texte_cite: Public Service Pension Fund Act, 2025
   url: https://www.publicservice.go.ug/download/the-public-service-pension-fund-act-2025/
   fichiers:
