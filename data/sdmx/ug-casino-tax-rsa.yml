@@ -1,0 +1,13 @@
+# SDMX series (ppg-sdmx refresh): casino and lottery tax of Uganda (5126, line L_2528), Revenue Statistics in Africa.
+# Control series (31/12/2026, Q443 b): the one line of 5126 not levied under the Excise Duty Act; not drawn.
+# Year Y = fiscal year (Y-1)/Y (July-June).
+series: ug-casino-tax-rsa
+dataflow: OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA
+filters: {MEASURE: TAX_REV, STANDARD_REVENUE: T_5126, SECTOR: S13, CTRY_SPECIFIC_REVENUE: L_2528, UNIT_MEASURE: UGX, FREQ: A}
+expect: {UNIT_MULT: "6"}
+start: 2021
+end: 2025
+scale: 0.001
+decimals: 1
+source: OECD/ATAF/AUC, Revenue Statistics in Africa, flow DF_REVUGA, T_5126/L_2528/S13 (casino and lottery tax)
+checks: {2021: 13300}

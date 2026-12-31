@@ -1,5 +1,6 @@
 # National accounts plan of Uganda (socle.plan): attaches each scheme (same id as dispositifs/<id>.yml) to the
-# macro frame and declares the yield series. Decision Q143 a (author, 27/12/2026): VAT and PAYE only.
+# macro frame and declares the yield series. Decision Q143 a (author, 27/12/2026): VAT and PAYE; Q443 b (31/12/2026):
+# excise duty and petroleum duty.
 # Series: data/sdmx/ (Revenue Statistics in Africa, ppg-sdmx) and data/releves/ (UBOS GDP, ppg-manual-series).
 # Years: Y = fiscal year (Y-1)/Y (July-June). English labels: they show in the tables of the English edition.
 # GDP by base: ratios are computed within a base only (base 1997/98 for 1997/98-1999/00, base 2002 for
@@ -44,6 +45,35 @@ rattachements:
     denominateurs: [recettes_fiscales]
     volume: vat
     chapitre: _vat
+
+  # Q443 b (author, 31/12/2026): yield of the excise chapter in two attachments, excises (RSA 5121) and the petroleum
+  # duty (RSA 5123, line L_2479), two figures. RSA classes the duty on fuel under import duties; UBOS table A.66 under
+  # excise taxes (same amounts, 2020/21-2024/25).
+  - ref: excise
+    libelle: Excise duty (excluding fuel)
+    operation: D.214
+    libelle_operation: taxes on specific products
+    serie_rendement: ug-excise-rsa
+    ruptures:
+      "2001": "GDP in base 2002 for 2000/01-2007/08, in base 1997/98 before (no linking)"
+      "2009": "GDP in base 2016/17 for 2008/09-2019/20, in base 2002 before (no linking)"
+      "2021": "GDP in base 2023/24 from 2020/21, in base 2016/17 for 2008/09-2019/20 (no linking)"
+    denominateurs: [recettes_fiscales]
+    volume: excise
+    chapitre: _excise
+
+  - ref: petroleum-duty
+    libelle: Petroleum duty
+    operation: D.214
+    libelle_operation: taxes on specific products
+    serie_rendement: ug-petroleum-duty-rsa
+    ruptures:
+      "2001": "GDP in base 2002 for 2000/01-2007/08, in base 1997/98 before (no linking)"
+      "2009": "GDP in base 2016/17 for 2008/09-2019/20, in base 2002 before (no linking)"
+      "2021": "GDP in base 2023/24 from 2020/21, in base 2016/17 for 2008/09-2019/20 (no linking)"
+    denominateurs: [recettes_fiscales]
+    volume: excise
+    chapitre: _excise
 
   - ref: nssf
     libelle: NSSF contributions

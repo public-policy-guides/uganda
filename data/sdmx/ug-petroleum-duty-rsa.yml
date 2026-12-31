@@ -1,5 +1,5 @@
 # SDMX series (ppg-sdmx refresh): petroleum duty of Uganda, OECD/ATAF/AUC, Revenue Statistics in Africa.
-# Prepared on 31/12/2026 for the yield of the `excise` chapter (roadmap Q443). The flow classes the duty on fuel under
+# Yield of the `excise` chapter, second attachment (decision Q443 b, 31/12/2026). The flow classes the duty on fuel under
 # customs and import duties (5123, national line L_2479 « Petroleum duty ») over the whole period, although the Excise
 # Duty Act 2014 lists fuel in Schedule 2 (item 8). Year Y = fiscal year (Y-1)/Y (July-June).
 series: ug-petroleum-duty-rsa

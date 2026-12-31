@@ -1,0 +1,19 @@
+{
+ "cle": "ug-other-goods-taxes-rsa",
+ "millesime": "2026-11-24",
+ "source": "OECD/ATAF/AUC, Revenue Statistics in Africa, flow DF_REVUGA, T_5126/S13 (other taxes on specific goods and services)",
+ "base": null,
+ "indicateur": "ug-other-goods-taxes-rsa",
+ "extrait_le": "2026-12-31T11:05:57",
+ "observations": {
+  "2021": 332840.0,
+  "2022": 431852.294435749,
+  "2023": 524980.0,
+  "2024": 610029.607720953,
+  "2025": 720109.931164484
+ },
+ "couverture": {
+  "debut": "2021",
+  "fin": "2025"
+ }
+}
