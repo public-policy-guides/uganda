@@ -570,3 +570,37 @@ citations:
   verifie_le: '2026-12-31'
   note: >
     Semée par ppg-verification --seed-citations le 2026-12-31. Copie publiée par le Parlement : s. 1 p. 3 ; s. 3(h) (essence, gasoil) et 3(j) (item 13A) p. 7.
+- texte_cite: Ministerial Policy Statement FY 2015/16, Vote 018 Ministry of Gender, Labour and Social
+    Development (MoFPED, Sector 10 Social Development)
+  url: https://budget.finance.go.ug/sites/default/files/Sector%20Spending%20Agency%20Budgets%20and%20Performance/018%20124%20and%20500%20MPS%20SDS%20FY%202015-16.pdf
+  fichiers:
+  - dispositifs/senior-citizens-grant.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/mofped/mofped-mps-018-2015-16.pdf
+  sha256: 2258472572a265830f0bd8be25709b497c00927c1e315c9e37fc90d99bedb92a
+  statut: verifie
+  page_constatee: '1 ; 20 ; 29'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. Document budgétaire présenté au Parlement (« Submitted to Parliament for the Debate of Revenue and Expenditure », p. 1) ; Q446 b, Q447 a (postérieur à la date d'effet du pilote, en confirme le contenu). § 2.4.1 « Senior Citizen Grant to older persons aged 65 year + », § 2.4.1.1 15 districts pilotes, § 2.4.1.2 « Each beneficiary receives Shs25,000 every month » (p. 20) ; § 3.4.1.4.1 « the pilot was approved by Cabinet in 2010 » (p. 29).
+- texte_cite: Budget Speech FY 2020/21 (MoFPED)
+  url: https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/National%20Budget%20Speech%20FY%202020-21.pdf
+  fichiers:
+  - dispositifs/senior-citizens-grant.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/mofped/mofped-budget-speech-2020-21.pdf
+  sha256: fb2e6b7be9a6a8aa19a92fc54dcb2769a01b338a8c13e27baec3748cfc7a0e3d
+  statut: verifie
+  page_constatee: '15'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. Discours du budget lu au Parlement ; Q446 b, Q447 a (postérieur d'un exercice à la date d'effet de l'extension, en confirme le contenu). § 37 ii : « Roll out the Social Assistance Grant for the Elderly (SAGE) nationwide to persons aged 80 years and above, including the elderly aged 65 years and above in the piloted 15 districts », 107 Md Sh (p. 15).
+- texte_cite: Approved Estimates of Revenue and Expenditure FY 2019/20, Vote 018 (MoFPED)
+  url: https://budget.finance.go.ug/sites/default/files/Sector%20Spending%20Agency%20Budgets%20and%20Performance/2019-2020_ApprovedEstimatesVol1_018_MinistryofGender_LabourandSocialDevelopment_7_5_20193_25_55PM.pdf
+  fichiers:
+  - dispositifs/senior-citizens-grant.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/mofped/mofped-approved-estimates-2019-20-vote018.pdf
+  sha256: bd83a5cee3ba213265d3dc78f764af3e5d3bd1d9f7c72904d16339a8cd257235
+  statut: verifie
+  page_constatee: '21'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. Prévisions votées (document budgétaire présenté au Parlement) : sous-programme 03, « o/w Transfer to SAGE beneficiaries » 32 880 000 milliers (2018/19) puis « o/w Transfer of funds to ESP Secretariat and SAGE » 62 880 000 (2019/20), p. 21. Atteste le doublement du crédit à la date d'effet, pas la règle d'âge.

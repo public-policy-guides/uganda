@@ -18,7 +18,10 @@ No Act of Parliament establishes the grant. It rests on decisions of Cabinet car
 annual budget, so that its rules are known from the budget speeches of the Minister of Finance, the
 statements of ministers to Parliament and the documents of the programme. None of these has the force
 of a statute; every value in this chapter is therefore given with the document that states it, and
-those not read in an official document are marked as such. The Government's financial year runs from
+those not read in an official document are marked as such. A step is taken as established when a budget
+document laid before Parliament (budget speech, ministerial policy statement, approved estimates)
+confirms it, even a year or more after its date of effect; that date then comes from the documents of the
+programme, and the chapter says so. The Government's financial year runs from
 1 July to 30 June, and changes to the grant are dated by the financial year that carries their funding.
 
 ## Overview {#sec-scg-overview}
@@ -32,8 +35,8 @@ proposed, were reported to Parliament on 30 September 2026; neither had taken ef
 
 | Step | Date of effect | Age of eligibility | Monthly amount (shillings) | Districts covered | Status of the source |
 |---|---|---|---|---|---|
-| Pilot | first payments September–October 2011 | above 65; above 60 in Karamoja | 25,000 | 14, then 15 | programme and partner documents |
-| National roll-out | financial year 2019/20, announced | 80 and above; 65 and above in the 15 pilot districts | 25,000 | all | budget speech, ministerial statement |
+| Pilot | first payments September–October 2011 | above 65; above 60 in Karamoja | 25,000 | 14, then 15 | ministerial policy statement 2015/16 (budget); dates and Karamoja from programme and partner documents |
+| National roll-out | financial year 2019/20 | 80 and above; 65 and above in the 15 pilot districts | 25,000 | all | budget speech 2020/21 (budget); date from the programme; amount from a ministerial statement |
 | Reform (age approved, amount proposed) | not in force on 30 Sep 2026 | from 80 down to 65, progressively | 35,000, announced | all | ministerial statement |
 
 : Successive steps of the Senior Citizens' Grant {#tbl-scg-steps}
@@ -71,6 +74,13 @@ September–October 2011 in Kaberamaido, Kyenjojo and Kiboga, the very first in 
 Kaberamaido district; the Vice President performed the national launch of payments in October 2011
 [@ug-esp-key-dates]. The Cabinet decision of 2010 itself was not read.
 
+A budget document confirms the pilot four years after its start. The Ministerial Policy Statement of the
+ministry for 2015/16, submitted to Parliament with the budget, describes a "Senior Citizen Grant to
+older persons aged 65 year +" in 15 pilot districts, states that "each beneficiary receives Shs25,000
+every month", and recalls that "the pilot was approved by Cabinet in 2010" [@mofped-mps-2015, paras
+2.4.1–2.4.1.2 and 3.4.1.4.1]. It does not mention the lower age in Karamoja, which only UNICEF reports.
+The dates of the first payments come from the programme.
+
 The grant is an [unconditional cash transfer](#g-unconditional-cash-transfer): it is paid without any
 condition on the use of the money or on the behaviour of the beneficiary [@ug-unicef-scg-2017, p. 2].
 During the pilot, it was "limited to citizens above 65"; in the Karamoja region, "due to higher levels
@@ -107,7 +117,10 @@ the programme, "Government approves National roll out of the Senior Citizens Gra
 country's 135 districts" in November 2018, and memoranda of understanding were signed with the 74 new
 district local governments in September 2019 [@ug-esp-key-dates]; the Cabinet decision itself, and its
 exact date, were not read. The Budget Speech of June 2020 is the first official text read
-that states the rule. Since then, the age of eligibility is 80 in all districts, while persons aged 65
+that states the rule; it comes a year after the date of effect, which is that of the programme. The
+approved estimates for 2019/20 agree with that date: the transfer of the ministry for the programme rises
+from 32.9 billion shillings in 2018/19 ("Transfer to SAGE beneficiaries") to 62.9 billion in 2019/20
+("Transfer of funds to ESP Secretariat and SAGE") [@mofped-estimates-2019, p. 21]. Since then, the age of eligibility is 80 in all districts, while persons aged 65
 and over in the 15 pilot districts keep their entitlement [@ug-budget-speech-2020, para. 37(ii)].
 
 The amount did not change with the roll-out. On 30 September 2026, the Minister of State for Gender
