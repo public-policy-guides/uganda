@@ -48,6 +48,9 @@ etapes:
       (règlements insérés, avec renvoi « section 2 of Statutory Instrument 33 of 2018 »).
     portee: ajustement
     statut: verifie
+    gap:
+      reason: "official text not found: S.I. in the Uganda Gazette (UPPC, paid) and the ULRC revised edition 2023 (paid); only the ULII consolidation is kept"
+      search: "ULII (document 403, 27-30/12/2026), UPPC Gazette catalogue, publications.ulrc.go.ug, Ministry of Public Service site (neither the S.I. nor Circular Standing Instruction No. 7 of 2018), Wayback; Auditor General report 2023/24 used as an indication only (31/12/2026)"
     textes:
       - titre: "Pensions Act, Cap. 286, consolidation ULII au 28/06/2018"
         article: "Premier annexe, règl. 4A, 4B"

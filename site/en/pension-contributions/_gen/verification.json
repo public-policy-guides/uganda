@@ -1,10 +1,10 @@
 {
  "_pensions.qmd": {
-  "banner": "**Verification status**: first draft, 1 figure matching an official source (National Social Security Fund). [How this guide is verified](../verification.html)",
-  "level": 1
+  "banner": "**Verification status**: first draft, automatically compared with the texts (4/4) · 1 figure matching an official source (National Social Security Fund) · 1 gap reported. [How this guide is verified](../verification.html)",
+  "level": 3
  },
  "index.qmd": {
-  "banner": "**Verification status**: first draft, 1 figure matching an official source (National Social Security Fund). [How this guide is verified](../verification.html)",
-  "level": 1
+  "banner": "**Verification status**: first draft, automatically compared with the texts (4/4) · 1 figure matching an official source (National Social Security Fund) · 1 gap reported. [How this guide is verified](../verification.html)",
+  "level": 3
  }
 }
