@@ -470,3 +470,103 @@ citations:
   verifie_le: '2026-12-30'
   note: >
     Semée par ppg-verification --seed-citations le 2026-12-30. Source secondaire : Document ID 2026-1253. Copie HTML conservée le 2026-12-30.
+- texte_cite: Excise Duty Act, 2014 (Act 11 of 2014)
+  url: https://cmis.parliament.go.ug/cmis/views/65809a71-325d-4eae-809a-71325d9eaeda%253B1.0
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-excise-act-2014.pdf
+  sha256: ec385c53f5dde4ea3d97316c94b48459597d7208851a6680bd61b2524d65e84a
+  statut: verifie
+  page_constatee: '5 ; 23-25'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. Copie signée publiée par le Parlement (scan, lue par OCR page à page, item 13(d) lu à l'image) : s. 1 p. 5 ; Schedule 2, Part I, items 1, 2, 8, 9, 13 pp. 23-25 ; Part II p. 25. Texte adopté sur un site de l'État (Q403 a).
+- texte_cite: Excise Duty (Amendment) Act, 2015
+  url: https://cmis.parliament.go.ug/cmis/views/d329d200-3897-44ec-a9d2-00389734ecfb%253B1.0
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-excise-amend-2015.pdf
+  sha256: 7bea1e66b7096ff1133fe06f1e351b4618985fde25df501c9f5942974f62dc21
+  statut: verifie
+  page_constatee: '4-5'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. Copie signée publiée par le Parlement (scan, OCR) : s. 1 et s. 2(a), (b), items 8(a)-(b) pp. 4-5.
+- texte_cite: Excise Duty (Amendment) Act, 2016
+  url: https://cmis.parliament.go.ug/cmis/views/1e44409b-4398-486f-8440-9b4398286ff9%253B1.0
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-excise-amend-2016.pdf
+  sha256: cb3561775400d537ab4bf2177f5b19a381e3d56edb38c150f0d3142e3c2889e5
+  statut: verifie
+  page_constatee: '4-6'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. Copie signée publiée par le Parlement (scan, OCR) : s. 1 p. 4 ; s. 3, cigarettes et essence pp. 4-5, gasoil et sucre (item 9) p. 6.
+- texte_cite: Excise Duty (Amendment) Act, 2017
+  url: https://cmis.parliament.go.ug/cmis/views/cc9c84de-2b2d-42c6-9c84-de2b2d62c69f%253B1.0
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-excise-amend-2017.pdf
+  sha256: bced536a2eddc5e0f36a4452b26cdb85e66c5d5a8a2dcc398236369781c5d537
+  statut: verifie
+  page_constatee: '4-5'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. Copie signée publiée par le Parlement (scan, OCR) : s. 1 et s. 2(a)-(c) (cigarettes, bière) pp. 4-5.
+- texte_cite: Excise Duty (Amendment) Act, 2018
+  url: https://cmis.parliament.go.ug/cmis/views/dc653c01-6c4c-469c-a53c-016c4c569caf%253B1.0
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-excise-amend-2018.pdf
+  sha256: 103214b9e7a3cc907665f90543cd1dfd721bbcfa94dcff794fc64e66e5acd038
+  statut: verifie
+  page_constatee: '4 ; 8-9'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. Copie publiée par le Parlement (couche texte) : s. 1 p. 4 ; carburants, temps d'antenne, OTT, données « Nil », transferts 15 %, mobile money 1 % pp. 8-9.
+- texte_cite: Excise Duty (Amendment) (No. 2) Act, 2018
+  url: https://cmis.parliament.go.ug/cmis/views/c7ed9eb0-775a-47c9-ad9e-b0775a77c982%253B1.0
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-excise-amend-no2-2018.pdf
+  sha256: 9268b64db451e780b5e9cb946a36a305ba5a30a595ec6e94f5b8674d9604ced8
+  statut: verifie
+  page_constatee: '2-3'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. Copie signée publiée par le Parlement : assentiment le 15/11/2018 (date manuscrite) p. 2 ; s. 1 (à la publication) et s. 2 (item 13(f), 0,5 % des retraits) p. 3.
+- texte_cite: Excise Duty (Amendment) Act, 2020
+  url: https://cmis.parliament.go.ug/cmis/views/da55e637-e395-4cc0-95e6-37e395ccc050%253B1.0
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-excise-amend-2020.pdf
+  sha256: 7faf03456e751b0b43efa45f63d81909ab7d3e1568850d0cb4c9023e50282fbb
+  statut: verifie
+  page_constatee: '2-5'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. Copie signée publiée par le Parlement : assentiment le 24/11/2020 (date manuscrite) p. 2 ; s. 1 (à la publication) ; bière de malt, essence, gasoil pp. 4-5.
+- texte_cite: Uganda Revenue Authority, Domestic Tax Laws of Uganda as of July, 2021 — Excise Duty Act,
+    2014
+  url: https://ura.go.ug/en/download/compendium-for-various-domestic-tax-laws/?wpdmdl=20321
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/ura/ura-domestic-tax-laws-2021-07.pdf
+  sha256: e669e5cbe6feb47edbed6851f3d72cf044102b2934471535444d780aa2a29926
+  statut: verifie
+  page_constatee: '608 ; 622-625'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. Compendium officiel de l'URA (réimpression des lois fiscales « as of July, 2021 ») : assentiment de l'Act de 2014 p. 608 ; Schedule 2, Part I : cigarettes p. 622, bière p. 623, carburants et sucre p. 624, télécommunications et mobile money p. 625.
+- texte_cite: Excise Duty (Amendment) Act, 2024
+  url: https://cmis.parliament.go.ug/cmis/views/1e3bda71-4c5b-4d10-bbda-714c5b0d1027%253B1.0
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/uganda/corpus/parl/parl-excise-amend-2024.pdf
+  sha256: 7ceaee43d7495286d0b16b2c9c4a41fa3795736d8f1f6aec8aef63008beadbac
+  statut: verifie
+  page_constatee: '3-7'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. Copie publiée par le Parlement : s. 1 p. 3 ; s. 3(h) (essence, gasoil) et 3(j) (item 13A) p. 7.

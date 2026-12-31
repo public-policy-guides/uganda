@@ -17,7 +17,7 @@ site:
   bibliography:
   - references.json
   - ../references.json
-  objet: Uganda's value added tax since 1996, its income tax on employment income (PAYE) since 1997, its pension
+  objet: Uganda's value added tax since 1996, its excise duties since 2014, its income tax on employment income (PAYE) since 1997, its pension
     contributions (National Social Security Fund since 1985, Public Service Pension Fund from 2025) and its Senior
     Citizens' Grant, each value dated and tied to the text that set it.
   gabarit_parties: sequence-comptes
@@ -48,6 +48,20 @@ parties:
     adjacent_topics:
     - topic: Income tax on employment income
       volume: income-tax
+    - topic: Excise duty
+      volume: excise
+  - slug: excise
+    titre: Excise duty
+    resume: The Excise Duty Act of 2014 and its yearly amendments, on fuel, sugar, tobacco, beer, airtime, data and
+      mobile money.
+    chapitres:
+    - index.qmd
+    - _excise.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - topic: Value added tax
+      volume: vat
 - titre: IV. Secondary distribution of income
   compte: distribution_secondaire
   resume: Current taxes on income, social contributions paid by employees and employers, and social benefits in cash.

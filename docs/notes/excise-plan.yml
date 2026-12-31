@@ -1,0 +1,11 @@
+# Minimal plan of the chapter « Excise duty » (volume excise), English edition (Q440 a, 31/12/2026).
+# No generated block yet (yield series not built); the chapter is written by hand. The plan ties the
+# chapter to its measure for ppg-verification.
+dispositif: dispositifs/excise.yml
+qmd: site/en/excise/_excise.qmd
+base_legislative: false
+chapitre:
+  titre: Excise duty
+  ancre: sec-excise
+  prefixe: exc
+sections: []

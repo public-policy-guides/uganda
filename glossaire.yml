@@ -178,3 +178,16 @@ entries:
         A payment of money to an eligible person that imposes no condition on the use of the money or
         on the behaviour of the beneficiary, such as the Senior Citizens' Grant.
       synonymes: []
+
+  - id: excise-duty
+    acronyme: null
+    statut: valide
+    source_definition: {ref: ug-excise-act-2014, locator: "s. 4; Schedule 2"}
+    references: [ura-compendium-2021]
+    voir_aussi: []
+    en:
+      terme: Excise duty
+      definition: >-
+        A tax on the goods and services listed in Schedule 2 of the Excise Duty Act 2014, charged at the
+        amount per unit or the percentage of value written against each item.
+      synonymes: []

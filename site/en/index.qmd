@@ -7,18 +7,26 @@ format:
 ---
 
 ::: {.objet-precis}
-Uganda's value added tax since 1996, its income tax on employment income (PAYE) since 1997, its pension contributions (National Social Security Fund since 1985, Public Service Pension Fund from 2025) and its Senior Citizens' Grant, each value dated and tied to the text that set it.
+Uganda's value added tax since 1996, its excise duties since 2014, its income tax on employment income (PAYE) since 1997, its pension contributions (National Social Security Fund since 1985, Public Service Pension Fund from 2025) and its Senior Citizens' Grant, each value dated and tied to the text that set it.
 :::
 
 ## Parts
 
 ::: {.sommaire-parties}
 
-### III. [Value added tax](./vat/) {#partie-1}
+### III. Generation and allocation of primary income {#partie-1}
 
 [Generation and allocation of primary income accounts]{.etiquette-compte}
 
-The VAT Act of 1996, its standard rate and its registration threshold, Act by Act.
+Taxes on products, levied on sales and imports of goods and services.
+
+- [Value added tax](./vat/)
+
+  The VAT Act of 1996, its standard rate and its registration threshold, Act by Act.
+
+- [Excise duty](./excise/)
+
+  The Excise Duty Act of 2014 and its yearly amendments, on fuel, sugar, tobacco, beer, airtime, data and mobile money.
 
 ### IV. Secondary distribution of income {#partie-2}
 
