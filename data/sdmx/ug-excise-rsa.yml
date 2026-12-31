@@ -1,0 +1,15 @@
+# SDMX series (ppg-sdmx refresh): excises (5121) of Uganda, OECD/ATAF/AUC, Revenue Statistics in Africa.
+# Prepared on 31/12/2026 for the yield of the `excise` chapter; perimeter pending (roadmap Q443: 5121 alone, plus the
+# petroleum duty, or the whole Excise Duty Act). Year Y of the flow = fiscal year (Y-1)/Y (July-June).
+# 5121 excludes the petroleum duty (classed in 5123, line L_2479, spec ug-petroleum-duty-rsa) and the levies on mobile
+# money, over-the-top services, bank charges and international calls (5126).
+series: ug-excise-rsa
+dataflow: OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA
+filters: {MEASURE: TAX_REV, STANDARD_REVENUE: T_5121, SECTOR: S13, CTRY_SPECIFIC_REVENUE: _T, UNIT_MEASURE: UGX, FREQ: A}
+expect: {UNIT_MULT: "6"}
+start: 1992
+end: 2025
+scale: 0.001
+decimals: 1
+source: OECD/ATAF/AUC, Revenue Statistics in Africa, flow DF_REVUGA, T_5121/S13 (excises, total)
+checks: {2000: 132953.19, 2010: 275928.81, 2015: 720456.56, 2020: 1099823, 2025: 1883051.71}

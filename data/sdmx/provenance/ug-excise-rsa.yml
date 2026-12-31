@@ -1,0 +1,10 @@
+series: ug-excise-rsa
+url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA/all?format=csvfilewithlabels&startPeriod=1992&endPeriod=2025
+retrieved_at: '2026-12-31T10:42:27'
+last_modified: '2026-11-24'
+vintage: '2026-11-24'
+raw_sha256: 471f533517f64030d1777721f7304eed1bffd08dbd1ddffd81a6165559be704d
+raw_path: ~/.cache/ppg/sdmx/471f533517f64030d1777721f7304eed1bffd08dbd1ddffd81a6165559be704d.csv
+spec_sha256: 4c92a6c5c1f7a1d7e0bca316b94eba63087ff41c5d7671acf4be352b5568e30b
+cache_sha256: 4b97175cc0ce604bbc9f3f64a7676e2b3459982cf1a403589b412a90786f938d
+observations: 34
