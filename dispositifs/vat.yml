@@ -249,6 +249,9 @@ etapes:
       adoptée, sans l'établir sur le texte.
     portee: ajustement
     statut: a_reconstituer
+    gap:
+      reason: "Act 17 of 2025 not read: Uganda Gazette supplement Vol. CXVIII No. 54 of 4/07/2025 is paid (UPPC; no purchase, decision Q120 b); the ULII page is blocked; the Bill and a secondary alert are kept"
+      search: "ULII (pages and /source 403, media.ulii.org without DNS, 26-27/12/2026), UPPC catalogue (record 7379), Parliament Bill Tracker (Bill only), URA site (unreachable), Wayback (no capture), 27-30/12/2026"
     textes:
       - titre: "Value Added Tax (Amendment) Act, 2025 (Act 17 of 2025)"
         article: "sommaire (ss. 1-4) et titre long, d'après les extraits de recherche ULII ; corps non lu"
