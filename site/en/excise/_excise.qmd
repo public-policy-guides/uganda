@@ -64,7 +64,9 @@ to 1,230. The amounts are nominal: no text indexes them on prices.
 Sugar for household use bears an amount per kilogram; sugar for industrial use is taxed at zero
 [@ug-excise-act-2014, Schedule 2, items 9-10]. The duty was 50 shillings a kilogram in 2014 and 100 from
 1 July 2016 [@ug-excise-amend-2016, s. 3]. It was still 100 shillings in the reprint of July 2021
-[@ura-compendium-2021, p. 624], and no later Act read changes it before 2026.
+[@ura-compendium-2021, p. 624], and no later Act read changes it before 2026. The Budget Speech of
+2026 reports a rise to 200 shillings a kilogram from 1 July 2026, instead of the 300 proposed by the Bill
+(@sec-excise-2026).
 
 ## Tobacco and beer {#sec-excise-tobacco-beer}
 
