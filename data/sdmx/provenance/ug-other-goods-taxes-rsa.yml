@@ -1,0 +1,10 @@
+series: ug-other-goods-taxes-rsa
+url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA/all?format=csvfilewithlabels&startPeriod=2021&endPeriod=2025
+retrieved_at: '2026-12-31T11:05:57'
+last_modified: '2026-11-24'
+vintage: '2026-11-24'
+raw_sha256: 0c16d2978f2e0c19b7b49ec844d118c725d9898a013caf3638f876ffaea12e59
+raw_path: ~/.cache/ppg/sdmx/0c16d2978f2e0c19b7b49ec844d118c725d9898a013caf3638f876ffaea12e59.csv
+spec_sha256: 3a70a47c80acbb89edc12c68dd20610feaa62c26bb688b9f8e5b43f4f19ee179
+cache_sha256: ee54d03c7287e5bfa0464c3fbcafaa514a64fceec0a29716c6100b0b9812ab4b
+observations: 5

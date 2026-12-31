@@ -46,6 +46,17 @@ chapters:
         sha256: 08039f0606fceb322662b502cf24f36085e4456b8d4be9610b1cef37a4c8368d
         date: 2026-12-31
         anchor: sec-vat-2026
+  excise/_excise.qmd:
+    source_checks:
+      - id: exc-petroleum-2025
+        claim: "petroleum duty of 3,801.0 billion shillings in 2024/25 (Revenue Statistics in Africa, line L_2479)"
+        value: "(ii) Excise Taxes, Petroleum: 3801 (2024/25, billion Shs.)"
+        source: "Uganda Bureau of Statistics, Statistical Abstract 2025, table A.66, Classification of Central Government Revenue 2020/21-2024/25"
+        issuer: Uganda Bureau of Statistics
+        copy: "${POLICY_GUIDES_SOURCES}/uganda/corpus/ubos/12_2026Statistical_Abstract_2025_A.66_Classification_of_Central_Government_Revenue_2020_21_-_2024_25_(Billion_Shs.).xlsx"
+        sha256: f19c24bca5c8d59c1201d687e060bc0c403c1d8583d332162d744d1417234bad
+        date: 2026-12-31
+        anchor: sec-excise-yield-sources
   senior-citizens-grant/_senior_citizens_grant.qmd:
     source_checks:
       - id: scg-amount-25000

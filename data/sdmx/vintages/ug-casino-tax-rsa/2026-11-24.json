@@ -1,0 +1,19 @@
+{
+ "cle": "ug-casino-tax-rsa",
+ "millesime": "2026-11-24",
+ "source": "OECD/ATAF/AUC, Revenue Statistics in Africa, flow DF_REVUGA, T_5126/L_2528/S13 (casino and lottery tax)",
+ "base": null,
+ "indicateur": "ug-casino-tax-rsa",
+ "extrait_le": "2026-12-31T11:05:56",
+ "observations": {
+  "2021": 13310.0,
+  "2022": 53681.681742,
+  "2023": 75750.0,
+  "2024": 98307.133398,
+  "2025": 144142.792464
+ },
+ "couverture": {
+  "debut": "2021",
+  "fin": "2025"
+ }
+}

@@ -206,3 +206,24 @@ def test_depense_sage_ancienne_du_texte():
     for a, v in {**p, **d}.items():
         if a not in ("2012", "2013"):
             assert f"{v:.2f} billion" in scg, (a, v)
+
+
+def test_rendement_accises_du_texte():
+    """Rendement des accises (Q443 b, 31/12) : montants, parts et recoupement UBOS A.66 cités au chapitre."""
+    exc, pet, rf = _cache("ug-excise-rsa"), _cache("ug-petroleum-duty-rsa"), _cache("ug-tax-revenue-rsa")
+    autres, casino = _cache("ug-other-goods-taxes-rsa"), _cache("ug-casino-tax-rsa")
+    assert (exc["2025"], pet["2025"]) == (1883.1, 3801.0)
+    assert round(exc["2025"] + pet["2025"], 1) == 5684.1
+    assert round(100 * (exc["2025"] + pet["2025"]) / rf["2025"], 1) == 19.2
+    assert round(100 * pet["1992"] / rf["1992"], 1) == 30.2 and round(100 * exc["1998"] / rf["1998"], 1) == 14.4
+    # A.66 : ligne Petroleum, et excises hors pétrole (Other imports + Local goods)
+    petrole = {"2021": 2453.4, "2022": 2686.3, "2023": 2825.2, "2024": 3205.2, "2025": 3801.0}
+    hors = {"2021": 185.3 + 1480.0, "2025": 263.7 + 2429.7}
+    assert all(pet[a] == v for a, v in petrole.items())
+    assert round(autres["2021"] - casino["2021"], 1) == 319.5 and round(autres["2025"] - casino["2025"], 1) == 576.0
+    reste = {a: round(hors[a] - exc[a] - autres[a] + casino[a], 1) for a in hors}
+    assert reste == {"2021": 109.9, "2025": 234.3}
+    txt = _texte("excise", "_excise.qmd")
+    for bout in ("3,801.0\nbillion shillings", "5,684.1 billion shillings", "1,665.3 against 1,235.9",
+                 "2,693.4 against 1,883.1", "319.5 billion shillings", "{{< include _gen/exc-yield-rendement.md >}}"):
+        assert bout in txt, bout

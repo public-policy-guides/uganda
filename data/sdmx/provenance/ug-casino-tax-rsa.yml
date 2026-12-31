@@ -1,0 +1,10 @@
+series: ug-casino-tax-rsa
+url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA/all?format=csvfilewithlabels&startPeriod=2021&endPeriod=2025
+retrieved_at: '2026-12-31T11:05:56'
+last_modified: '2026-11-24'
+vintage: '2026-11-24'
+raw_sha256: 0c16d2978f2e0c19b7b49ec844d118c725d9898a013caf3638f876ffaea12e59
+raw_path: ~/.cache/ppg/sdmx/0c16d2978f2e0c19b7b49ec844d118c725d9898a013caf3638f876ffaea12e59.csv
+spec_sha256: aa773da89e84f532abf8e0f9398e5ccedca185439bb85c575da1738e50584cea
+cache_sha256: 2c77b5cc50f09ca06b598c569ca154b514568f66515e8ae521978d4702da4538
+observations: 5

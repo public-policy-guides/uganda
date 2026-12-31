@@ -3,7 +3,7 @@
 <!-- Un dispositif : les droits d'accise de l'Excise Duty Act 2014 (Schedule 2), suivis pour les biens et
 services de consommation courante des ménages. Chaque valeur est reliée à un texte et à un statut : voir
 dispositifs/excise.yml. Plan : vue d'ensemble, puis carburants, sucre, tabac et bière, télécommunications
-et mobile money, mesures de 2026. -->
+et mobile money, mesures de 2026, rendement (Q443 b). -->
 
 Uganda's excise duties have been set by the Excise Duty Act 2014 since 1 July 2014. This chapter follows
 the duties that fall on goods and services bought by most households: fuel, sugar, cigarettes, beer,
@@ -120,6 +120,51 @@ on petrol and diesel, expected to yield 450 billion shillings, and a rise of the
 to Shs 200 per kilogram", not 300 [@ug-budget-speech-2026, para. 144]. The amending Act itself was not
 read, and the values of 2026 in @tbl-excise-goods follow the Budget Speech.
 
+## What the duties yield {#sec-excise-yield}
+
+The revenue statistics that the OECD, the African Tax Administration Forum and the African Union
+Commission publish for Uganda give the receipts of excise duties from 1991/92 on two lines [@oecd-rsa-ug].
+The first holds the excises proper, on beer, spirits, soft drinks, cigarettes, sugar, cement and airtime.
+The second holds the duty on fuel, which these statistics class among import duties under the name of
+petroleum duty. The two figures below follow these two lines. Each year is a fiscal year, July to June;
+the figures label it by the year in which it ends (2025 for 2024/25).
+
+The duty on fuel yields about twice as much as all the other excises. In 2024/25 it brought in 3,801.0
+billion shillings, 12.9% of tax revenue, and the other excises 1,883.1 billion shillings, 6.4%; together,
+5,684.1 billion shillings, 19.2% of tax revenue (calculated). Both shares were higher in the 1990s. The
+petroleum duty was 30.2% of tax revenue in 1991/92 and fell to 11.0% in 2012/13; it has stayed between
+11.8% and 13.3% since. The other excises rose from 8.3% in 1991/92 to 14.4% in 1997/98, fell to 6.1% in
+2010/11, and have stayed between 6.4% and 8.5% since 2011/12. From 2005/06 to 2011/12 the first line
+also deducts refunds of the duty on diesel granted as exemptions, from 8.4 to 92.3 billion shillings a
+year [@oecd-rsa-ug].
+
+### Receipts as a share of GDP {#sec-excise-yield-gdp}
+
+The ratio to GDP uses the four bases of GDP of the Uganda Bureau of Statistics described in the [value added tax volume](../vat/index.html), without linking the bases; no ratio is given before 1997/98. In
+the two older bases the petroleum duty falls from 2.5% of GDP in 1997/98 to 1.9% in 2000/01 and returns to
+2.4% in 2007/08, while the other excises fall from 1.5% to 0.8% in 2006/07. The rebasing of 2008/09 cuts both
+ratios: base 2016/17 puts GDP for that year 60% above base 2002. In base 2016/17 the petroleum duty rises
+from 1.1% of GDP in 2012/13 to 1.5% in 2016/17 to 2018/19, and the other excises from 0.5% in 2008/09 to
+2010/11 to 0.9% in 2016/17 to 2018/19. In base 2023/24, from 2020/21, the two lines are 1.3% to 1.4% and
+0.7% of GDP.
+
+{{< include _gen/exc-yield-rendement.md >}}
+
+{{< include _gen/exc-yield-rendement-2.md >}}
+
+### Two sources for the receipts since 2020/21 {#sec-excise-yield-sources}
+
+The Statistical Abstract of the Bureau ranks the duty on fuel among excise taxes, with the excises on
+other imports and on local goods [@ubos-abstract-2025-a66]. Its line for petroleum gives the same amounts
+as the petroleum duty of the revenue statistics in each year from 2020/21 to 2024/25, from 2,453.4 to
+3,801.0 billion shillings. Its other excises are higher than the first line of the revenue statistics:
+1,665.3 against 1,235.9 billion shillings in 2020/21, 2,693.4 against 1,883.1 in 2024/25. The revenue
+statistics class elsewhere the duties on mobile money, over-the-top services, bank charges and
+international calls, with the casino and lottery tax, which is not an excise [@oecd-rsa-ug]. Without the
+casino tax, these lines amount to 319.5 billion shillings in 2020/21 and 576.0 in 2024/25. They explain
+most of the difference; the rest, 109.9 to 234.3 billion shillings a year, is not explained by the
+published lines (calculated).
+
 ## Not covered {#sec-excise-limits}
 
 The chapter leaves aside the duties on spirits, wine, soft drinks and water, and those on cement and
@@ -127,4 +172,4 @@ plastics. It also leaves aside motor vehicles, bank charges and international ca
 on beers made from local raw materials. Three Acts read change none of the duties followed: those of 2019
 and 2021, and the (No. 2) Act of 2023. The Acts of 2021 that set the values of the July 2021 reprint, of
 2022, of 2025 and of 2026 were not found on the website of Parliament; ULII, which may hold them, refuses
-automated access. The yield of the duties and their incidence on households are not covered.
+automated access. The incidence of the duties on households is not covered.

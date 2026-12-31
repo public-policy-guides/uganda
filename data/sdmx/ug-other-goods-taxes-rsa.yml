@@ -1,0 +1,14 @@
+# SDMX series (ppg-sdmx refresh): other taxes on specific goods and services (5126) of Uganda, Revenue Statistics in
+# Africa. Control series (31/12/2026, Q443 b): cross-check of the excise taxes of UBOS table A.66, not drawn. Its lines:
+# bank charges (L_2533), over-the-top services (L_2542), mobile money (L_2538), international calls (L_2454), casino and
+# lottery (L_2528, spec ug-casino-tax-rsa). Year Y = fiscal year (Y-1)/Y (July-June).
+series: ug-other-goods-taxes-rsa
+dataflow: OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVUGA
+filters: {MEASURE: TAX_REV, STANDARD_REVENUE: T_5126, SECTOR: S13, CTRY_SPECIFIC_REVENUE: _T, UNIT_MEASURE: UGX, FREQ: A}
+expect: {UNIT_MULT: "6"}
+start: 2021
+end: 2025
+scale: 0.001
+decimals: 1
+source: OECD/ATAF/AUC, Revenue Statistics in Africa, flow DF_REVUGA, T_5126/S13 (other taxes on specific goods and services)
+checks: {2021: 332840, 2025: 720109.93}

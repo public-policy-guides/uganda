@@ -217,7 +217,7 @@
       url: https://data-explorer.oecd.org/
       consulte_le: 2026-12-31
   caveats:
-    - "Control series, not drawn yet: yield of the excise chapter pending roadmap Q443 (perimeter); spec data/sdmx/ug-excise-rsa.yml."
+    - "Yield of the excise chapter, first attachment (decision Q443 b, 31/12/2026); spec data/sdmx/ug-excise-rsa.yml."
     - "Published in million UGX, converted to billions."
 
 - id: ug.petroleum_duty_rsa
@@ -230,5 +230,30 @@
       url: https://data-explorer.oecd.org/
       consulte_le: 2026-12-31
   caveats:
-    - "Control series, not drawn yet: yield of the excise chapter pending roadmap Q443 (perimeter); spec data/sdmx/ug-petroleum-duty-rsa.yml."
+    - "Yield of the excise chapter, second attachment (decision Q443 b, 31/12/2026); spec data/sdmx/ug-petroleum-duty-rsa.yml."
+    - "Equal to the « Petroleum » line of the excise taxes in UBOS Statistical Abstract 2025, table A.66, for 2020/21-2024/25."
     - "The flow classes it under customs over the whole period, although the Excise Duty Act 2014 lists fuel in Schedule 2 (item 8)."
+
+- id: ug.other_goods_taxes_rsa
+  titre: Other taxes on specific goods and services (5126), Revenue Statistics in Africa
+  unite: bn UGX
+  perimetre: "Uganda, general government (S13), 5126 total (bank charges, over-the-top services, mobile money, international calls, casino and lottery), fiscal years 2020/21-2024/25"
+  frequence: A
+  sources:
+    - nom: OECD/ATAF/AUC, Revenue Statistics in Africa, SDMX flow DF_REVUGA, T_5126/_T/S13
+      url: https://data-explorer.oecd.org/
+      consulte_le: 2026-12-31
+  caveats:
+    - "Control series (cross-check of the excise taxes of UBOS table A.66), not drawn; spec data/sdmx/ug-other-goods-taxes-rsa.yml."
+
+- id: ug.casino_tax_rsa
+  titre: Casino and lottery tax, Revenue Statistics in Africa
+  unite: bn UGX
+  perimetre: "Uganda, general government (S13), national line L_2528 of 5126, fiscal years 2020/21-2024/25"
+  frequence: A
+  sources:
+    - nom: OECD/ATAF/AUC, Revenue Statistics in Africa, SDMX flow DF_REVUGA, T_5126/L_2528/S13
+      url: https://data-explorer.oecd.org/
+      consulte_le: 2026-12-31
+  caveats:
+    - "Control series (cross-check), not drawn; not levied under the Excise Duty Act, deducted from 5126 in the comparison with UBOS table A.66."
