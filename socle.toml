@@ -26,3 +26,14 @@ manifestes = ["structure-en.yml"]
 [verifier]
 editorial_bloquant = true
 working_notes_blocking = true
+
+# Noyau « redistribution sociofiscale » (GUI-69 ; Q434 b, Q436 a, Q437 a, 31/12/2026) : impôts directs sur les
+# ménages (PAYE, LST), cotisations et retraites (provisoirement, Q439), TVA, transfert monétaire (SCG).
+# Tous les chapitres du guide y sont ; aucun hors noyau.
+[redistribution_core]
+chapters = [
+  "income-tax/_income_tax.qmd",
+  "pension-contributions/_pensions.qmd",
+  "vat/_vat.qmd",
+  "senior-citizens-grant/_senior_citizens_grant.qmd",
+]
