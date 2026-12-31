@@ -132,5 +132,45 @@
     },
     "URL": "https://budget.finance.go.ug/content/national-budget-performance-reports-51",
     "note": "One report per fiscal year; Vote 018 (Ministry of Gender, Labour and Social Development), tables of GoU releases and expenditure: project 1157 Social Assistance Grant for Empowerment (2011/12-2016/17), sub-programme 03 Disability and Elderly (2017/18-2020/21)."
+  },
+  {
+    "id": "mofped-mps-2015",
+    "type": "report",
+    "title": "Ministerial Policy Statement, FY 2015/16, Sector 10 Social Development, Vote 018 Ministry of Gender, Labour and Social Development",
+    "author": [
+      {
+        "literal": "Ministry of Gender, Labour and Social Development"
+      }
+    ],
+    "publisher": "Ministry of Finance, Planning and Economic Development",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "URL": "https://budget.finance.go.ug/sites/default/files/Sector%20Spending%20Agency%20Budgets%20and%20Performance/018%20124%20and%20500%20MPS%20SDS%20FY%202015-16.pdf",
+    "note": "Submitted to Parliament for the Debate of Revenue and Expenditure (p. 1). Paras 2.4.1-2.4.1.2 (p. 20 of the PDF), 3.4.1.4.1 (p. 29)."
+  },
+  {
+    "id": "mofped-estimates-2019",
+    "type": "report",
+    "title": "Approved Estimates of Revenue and Expenditure (Recurrent and Development), FY 2019/20, Volume 1, Vote 018 Ministry of Gender, Labour and Social Development",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Planning and Economic Development"
+      }
+    ],
+    "publisher": "Ministry of Finance, Planning and Economic Development",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://budget.finance.go.ug/sites/default/files/Sector%20Spending%20Agency%20Budgets%20and%20Performance/2019-2020_ApprovedEstimatesVol1_018_MinistryofGender_LabourandSocialDevelopment_7_5_20193_25_55PM.pdf",
+    "note": "Sub-programme 03 Disability and Elderly, p. 21 of the PDF."
   }
 ]

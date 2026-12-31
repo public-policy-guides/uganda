@@ -7,8 +7,10 @@
 # protection sociale et de décisions du Conseil des ministres, exécutées par le budget annuel. Il n'y
 # a donc pas de « texte primaire » au sens d'une loi : les sources officielles sont les discours du
 # budget (MoFPED), les déclarations ministérielles au Parlement et les documents du programme ESP
-# (MGLSD). Faute de loi, le statut le plus fort retenu est « annonce » ; les dates d'effet sont des
-# exercices budgétaires (1er juillet).
+# (MGLSD). Faute de loi, une étape est prouvée par un document budgétaire présenté au Parlement
+# (Q446 b, 31/12/2026), même postérieur à la date d'effet s'il en confirme le contenu ; la date d'effet tirée
+# d'un document du programme est alors signalée comme telle (Q447 a). Un communiqué ministériel ne prouve rien
+# (l'étape reste « annonce »). Les dates d'effet sont des exercices budgétaires (1er juillet).
 # Champ : citoyens ougandais d'au moins l'âge d'éligibilité, dans les districts couverts ; pas de
 # condition de ressources. Montant uniforme par personne (non par ménage).
 
@@ -17,7 +19,7 @@ titre: Senior Citizens' Grant (SAGE)
 etapes:
   - id: pilote-2010
     periode: "pilote (districts pilotes, 15 en 2020) — 30 juin 2019 pour la règle d'âge générale"
-    date_effet: "2011-09 (premiers paiements septembre-octobre 2011, Bululu, Kaberamaido ; Conseil des ministres juin 2010 ; programme ESP)"
+    date_effet: "2011-09 (premiers paiements septembre-octobre 2011, Bululu, Kaberamaido ; Conseil des ministres juin 2010) — date tirée du document du programme (ESP, « key dates »), non d'un document budgétaire (Q447 a)"
     nature: >
       Phase pilote : citoyens de plus de 65 ans, 60 ans dans la région de Karamoja (pauvreté et
       insécurité plus fortes) ; transfert de 25 000 Sh par mois (« 2013 value »), versé tous les
@@ -26,10 +28,20 @@ etapes:
       (Kaberamaido, Kyenjojo, Kiboga ; le premier à Bululu), lancement national des paiements
       octobre 2011, 47 districts en juillet 2017. « 61 districts » (page d'accueil ESP) non concordant
       avec 47 : non tranché.
+      Preuve budgétaire (Q446 b, Q447 a) : la déclaration de politique ministérielle du Vote 018 pour
+      2015/16, présentée au Parlement, confirme le pilote — SCG aux personnes de 65 ans et plus (§ 2.4.1),
+      15 districts pilotes (§ 2.4.1.1), « Each beneficiary receives Shs25,000 every month » (§ 2.4.1.2),
+      pilote approuvé par le Conseil des ministres en 2010 (§ 3.4.1.4.1). L'âge de 60 ans au Karamoja
+      n'y figure pas (UNICEF seul, source secondaire).
     portee: rupture
     rupture: true
-    statut: a_reconstituer
+    statut: verifie
     textes:
+      - titre: "Ministerial Policy Statement FY 2015/16, Vote 018 Ministry of Gender, Labour and Social Development (MoFPED, Sector 10 Social Development)"
+        article: "§ 2.4.1-2.4.1.2 (p. 20 du PDF) ; § 3.4.1.4.1 (p. 29) ; « Submitted to Parliament for the Debate of Revenue and Expenditure » (p. 1)"
+        url: "https://budget.finance.go.ug/sites/default/files/Sector%20Spending%20Agency%20Budgets%20and%20Performance/018%20124%20and%20500%20MPS%20SDS%20FY%202015-16.pdf"
+        fichier: sources/tiers/mofped-mps-018-2015-16.pdf
+        note: document budgétaire présenté au Parlement (Q446 b) ; postérieur à la date d'effet (Q447 a)
       - titre: "UNICEF Uganda, Investing in Social Protection in Uganda: The case for the expansion of the Senior Citizens' Grant (2017)"
         article: "§ 4 (« limited to citizens above 65 … Karamoja … 60 years ») ; montant 25 000 UGX (valeur 2013)"
         url: https://www.unicef.org/uganda/media/1726/file/The%20case%20for%20the%20senior%20citizens%20grant.pdf
@@ -46,7 +58,7 @@ etapes:
 
   - id: extension-2019
     periode: "exercice 2019/20 (décision de novembre 2018) — en vigueur"
-    date_effet: "2019-07-01 (exercice 2019/20 ; date administrative non vérifiée)"
+    date_effet: "2019-07-01 (exercice 2019/20) — date tirée du document du programme (ESP, « key dates ») et du doublement du crédit SAGE aux prévisions votées 2019/20 ; règle confirmée par le discours du budget 2020/21 (Q447 a)"
     nature: >
       Extension nationale décidée en novembre 2018 : à partir de l'exercice 2019/20, le SCG est
       étendu de 61 districts à tous les districts (135), pour les personnes de 80 ans et plus (ESP,
@@ -64,12 +76,18 @@ etapes:
       cohérent avec 25 000 Sh (écart de 4 % : frais, arriérés ou effectif moyen inférieur à
       l'effectif cumulé de l'année — non tranché).
     portee: rupture
-    statut: annonce
+    statut: verifie
     textes:
       - titre: "Budget Speech FY 2020/21 (MoFPED)"
-        article: "§ 37, ii"
+        article: "§ 37, ii (p. 15 du PDF)"
+        note: document budgétaire présenté au Parlement (Q446 b), postérieur d'un exercice à la date d'effet (Q447 a)
         url: "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/National%20Budget%20Speech%20FY%202020-21.pdf"
         fichier: sources/tiers/mofped-budget-speech-2020-21.pdf
+      - titre: "Approved Estimates of Revenue and Expenditure FY 2019/20, Vote 018 (MoFPED)"
+        article: "Sous-programme 03 Disability and Elderly, « o/w Transfer of funds to ESP Secretariat and SAGE » 62 880 000 milliers de Sh (2019/20) contre « Transfer to SAGE beneficiaries » 32 880 000 (2018/19), p. 21 du PDF"
+        url: "https://budget.finance.go.ug/sites/default/files/Sector%20Spending%20Agency%20Budgets%20and%20Performance/2019-2020_ApprovedEstimatesVol1_018_MinistryofGender_LabourandSocialDevelopment_7_5_20193_25_55PM.pdf"
+        fichier: sources/tiers/mofped-approved-estimates-2019-20-vote018.pdf
+        note: document budgétaire présenté au Parlement ; atteste le doublement du crédit en 2019/20, pas la règle d'âge
       - titre: "Parlement de l'Ouganda, communiqué « SAGE expansion stalls over Shs252 billion funding gap » (30/09/2026), diffusé par APO Group"
         url: https://www.africa-newsroom.com/press/uganda-social-assistance-grants-for-empowerment-sage-expansion-stalls-over-shs252-billion-funding-gap?lang=en
         note: "communiqué officiel du Parlement (copie APO ; parliament.go.ug injoignable) ; non conservé"
