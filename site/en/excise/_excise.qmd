@@ -1,0 +1,130 @@
+# Excise duty {#sec-excise}
+
+<!-- Un dispositif : les droits d'accise de l'Excise Duty Act 2014 (Schedule 2), suivis pour les biens et
+services de consommation courante des ménages. Chaque valeur est reliée à un texte et à un statut : voir
+dispositifs/excise.yml. Plan : vue d'ensemble, puis carburants, sucre, tabac et bière, télécommunications
+et mobile money, mesures de 2026. -->
+
+Uganda's excise duties have been set by the Excise Duty Act 2014 since 1 July 2014. This chapter follows
+the duties that fall on goods and services bought by most households: fuel, sugar, cigarettes, beer,
+airtime, internet data and mobile money. It dates each change from the Act of 2014 to the measures of
+2026, and states which values rest on a text read and which do not.
+
+## Overview {#sec-excise-overview}
+
+The Act of 2014 consolidated the law on excise duty. It is deemed to have come into force on 1 July 2014,
+although the President assented to it on 19 October 2014 [@ug-excise-act-2014, s. 1;
+@ura-compendium-2021, p. 608]. The goods and services listed in its Schedule 2 bear the [excise duty](#g-excise-duty) written
+against them [@ug-excise-act-2014, s. 4]. A duty is either an amount per unit, such as shillings per litre
+of fuel, or a percentage. A percentage applies to the ex-factory price of a good before tax, and to the
+price paid for a service before value added tax and excise duty [@ug-excise-act-2014, Schedule 2, Part II,
+para. 2]. Since 2017 several duties take the higher of the two: a percentage of the value or an amount per
+litre [@ug-excise-amend-2017, s. 2].
+
+The Act fixes the duties itself. They change only by an amending Act, almost every year, usually in force
+on 1 July, the first day of the financial year. Two of the Acts followed here came into force on their publication instead: the
+(No. 2) Act of 2018 and the Act of 2020 [@ug-excise-amend-no2-2018, s. 1; @ug-excise-amend-2020, s. 1].
+The tables below date them by the President's assent, since the date of publication was not read.
+
+| Text | In force from | Petrol | Diesel | Sugar | Cigarettes, soft pack | Malt beer |
+|---|---|---|---|---|---|---|
+| Excise Duty Act 2014 | [1 July 2014]{.insecable} | 950 | 630 | 50 | 35,000 | 60% |
+| Amendment Act 2015 | [1 July 2015]{.insecable} | 1,000 | 680 | 50 | 45,000 | 60% |
+| Amendment Act 2016 | [1 July 2016]{.insecable} | 1,100 | 780 | 100 | 50,000 | 60% |
+| Amendment Act 2017 | [1 July 2017]{.insecable} | 1,100 | 780 | 100 | 55,000 (local) | 60% or 1,860 |
+| Amendment Act 2018 | [1 July 2018]{.insecable} | 1,200 | 880 | 100 | 55,000 (local) | 60% or 1,860 |
+| Amendment Act 2020 | assent [24 November 2020]{.insecable} | 1,350 | 1,030 | 100 | 55,000 (local) | 60% or 2,050 |
+| Act as reprinted by the revenue authority | July 2021 at the latest | 1,450 | 1,130 | 100 | 55,000 (local) | 60% or 2,050 |
+| Amendment Act 2024 | [1 July 2024]{.insecable} | 1,550 | 1,230 | 100 | 55,000 (local) | 60% or 2,050 |
+| Budget Speech 2026/27 (Act not read) | [1 July 2026]{.insecable} | 1,750 | 1,430 | 200 | not changed | not changed |
+
+: Excise duty on selected goods, in shillings per litre (fuel), per kilogram (sugar) and per 1,000
+cigarettes, and for malt beer as a share of value or the higher of a share and an amount per litre. {#tbl-excise-goods}
+
+## Fuel {#sec-excise-fuel}
+
+Fuel bears an amount per litre. The Act of 2014 set 950 shillings on petrol ("motor spirit"), 630 on road
+diesel and 200 on illuminating kerosene [@ug-excise-act-2014, Schedule 2, item 8]. The duty on petrol and diesel
+then rose in steps of 50 to 150 shillings, in 2015, 2016, 2018 and 2020 [@ug-excise-amend-2015, s. 2;
+@ug-excise-amend-2016, s. 3; @ug-excise-amend-2018, Schedule 2; @ug-excise-amend-2020, Schedule 2].
+The Act of 2020 brought petrol to 1,350 shillings and diesel to 1,030.
+
+The reprint of the tax laws published by the Uganda Revenue Authority in July 2021 gives 1,450 shillings
+on petrol and 1,130 on diesel [@ura-compendium-2021, p. 624]. The amending Act that made this change was
+not found: the page of the 2021 Acts on the website of Parliament holds only an Act on spirits used for
+disinfectants. The change took effect in July 2021 at the latest. The Act of 2024 then set 1,550 and
+1,230 from 1 July 2024 [@ug-excise-amend-2024, s. 3(h)]. Illuminating kerosene has stayed at 200 shillings a litre in every text read, from 2014 to the reprint of
+2021 [@ug-excise-act-2014, Schedule 2, item 8(e); @ura-compendium-2021, p. 624].
+
+Over ten years the duty on petrol rose from 950 to 1,550 shillings a litre, and that on diesel from 630
+to 1,230. The amounts are nominal: no text indexes them on prices.
+
+## Sugar {#sec-excise-sugar}
+
+Sugar for household use bears an amount per kilogram; sugar for industrial use is taxed at zero
+[@ug-excise-act-2014, Schedule 2, items 9-10]. The duty was 50 shillings a kilogram in 2014 and 100 from
+1 July 2016 [@ug-excise-amend-2016, s. 3]. It was still 100 shillings in the reprint of July 2021
+[@ura-compendium-2021, p. 624], and no later Act read changes it before 2026. The Budget Speech of
+2026 reports a rise to 200 shillings a kilogram from 1 July 2026, instead of the 300 proposed by the Bill
+(@sec-excise-2026).
+
+## Tobacco and beer {#sec-excise-tobacco-beer}
+
+Cigarettes bear an amount per 1,000 sticks, which differs by the kind of pack. On the cheaper soft pack
+the duty rose from 35,000 shillings in 2014 to 45,000 in 2015 and 50,000 in 2016
+[@ug-excise-act-2014, Schedule 2, item 1(a); @ug-excise-amend-2015, s. 2(a); @ug-excise-amend-2016,
+s. 3]. From 1 July 2017 the Act distinguishes cigarettes made in Uganda from imported ones: 55,000
+shillings for a locally made soft pack and 75,000 for an imported one [@ug-excise-amend-2017, s. 2(a)].
+These amounts are unchanged in the reprint of 2021 [@ura-compendium-2021, p. 622].
+
+Malt beer bore 60% of its value in 2014 [@ug-excise-act-2014, Schedule 2, item 2(a)]. Since 1 July 2017
+the duty is the higher of 60% and an amount per litre, 1,860 shillings at first and 2,050 under the Act
+of 2020 [@ug-excise-amend-2017, s. 2(c); @ug-excise-amend-2020, Schedule 2; @ura-compendium-2021,
+p. 623]. The amount per litre applies when 60% of the value falls below it, that is, on the cheapest beers. Beers made from
+local raw materials bear lower duties, which are not followed here.
+
+## Airtime, data and mobile money {#sec-excise-telecom}
+
+Airtime on mobile phones has borne 12% of its price since 2014 [@ug-excise-act-2014, Schedule 2,
+item 13(d); @ura-compendium-2021, p. 625]. Internet data had no line in the Act of 2014. The Act of 2018
+made it "Nil", but taxed "over the top services", calls and messages carried over the internet, at 200
+shillings per user and per day [@ug-excise-amend-2018, Schedule 2]. In the reprint of July 2021 that line
+is repealed and data bears 12% of the fee, except data for medical and education services
+[@ura-compendium-2021, p. 625]; as for fuel, the amending Act was not found.
+
+The duty on mobile money changed twice in 2018. Before that year it fell on the fees for transfers and withdrawals: 10% of the fees in 2014
+[@ug-excise-act-2014, Schedule 2, item 13(c)]. The Act of 2018 set the duty on fees at 15% and added a
+duty of 1% of the value of every mobile money transaction, whether receipt, payment or withdrawal, from
+1 July 2018 [@ug-excise-amend-2018, Schedule 2]. The (No. 2) Act, assented to on 15 November 2018,
+limited the duty "to withdrawal" and halved it: 0.5% of the value of a cash withdrawal
+[@ug-excise-amend-no2-2018, s. 2]. The Act of 2024 extends the same 0.5% to cash withdrawals through
+any payment system other than banks, microfinance institutions and agent banking
+[@ug-excise-amend-2024, s. 3(j)].
+
+| Text | In force from | Airtime | Internet data | Mobile money |
+|---|---|---|---|---|
+| Excise Duty Act 2014 | [1 July 2014]{.insecable} | 12% | not listed | 10% of fees |
+| Amendment Act 2018 | [1 July 2018]{.insecable} | 12% | nil; 200 shillings a day on "over the top" services | 1% of the value of each transaction; 15% of fees |
+| (No. 2) Act 2018 | assent [15 November 2018]{.insecable} | 12% | as in 2018 | 0.5% of the value of withdrawals |
+| Act as reprinted by the revenue authority | July 2021 at the latest | 12% | 12% | 0.5% of the value of withdrawals |
+| Amendment Act 2024 | [1 July 2024]{.insecable} | 12% | 12% | 0.5%, extended to payment systems |
+
+: Excise duty on telecommunications and mobile money. {#tbl-excise-telecom}
+
+## The measures of 2026 {#sec-excise-2026}
+
+The Excise Duty (Amendment) Bill of 2026 proposed, from 1 July 2026, 1,750 shillings a litre on petrol,
+1,430 on diesel and 300 a kilogram on sugar [@ug-excise-bill-2026, cl. 1-2]. In the Budget Speech of
+11 June 2026, the Minister of Finance reported that Parliament approved a rise of 200 shillings a litre
+on petrol and diesel, expected to yield 450 billion shillings, and a rise of the sugar duty "from Shs100
+to Shs 200 per kilogram", not 300 [@ug-budget-speech-2026, para. 144]. The amending Act itself was not
+read, and the values of 2026 in @tbl-excise-goods follow the Budget Speech.
+
+## Not covered {#sec-excise-limits}
+
+The chapter leaves aside the duties on spirits, wine, soft drinks and water, and those on cement and
+plastics. It also leaves aside motor vehicles, bank charges and international calls, and the lower duties
+on beers made from local raw materials. Three Acts read change none of the duties followed: those of 2019
+and 2021, and the (No. 2) Act of 2023. The Acts of 2021 that set the values of the July 2021 reprint, of
+2022, of 2025 and of 2026 were not found on the website of Parliament; ULII, which may hold them, refuses
+automated access. The yield of the duties and their incidence on households are not covered.

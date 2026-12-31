@@ -1,0 +1,269 @@
+# Dispositif « droits d'accise » (Ouganda), chapitre du noyau ajouté par Q440 a (31/12/2026).
+# Établi à partir des textes lus le 31/12/2026.
+# RÈGLE : aucune valeur sans lecture directe d'un texte ouvert ; ce qui vient d'une source
+# secondaire ou d'une inférence est marqué comme tel ; rien n'est tiré de mémoire.
+# Statuts (ppg_core.dispositif) : verifie (texte primaire lu) | annonce (mesure attestée par une
+# source officielle autre que la loi, ou par des sources secondaires concordantes) | a_reconstituer.
+# Texte de base : Excise Duty Act, 2014 (Act 11 of 2014 ; réputé en vigueur au 1/07/2014, assentiment
+# le 19/10/2014), qui consolide le droit d'accise ; les droits sont ceux de la Schedule 2, Part I, que
+# chaque loi de finances modifie (Excise Duty (Amendment) Act de l'année, en vigueur le 1er juillet en
+# général). Devenu Cap. 336 dans l'édition révisée de 2023 (renvoi des Bills de 2025 et 2026 ; non lu).
+# Copies : Acts adoptés publiés par le Parlement (cmis.parliament.go.ug, scans signés ; 2014-2017 lus
+# par OCR, une page à la fois) ; état au 1/07/2021 lu dans le compendium officiel de l'URA (« as of
+# July, 2021 »), l'Act modificatif de 2021 qui fixe les carburants et les données n'ayant pas été trouvé.
+# Paramètres suivis : les droits qui pèsent sur la consommation courante des ménages — essence, gasoil
+# routier, pétrole lampant, sucre, cigarettes (paquet souple, fabrication locale), bière de malt,
+# temps d'antenne mobile, données internet, retraits de mobile money. Non suivis : spiritueux, vins,
+# boissons non alcoolisées, ciment, plastiques, véhicules, frais bancaires, appels internationaux.
+# Acts lus sans effet sur ces paramètres : 2019 (immatriculation, intérêts), 2021 (spiritueux pour
+# désinfectants, à la publication), (No. 2) 2023 (frais bancaires islamiques).
+
+id: excise
+titre: Excise duty
+etapes:
+  - id: act-2014
+    periode: "1er juillet 2014 — modifications de 2015"
+    date_effet: "2014-07-01 (réputé en vigueur, s. 1 ; assentiment le 19/10/2014)"
+    nature: >
+      Excise Duty Act, 2014 (Act 11 of 2014), s. 1 : « deemed to have come into force on 1st July,
+      2014 » ; s. 4 : les biens et services de la Schedule 2 sont soumis au droit qui y figure.
+      Schedule 2, Part I : cigarettes en paquet souple (« soft cap ») 35 000 shillings les 1 000,
+      paquet rigide 69 000 ; bière de malt 60 % ; essence (« motor spirit ») 950 shillings le litre,
+      gasoil routier 630, pétrole lampant 200 ; sucre de canne ou de betterave 50 shillings le kilo ;
+      temps d'antenne mobile 12 % (lignes fixes et cabines 5 %) ; services de transfert ou de retrait
+      d'argent par les opérateurs autres que les banques 10 % des frais perçus ; pas de ligne pour les
+      données internet. Part II : un droit en pourcentage s'applique à la valeur sortie d'usine hors
+      taxes pour un bien, au prix payé hors TVA et hors accise pour un service. Date d'assentiment lue
+      dans le compendium URA 2021 (la copie du Parlement la laisse en blanc).
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Excise Duty Act, 2014 (Act 11 of 2014)"
+        article: "s. 1, s. 4 ; Schedule 2, Parts I-II"
+        page: "p. 5 ; pp. 23-25 du PDF"
+        url: "https://cmis.parliament.go.ug/cmis/views/65809a71-325d-4eae-809a-71325d9eaeda%253B1.0"
+        fichier: sources/tiers/parl-excise-act-2014.pdf
+
+  - id: act-2015
+    periode: "1er juillet 2015"
+    date_effet: "2015-07-01"
+    nature: >
+      Excise Duty (Amendment) Act, 2015, s. 1 : en vigueur le 1er juillet 2015 (s. 2(e) réputée en
+      vigueur au 1/07/2014, s. 2(i) au 1/01/2015). S. 2 : paquet souple 45 000 shillings les 1 000,
+      paquet rigide 75 000 ; essence 1 000 shillings le litre ; gasoil routier 680.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Excise Duty (Amendment) Act, 2015"
+        article: "s. 1-2"
+        page: "pp. 4-5 du PDF"
+        url: "https://cmis.parliament.go.ug/cmis/views/d329d200-3897-44ec-a9d2-00389734ecfb%253B1.0"
+        fichier: sources/tiers/parl-excise-amend-2015.pdf
+
+  - id: act-2016
+    periode: "1er juillet 2016"
+    date_effet: "2016-07-01"
+    nature: >
+      Excise Duty (Amendment) Act, 2016, s. 1 : en vigueur le 1er juillet 2016. S. 3 : paquet souple
+      50 000 shillings les 1 000, paquet rigide 80 000 ; essence 1 100 shillings le litre ; gasoil
+      routier 780 ; sucre 100 shillings le kilo.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Excise Duty (Amendment) Act, 2016"
+        article: "s. 1, s. 3"
+        page: "pp. 4-6 du PDF"
+        url: "https://cmis.parliament.go.ug/cmis/views/1e44409b-4398-486f-8440-9b4398286ff9%253B1.0"
+        fichier: sources/tiers/parl-excise-amend-2016.pdf
+
+  - id: act-2017
+    periode: "1er juillet 2017"
+    date_effet: "2017-07-01"
+    nature: >
+      Excise Duty (Amendment) Act, 2017, s. 1 : en vigueur le 1er juillet 2017. S. 2 : cigarettes
+      distinguées selon l'origine — paquet souple fabriqué localement 55 000 shillings les 1 000,
+      importé 75 000 ; paquet rigide local 80 000, importé 100 000 ; bière de malt « 60% or shs.1860
+      per litre, whichever is higher » (droit minimal par litre).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Excise Duty (Amendment) Act, 2017"
+        article: "s. 1-2"
+        page: "pp. 4-5 du PDF"
+        url: "https://cmis.parliament.go.ug/cmis/views/cc9c84de-2b2d-42c6-9c84-de2b2d62c69f%253B1.0"
+        fichier: sources/tiers/parl-excise-amend-2017.pdf
+
+  - id: act-2018
+    periode: "1er juillet 2018 — publication de l'Act (No. 2) de 2018"
+    date_effet: "2018-07-01"
+    nature: >
+      Excise Duty (Amendment) Act, 2018, s. 1 : en vigueur le 1er juillet 2018. Essence 1 200 shillings
+      le litre, gasoil routier 880, pétrole lampant 200 (inchangé) ; temps d'antenne mobile « 12% of the
+      fee charged » ; « over the top services » (voix et messages sur internet) 200 shillings par
+      utilisateur et par jour ; données internet « Nil » ; services de transfert ou de retrait d'argent
+      15 % des frais ; nouvelle ligne : opérations de mobile money (réception, paiements, retraits)
+      1 % de la valeur de l'opération.
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Excise Duty (Amendment) Act, 2018"
+        article: "s. 1 ; Schedule 2, Part I"
+        page: "p. 4 ; pp. 8-9 du PDF"
+        url: "https://cmis.parliament.go.ug/cmis/views/dc653c01-6c4c-469c-a53c-016c4c569caf%253B1.0"
+        fichier: sources/tiers/parl-excise-amend-2018.pdf
+
+  - id: act-no2-2018
+    periode: "publication de l'Act (assentiment le 15/11/2018)"
+    date_effet: "2018-11-15 (assentiment ; en vigueur à la publication, s. 1, date de publication non lue)"
+    nature: >
+      Excise Duty (Amendment) (No. 2) Act, 2018 (assentiment le 15/11/2018, date manuscrite ; tampon de
+      la bibliothèque du Parlement du 16/11/2018), titre long : « to limit the taxable mobile money
+      transactions to withdrawal and to reduce the duty payable ». S. 2 : item 13(f) remplacé —
+      « Mobile money transaction of withdrawal of cash : 0.5% of the value of the transaction ».
+      La date retenue est celle de l'assentiment ; la publication, qui la suit, n'est pas datée ici.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Excise Duty (Amendment) (No. 2) Act, 2018"
+        article: "titre long, s. 1-2"
+        page: "pp. 2-3 du PDF"
+        url: "https://cmis.parliament.go.ug/cmis/views/c7ed9eb0-775a-47c9-ad9e-b0775a77c982%253B1.0"
+        fichier: sources/tiers/parl-excise-amend-no2-2018.pdf
+
+  - id: act-2020
+    periode: "publication de l'Act (assentiment le 24/11/2020)"
+    date_effet: "2020-11-24 (assentiment ; en vigueur à la publication, s. 1, date de publication non lue)"
+    nature: >
+      Excise Duty (Amendment) Act, 2020 (assentiment le 24/11/2020, date manuscrite p. 2), s. 1 : « shall
+      come into force on publication ». Bière de malt 60 % ou 2 050 shillings le litre, le plus élevé ;
+      essence 1 350 shillings le litre ; gasoil routier 1 030. La date retenue est celle de
+      l'assentiment.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Excise Duty (Amendment) Act, 2020"
+        article: "s. 1 ; Schedule 2"
+        page: "pp. 2-5 du PDF"
+        url: "https://cmis.parliament.go.ug/cmis/views/da55e637-e395-4cc0-95e6-37e395ccc050%253B1.0"
+        fichier: sources/tiers/parl-excise-amend-2020.pdf
+
+  - id: ura-2021
+    periode: "au plus tard juillet 2021 — 30 juin 2024 pour les carburants"
+    date_effet: "2021-07-01 (état du compendium officiel de l'URA « as of July, 2021 » ; Act modificatif non trouvé)"
+    nature: >
+      Excise Duty Act, 2014, tel que modifié, dans le compendium de l'URA (« A reprint of various tax
+      laws and compendium for domestic tax laws of Uganda as of July, 2021 »), Schedule 2, Part I :
+      essence 1 450 shillings le litre ; gasoil routier 1 130 ; pétrole lampant 200 ; sucre 100 shillings
+      le kilo ; paquet souple local 55 000 les 1 000 ; bière de malt 60 % ou 2 050 shillings le litre ;
+      temps d'antenne 12 % ; item 13(b) (« over the top services ») « Repealed » ; données internet
+      « 12% of the fee charged » (sauf services médicaux et éducatifs) ; retraits de mobile money 0,5 %
+      de la valeur ; transferts et retraits par les opérateurs 15 % des frais. Les passages de l'essence
+      de 1 350 à 1 450, du gasoil de 1 030 à 1 130 et des données de « Nil » à 12 % viennent d'un Act
+      postérieur à celui de 2020 que la page des Acts 2021 du Parlement ne publie pas (seul l'Act sur
+      les spiritueux pour désinfectants y figure) : date de ces changements non établie, au plus tard
+      juillet 2021.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Uganda Revenue Authority, Domestic Tax Laws of Uganda as of July, 2021 — Excise Duty Act, 2014"
+        article: "Schedule 2, Part I, items 1-13"
+        page: "pp. 622-625 (pagination imprimée = PDF) ; assentiment de 2014 p. 608"
+        url: "https://ura.go.ug/en/download/compendium-for-various-domestic-tax-laws/?wpdmdl=20321"
+        fichier: sources/tiers/ura-domestic-tax-laws-2021-07.pdf
+
+  - id: act-2024
+    periode: "1er juillet 2024 — 30 juin 2026 pour les carburants"
+    date_effet: "2024-07-01"
+    nature: >
+      Excise Duty (Amendment) Act, 2024, s. 1 : en vigueur le 1er juillet 2024. S. 3(h) : essence
+      1 550 shillings le litre, gasoil routier 1 230. S. 3(j) : nouvel item 13A « Payment services » —
+      retraits d'espèces par un système de paiement, hors institutions financières, institutions de
+      microfinance et banque par agents : 0,5 % de la valeur. Bière de malt, cigarettes, sucre et
+      temps d'antenne inchangés.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Excise Duty (Amendment) Act, 2024"
+        article: "s. 1, s. 3(h) et (j)"
+        page: "pp. 3-7 du PDF"
+        url: "https://cmis.parliament.go.ug/cmis/views/1e3bda71-4c5b-4d10-bbda-714c5b0d1027%253B1.0"
+        fichier: sources/tiers/parl-excise-amend-2024.pdf
+
+  - id: act-2026
+    periode: "1er juillet 2026 (annoncé)"
+    date_effet: "2026-07-01 (d'après le Bill ; Act non trouvé)"
+    nature: >
+      Excise Duty (Amendment) Bill, 2026 (Bill No. 7), cl. 1 : en vigueur le 1er juillet 2026 ; essence
+      1 750 shillings le litre, gasoil routier 1 430 ; sucre 300 shillings le kilo (projet). Discours du
+      budget 2026/27, para. 144 : « Parliament approved » la hausse de 200 shillings le litre de l'essence
+      et du gasoil (450 milliards attendus) et celle du sucre « from Shs100 to Shs 200 per kilogram »
+      (et non 300 comme dans le Bill). L'Act adopté n'a pas été lu (page des Acts 2026 du Parlement
+      absente) : statut d'annonce ; sucre retenu à 200 (Discours du budget).
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: "Budget Speech, Financial Year 2026/27"
+        article: "para. 144"
+        url: "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Budget%20Speech%20FY%202026-27.pdf"
+        fichier: sources/tiers/mofped-budget-speech-2026-27.pdf
+      - titre: "Excise Duty (Amendment) Bill, 2026 (Bill No. 7)"
+        article: "cl. 1-2"
+        url: "https://bills.parliament.ug/uploads/4511Excise_Duty_(Amendment)_Bill,_2026.pdf"
+        fichier: sources/tiers/parl-excise-bill-2026.pdf
+
+parametres:
+  - id: essence
+    libelle: Droit d'accise sur l'essence (motor spirit)
+    champ: par litre
+    unite: UGX
+    valeurs: {"2014-07-01": 950, "2015-07-01": 1000, "2016-07-01": 1100, "2018-07-01": 1200, "2020-11-24": 1350, "2021-07-01": 1450, "2024-07-01": 1550, "2026-07-01": 1750}
+  - id: gasoil
+    libelle: Droit d'accise sur le gasoil routier
+    champ: par litre (gasoil automobile, léger, « amber »)
+    unite: UGX
+    valeurs: {"2014-07-01": 630, "2015-07-01": 680, "2016-07-01": 780, "2018-07-01": 880, "2020-11-24": 1030, "2021-07-01": 1130, "2024-07-01": 1230, "2026-07-01": 1430}
+  - id: petrole_lampant
+    libelle: Droit d'accise sur le pétrole lampant
+    champ: par litre
+    unite: UGX
+    valeurs: {"2014-07-01": 200, "2018-07-01": 200, "2021-07-01": 200}
+  - id: sucre
+    libelle: Droit d'accise sur le sucre de canne ou de betterave
+    champ: par kilo (hors sucre à usage industriel, 0 %)
+    unite: UGX
+    valeurs: {"2014-07-01": 50, "2016-07-01": 100, "2021-07-01": 100, "2026-07-01": 200}
+  - id: cigarettes_souple_local
+    libelle: Droit d'accise sur les cigarettes en paquet souple (fabrication locale depuis 2017)
+    champ: par 1 000 cigarettes
+    unite: UGX
+    valeurs: {"2014-07-01": 35000, "2015-07-01": 45000, "2016-07-01": 50000, "2017-07-01": 55000, "2021-07-01": 55000}
+  - id: biere_malt_taux
+    libelle: Droit d'accise sur la bière de malt, taux
+    champ: valeur sortie d'usine hors taxes
+    unite: "%"
+    valeurs: {"2014-07-01": 0.60, "2017-07-01": 0.60, "2020-11-24": 0.60, "2021-07-01": 0.60}
+  - id: biere_malt_minimum
+    libelle: Droit d'accise sur la bière de malt, minimum par litre (le plus élevé des deux)
+    champ: par litre ; 0 = pas de minimum
+    unite: UGX
+    valeurs: {"2014-07-01": 0, "2017-07-01": 1860, "2020-11-24": 2050, "2021-07-01": 2050}
+  - id: temps_antenne
+    libelle: Droit d'accise sur le temps d'antenne mobile
+    champ: prix payé hors TVA et hors accise
+    unite: "%"
+    valeurs: {"2014-07-01": 0.12, "2018-07-01": 0.12, "2021-07-01": 0.12}
+  - id: donnees_internet
+    libelle: Droit d'accise sur les données internet
+    champ: prix payé ; 2014 sans ligne, 2018 « Nil » (mais 200 shillings par jour sur les services « over the top »)
+    unite: "%"
+    valeurs: {"2014-07-01": 0.0, "2018-07-01": 0.0, "2021-07-01": 0.12}
+  - id: mobile_money_retrait
+    libelle: Droit d'accise sur les retraits de mobile money
+    champ: >
+      2014 : 10 % des frais de transfert ou de retrait (pas de droit sur la valeur, saisi 0) ; 2018 : 1 % de
+      la valeur (réception, paiements, retraits) et 15 % des frais ; depuis l'Act (No. 2) de 2018 : 0,5 % de
+      la valeur des retraits seulement ; 2024 : même taux pour les retraits par un système de paiement (item 13A)
+    unite: "% de la valeur"
+    valeurs: {"2014-07-01": 0.0, "2018-07-01": 0.01, "2018-11-15": 0.005, "2021-07-01": 0.005, "2024-07-01": 0.005}
