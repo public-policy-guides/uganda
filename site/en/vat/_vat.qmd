@@ -262,8 +262,8 @@ enacted is not established.
 
 ## Accounting, credit and refunds, 2022–2026 {#sec-vat-2022}
 
-The three Acts of 2022, 2023 and 2024, each in force on 1 July, and the Bill of 2026 change the way the
-tax is accounted for, credited and refunded, without touching the rate.
+The three Acts of 2022, 2023 and 2024, each in force on 1 July, and the Bill of 2026 change how the tax
+is accounted for and how input tax is credited and refunded. The rate is unchanged.
 
 The Act of 2022 opens the cash basis of accounting, under which tax is accounted for when payment is
 received rather than when the invoice is issued, to taxable persons whose annual taxable supplies do
